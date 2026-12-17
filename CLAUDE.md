@@ -20,9 +20,9 @@ with Claude, and a static web app (Scroll mode for Shorts, Watch mode for long f
 ## Layout (planned)
 
 ```
-config/      channels.yaml, topics.yaml   (what to fetch)
+config/      channels.yaml, topics.yaml (what to fetch), classifier.yaml (how strict)
 scripts/     fetch.ts, classify.ts         (nightly pipeline)
-data/        candidates.json, seen.json, feed.json  (pipeline output, committed)
+data/        candidates.json, seen.json, verdicts.json, feed.json  (pipeline output, committed)
 web/         the Vite app
 .github/     workflows (nightly job, Pages deploy)
 ```
@@ -46,5 +46,7 @@ npm install          # once
 npm test             # Vitest, no network needed
 npm run typecheck    # tsc
 npm run fetch        # step 1: YouTube -> data/candidates.json (needs YOUTUBE_API_KEY in .env)
+npm run classify     # step 2: Claude -> data/verdicts.json + data/feed.json (needs ANTHROPIC_API_KEY)
+npm run pipeline     # both, in order
 ```
 Copy `.env.example` to `.env` for local runs. CI (`.github/workflows/ci.yml`) runs typecheck + tests on every PR.

@@ -1,0 +1,7 @@
+# How the classifier decides. Tweak these without touching code.
+model: claude-haiku-5-5   # cheapest Claude model; plenty for a yes/no judgement
+batchSize: 10              # videos per API call
+minScore: 65               # 0-100: how confident Claude must be that you'd learn something
+minScoreTrusted: 50        # lower bar for channels in channels.yaml
+excludedTopics: [news, politics]
+feedMaxAgeDays: 30
