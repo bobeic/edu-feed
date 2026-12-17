@@ -1,0 +1,1353 @@
+{
+  "j2OwxOGwadU": {
+    "id": "j2OwxOGwadU",
+    "educational": true,
+    "score": 92,
+    "topic": "maths",
+    "reason": "A full 3Blue1Brown walkthrough explaining linearity of expectation and how to apply it to a puzzle, with clear timestamped sections teaching the technique."
+  },
+  "FRxrnyYaNuc": {
+    "id": "FRxrnyYaNuc",
+    "educational": false,
+    "score": 25,
+    "topic": "maths",
+    "reason": "A 47-second puzzle short with no explanation of the solution in the metadata, offering little concrete learning beyond a brief brain teaser."
+  },
+  "PjoqI7yKpec": {
+    "id": "PjoqI7yKpec",
+    "educational": false,
+    "score": 20,
+    "topic": "maths",
+    "reason": "A short reflective musing about a coffee mug with no concrete concept taught, so it is more inspirational than instructional."
+  },
+  "tJM1wvycAXg": {
+    "id": "tJM1wvycAXg",
+    "educational": false,
+    "score": 5,
+    "topic": "music",
+    "reason": "A short celebrating a collaboration anniversary, with no instruction or explanation of content."
+  },
+  "jDa0PE8k-5o": {
+    "id": "jDa0PE8k-5o",
+    "educational": false,
+    "score": 20,
+    "topic": "maths",
+    "reason": "A short puzzle presentation with only credits in the description, providing little to learn beyond the puzzle itself."
+  },
+  "zqzk43bSdDI": {
+    "id": "zqzk43bSdDI",
+    "educational": false,
+    "score": 35,
+    "topic": "news",
+    "reason": "A news-style commentary on an announcement about AI and the Riemann Hypothesis, reporting expert reactions rather than teaching a concept."
+  },
+  "qbsb9DpdZ6s": {
+    "id": "qbsb9DpdZ6s",
+    "educational": true,
+    "score": 90,
+    "topic": "ai",
+    "reason": "A deep-dive explainer on arithmetic coding and compression as it relates to intelligence, with timestamped technical sections and references."
+  },
+  "0IZcjWtWmDA": {
+    "id": "0IZcjWtWmDA",
+    "educational": false,
+    "score": 15,
+    "topic": "maths",
+    "reason": "A short teaser that only links to the full video, with no standalone explanation in its metadata."
+  },
+  "V_uq3v6xK-4": {
+    "id": "V_uq3v6xK-4",
+    "educational": false,
+    "score": 20,
+    "topic": "maths",
+    "reason": "A short puzzle with a description mostly pointing to member posts, offering little standalone learning."
+  },
+  "9ndg8uiTul0": {
+    "id": "9ndg8uiTul0",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A short with a dramatic clickbait title and no description, suggesting hype rather than an explanation."
+  },
+  "K0-9BvOUj1I": {
+    "id": "K0-9BvOUj1I",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "The title suggests an explainer about how training gets past plateaus, but with no description and a 70-second runtime it is too vague to confirm real substance."
+  },
+  "sJYxWag2ca8": {
+    "id": "sJYxWag2ca8",
+    "educational": false,
+    "score": 8,
+    "topic": "other",
+    "reason": "This is a personal biographical story about Fei-Fei Li and her mother with no technical or skill-based content to learn from."
+  },
+  "NPO_BfKtaKs": {
+    "id": "NPO_BfKtaKs",
+    "educational": false,
+    "score": 3,
+    "topic": "ai",
+    "reason": "This is a promotional announcement pointing to a longer video and teaches nothing by itself."
+  },
+  "Gc5hsS4idP8": {
+    "id": "Gc5hsS4idP8",
+    "educational": true,
+    "score": 60,
+    "topic": "ai",
+    "reason": "The title poses a conceptual question about next-token prediction versus world models that could teach a real idea, though the short format limits depth."
+  },
+  "ZmzPCJquPbc": {
+    "id": "ZmzPCJquPbc",
+    "educational": false,
+    "score": 3,
+    "topic": "ai",
+    "reason": "This is a promotional announcement pointing to a longer video and teaches nothing by itself."
+  },
+  "wbETpfmIz0A": {
+    "id": "wbETpfmIz0A",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "A history-of-AI short about ImageNet could explain a meaningful turning point, but the title and length give too little evidence of real explanation."
+  },
+  "nxDyEro0pFQ": {
+    "id": "nxDyEro0pFQ",
+    "educational": false,
+    "score": 3,
+    "topic": "ai",
+    "reason": "This is a promotional announcement pointing to a longer video and teaches nothing by itself."
+  },
+  "hORDMRY_bZ0": {
+    "id": "hORDMRY_bZ0",
+    "educational": true,
+    "score": 85,
+    "topic": "ai",
+    "reason": "A 43-minute deep dive into world models, diffusion forcing, and NeRF-style 3D methods with chapters and references should teach substantial technical concepts."
+  },
+  "eB8RdcPD3ug": {
+    "id": "eB8RdcPD3ug",
+    "educational": false,
+    "score": 4,
+    "topic": "other",
+    "reason": "A personal anecdote about an email has no concept, skill, or useful explanation for the viewer."
+  },
+  "S402tNrNeg4": {
+    "id": "S402tNrNeg4",
+    "educational": true,
+    "score": 55,
+    "topic": "news",
+    "reason": "This is a news-driven analysis of government AI restrictions that may explain the reasoning behind them, but it is mainly current-events commentary."
+  },
+  "KGA7B_c_S4s": {
+    "id": "KGA7B_c_S4s",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "A news-style roundup of model releases, IPO and industry race commentary with some analysis, but mostly current-events updates rather than a clear concept or skill taught."
+  },
+  "583ThJIqQ7k": {
+    "id": "583ThJIqQ7k",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "A detailed analytical walkthrough of a model's benchmarks and self-improvement evidence that may explain how to interpret AI evaluation, though it is largely a review of recent releases."
+  },
+  "0Kw6_DTZPrY": {
+    "id": "0Kw6_DTZPrY",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Commentary on executive statements and a weekly news roundup with little teaching content."
+  },
+  "WsdgTvE8N4A": {
+    "id": "WsdgTvE8N4A",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A short news-style hype piece on a new model release with sensational framing and no real explanation."
+  },
+  "OvlxQGTuwow": {
+    "id": "OvlxQGTuwow",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A news summary of a system card with dramatic framing, offering little concrete explanation of how the model or safety works."
+  },
+  "pcAHBLaR3jY": {
+    "id": "pcAHBLaR3jY",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A brief hype-driven overview of a DeepMind research announcement without much technical explanation."
+  },
+  "BsfkD3cw1fU": {
+    "id": "BsfkD3cw1fU",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A short showcase of a new physics simulation paper with mostly demo-driven hype and limited explanation of the method."
+  },
+  "9cAkSBXcPUk": {
+    "id": "9cAkSBXcPUk",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "Clickbait-style promotion of a free model with no substantive explanation of how it works or how to use it."
+  },
+  "rQktQuQajV0": {
+    "id": "rQktQuQajV0",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A sensational short on an AI cryptography result with a vague title and a description that only links a paper, with little explanation."
+  },
+  "qDpU-JsDfz4": {
+    "id": "qDpU-JsDfz4",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A short promotional piece on a weather forecasting model with hype framing and little technical detail."
+  },
+  "u6UYsl-KEoc": {
+    "id": "u6UYsl-KEoc",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A news-style reaction to a DeepMind model announcement, mostly citing social media posts with little explanatory substance."
+  },
+  "hwWlEuI359w": {
+    "id": "hwWlEuI359w",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Covers a claimed AI math breakthrough with a hype-style title; it is a news recap of a paper, though it may touch on the math somewhat."
+  },
+  "1jPdehG3Hms": {
+    "id": "1jPdehG3Hms",
+    "educational": false,
+    "score": 20,
+    "topic": "science",
+    "reason": "A short news-style summary of a claimed AI black hole physics result, with hype framing and little teaching content."
+  },
+  "gDui2Yjezmo": {
+    "id": "gDui2Yjezmo",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A news update about a DeepSeek model release and a sponsor segment, with no real teaching content."
+  },
+  "kQf7sUyjQ_o": {
+    "id": "kQf7sUyjQ_o",
+    "educational": false,
+    "score": 8,
+    "topic": "news",
+    "reason": "A news report on an OpenAI model release with sponsor content and no concept taught."
+  },
+  "JQ9DVTD6fGw": {
+    "id": "JQ9DVTD6fGw",
+    "educational": false,
+    "score": 8,
+    "topic": "news",
+    "reason": "A news story about a security incident at HashiCorp with no instructional content."
+  },
+  "UiZvk0CbId4": {
+    "id": "UiZvk0CbId4",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "A news report on a mathematician's claims about AI solving problems, reporting rather than explaining the mathematics."
+  },
+  "ICptdNWO4S0": {
+    "id": "ICptdNWO4S0",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "A news story about a developer rewriting Laravel in Rust, with no real tutorial content."
+  },
+  "jB7dhzsucMs": {
+    "id": "jB7dhzsucMs",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "A first-look review of a new model with a sponsor segment, mainly news and impressions rather than teaching."
+  },
+  "_uakNjlJ718": {
+    "id": "_uakNjlJ718",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "A news-style hype video about a claimed AI cryptography result with little real explanation."
+  },
+  "Me_NU5PI8Vk": {
+    "id": "Me_NU5PI8Vk",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "Fireship news-style hype about a leaked GTA VI build with a sponsor segment; it is a commentary/news piece with little teaching payoff."
+  },
+  "sPGzM3ktJVE": {
+    "id": "sPGzM3ktJVE",
+    "educational": false,
+    "score": 15,
+    "topic": "tech",
+    "reason": "A trend-prediction list with a hosting ad; opinion and speculation rather than a concept or skill taught."
+  },
+  "Jatwf_XOncE": {
+    "id": "Jatwf_XOncE",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "Hype-driven news about an AI-generated claimed proof of the Riemann Hypothesis, with a sponsor, and no real explanation of the math."
+  },
+  "Uz0_PJ5gVtI": {
+    "id": "Uz0_PJ5gVtI",
+    "educational": true,
+    "score": 62,
+    "topic": "ai",
+    "reason": "A short overview of how LLMs work covering tokens, training, attention and RAG, though only 5 minutes so the depth is limited."
+  },
+  "7fDTHKI4N78": {
+    "id": "7fDTHKI4N78",
+    "educational": true,
+    "score": 62,
+    "topic": "ai",
+    "reason": "A brief explainer of LLMs, transformers and pretraining aimed at beginners, with a clear conceptual scope."
+  },
+  "twD936gj_Do": {
+    "id": "twD936gj_Do",
+    "educational": true,
+    "score": 80,
+    "topic": "ai",
+    "reason": "A chaptered visual guide covering tokens, prediction, temperature, training and hallucinations in substantive detail."
+  },
+  "vZWnMpf1DLo": {
+    "id": "vZWnMpf1DLo",
+    "educational": true,
+    "score": 88,
+    "topic": "ai",
+    "reason": "A long, chaptered walkthrough of tokens, attention, transformers, RLHF, KV cache and quantisation explained simply."
+  },
+  "-Vk1tsRLcgo": {
+    "id": "-Vk1tsRLcgo",
+    "educational": true,
+    "score": 75,
+    "topic": "ai",
+    "reason": "A structured 8-minute explainer on tokens, embeddings, attention, transformers and human feedback with sources cited."
+  },
+  "OkzLRwFWHAQ": {
+    "id": "OkzLRwFWHAQ",
+    "educational": true,
+    "score": 82,
+    "topic": "ai",
+    "reason": "A 28-minute 3D explainer covering tokens, attention, embeddings, GPUs, data centers, training and hallucinations in depth."
+  },
+  "VeDkXDlAnjM": {
+    "id": "VeDkXDlAnjM",
+    "educational": true,
+    "score": 95,
+    "topic": "ai",
+    "reason": "A 41-minute from-scratch build of neurons, backpropagation, embeddings and attention to GPT with real experiments and papers."
+  },
+  "nFgp92LjYwE": {
+    "id": "nFgp92LjYwE",
+    "educational": true,
+    "score": 92,
+    "topic": "ai",
+    "reason": "A beginner-friendly course episode explaining prompt engineering concepts like roles, examples, and output formats, with chapter structure showing real teaching content."
+  },
+  "m84ojW-crkk": {
+    "id": "m84ojW-crkk",
+    "educational": true,
+    "score": 85,
+    "topic": "ai",
+    "reason": "A 65-minute masterclass covering how LLMs work, tokens, and context windows, which is a clear explanatory lesson though the description is somewhat promotional."
+  },
+  "SD3fN60Fnxs": {
+    "id": "SD3fN60Fnxs",
+    "educational": true,
+    "score": 95,
+    "topic": "ai",
+    "reason": "A detailed explainer on tokenization, transformers, attention, KV cache, and inference with a chaptered structure and sourced technical content."
+  },
+  "Pbn-i8GBU2E": {
+    "id": "Pbn-i8GBU2E",
+    "educational": true,
+    "score": 78,
+    "topic": "ai",
+    "reason": "A how-to walkthrough on building a first skill and understanding agents versus skills, with a concrete example, though it has some self-promotion."
+  },
+  "ITY3UEigsh0": {
+    "id": "ITY3UEigsh0",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "The description is mostly generic marketing copy with a hosting sponsor and vague claims, offering little concrete explanation of how to build the bot."
+  },
+  "Erl7EzaO748": {
+    "id": "Erl7EzaO748",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "The description is vague hype about automating tasks overnight with a sponsor link and no concrete teaching detail."
+  },
+  "PRap8nBlvhk": {
+    "id": "PRap8nBlvhk",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A news-style hype video about Gemini features that mainly promotes paid communities and offers little hands-on learning."
+  },
+  "4qEA3z6S5PI": {
+    "id": "4qEA3z6S5PI",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "The description only promotes a paid club and manual with no visible substance about the content itself."
+  },
+  "mIIqpQvEkH8": {
+    "id": "mIIqpQvEkH8",
+    "educational": true,
+    "score": 96,
+    "topic": "ai",
+    "reason": "A full freeCodeCamp course building AI agents from scratch with the OpenAI API, covering tool calling and the agent loop in depth."
+  },
+  "xYeqPbxduA8": {
+    "id": "xYeqPbxduA8",
+    "educational": true,
+    "score": 60,
+    "topic": "ai",
+    "reason": "A short promoting a Stanford agents course, which points to real learning material but itself offers only a brief overview with little standalone teaching."
+  },
+  "KLRIjQHptxo": {
+    "id": "KLRIjQHptxo",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "A walkthrough of a folder-based architecture for organizing AI work with models, though the hype-heavy title and promotional framing lower confidence."
+  },
+  "6oRwgiILkVY": {
+    "id": "6oRwgiILkVY",
+    "educational": false,
+    "score": 12,
+    "topic": "finance",
+    "reason": "Title promises building a trading firm with AI agents but the description is mostly affiliate links and disclaimers with little concrete instruction shown."
+  },
+  "cxQjxcMecFA": {
+    "id": "cxQjxcMecFA",
+    "educational": true,
+    "score": 65,
+    "topic": "ai",
+    "reason": "Walks through Anthropic's published agent-building playbook phase by phase with a checklist, though it is partly a sales pitch for the creator's community."
+  },
+  "UlIH3Kq116U": {
+    "id": "UlIH3Kq116U",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "A short explainer of how machine learning learns from data with key points listed, though it is brief and includes a course plug."
+  },
+  "GTV-PdLG9mY": {
+    "id": "GTV-PdLG9mY",
+    "educational": true,
+    "score": 92,
+    "topic": "ai",
+    "reason": "A detailed step-by-step lesson covering features, training, loss, testing, and algorithm types using a worked example."
+  },
+  "mYTw0uiQXDc": {
+    "id": "mYTw0uiQXDc",
+    "educational": true,
+    "score": 85,
+    "topic": "ai",
+    "reason": "A clear beginner explanation of machine learning using the task-performance-experience framework and worked examples."
+  },
+  "-5N2-DuvDig": {
+    "id": "-5N2-DuvDig",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "A short audio lesson explaining how AI learns from data in everyday language, though the description is thin on specifics."
+  },
+  "WQYkYfynNEE": {
+    "id": "WQYkYfynNEE",
+    "educational": true,
+    "score": 80,
+    "topic": "ai",
+    "reason": "A chaptered intro to machine learning covering rules versus learning, the workflow, and a short code example."
+  },
+  "iZjUtvboB6I": {
+    "id": "iZjUtvboB6I",
+    "educational": true,
+    "score": 85,
+    "topic": "ai",
+    "reason": "Explains training versus inference, overfitting, and generalization through a house-price prediction example."
+  },
+  "MyTVplW4HYY": {
+    "id": "MyTVplW4HYY",
+    "educational": true,
+    "score": 92,
+    "topic": "ai",
+    "reason": "A thorough lesson on machine learning covering examples, gradient descent, generalization, and how spam filters work."
+  },
+  "ro0f7wLxZx8": {
+    "id": "ro0f7wLxZx8",
+    "educational": true,
+    "score": 60,
+    "topic": "ai",
+    "reason": "A quick overview of 12 classic ML algorithms with when-to-use guidance, though at 4 minutes the depth per model is likely shallow and the description leans on promotional links."
+  },
+  "K27Z4BdvUtA": {
+    "id": "K27Z4BdvUtA",
+    "educational": true,
+    "score": 92,
+    "topic": "ai",
+    "reason": "A chaptered beginner lecture covering ML types, how models learn, evaluation, and a real Python spam filter demo with substantive content."
+  },
+  "Ld3rZutcPoo": {
+    "id": "Ld3rZutcPoo",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "A 65-second Short gives a brief conceptual answer about how AI learns via weight updates, which is a real but very shallow explanation."
+  },
+  "eJIiuX0N-yw": {
+    "id": "eJIiuX0N-yw",
+    "educational": false,
+    "score": 8,
+    "topic": "fitness",
+    "reason": "A 10-second hype Short with motivational slogans and no concrete information about hypertrophy."
+  },
+  "xxkDyaT1Cfg": {
+    "id": "xxkDyaT1Cfg",
+    "educational": true,
+    "score": 95,
+    "topic": "fitness",
+    "reason": "A 12-minute coach-level lesson on hypertrophy programming covering sets, RIR, recovery, and nutrition, with cited sources."
+  },
+  "1oeqYPMGhqU": {
+    "id": "1oeqYPMGhqU",
+    "educational": true,
+    "score": 35,
+    "topic": "fitness",
+    "reason": "A 50-second Short teases a recovery-timing claim from Andy Galpin but gives little actual explanation of the science."
+  },
+  "UJpQHm68cws": {
+    "id": "UJpQHm68cws",
+    "educational": false,
+    "score": 18,
+    "topic": "fitness",
+    "reason": "Mostly hype and a list of topics ('what you will learn') with little concrete explanation, despite the anatomy visuals."
+  },
+  "9qikcK2evsQ": {
+    "id": "9qikcK2evsQ",
+    "educational": true,
+    "score": 62,
+    "topic": "fitness",
+    "reason": "A short that cites specific research on rest periods and gives actionable rest-time guidance, though very brief."
+  },
+  "jF5PwRNyRJg": {
+    "id": "jF5PwRNyRJg",
+    "educational": true,
+    "score": 68,
+    "topic": "fitness",
+    "reason": "A short explaining 1-3 RIR versus failure training with practical application advice, though compressed and promotional in tone."
+  },
+  "_9MtcR7VPPo": {
+    "id": "_9MtcR7VPPo",
+    "educational": false,
+    "score": 25,
+    "topic": "fitness",
+    "reason": "A rep-range comparison short that promises science but mostly lists generic bullet points without substantive explanation."
+  },
+  "annhthjSbgE": {
+    "id": "annhthjSbgE",
+    "educational": true,
+    "score": 85,
+    "topic": "fitness",
+    "reason": "Explains hypertrophy science (mechanical tension, size principle, RIR) with chapter breakdown, though it has some promotional framing."
+  },
+  "Df-RifEZg5E": {
+    "id": "Df-RifEZg5E",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "A 3D explainer on how muscles grow via mechanical tension and protein synthesis, citing a scientific reference."
+  },
+  "cnzpDsBRHrU": {
+    "id": "cnzpDsBRHrU",
+    "educational": false,
+    "score": 25,
+    "topic": "fitness",
+    "reason": "A very short title-only clip posing a question with no description, offering little verifiable explanation."
+  },
+  "Tt2fMBXCH58": {
+    "id": "Tt2fMBXCH58",
+    "educational": false,
+    "score": 30,
+    "topic": "fitness",
+    "reason": "A 23-second calisthenics clip titled as a tutorial with no description detail, likely showing a skill rather than explaining how to do it."
+  },
+  "trNwJcVlVBI": {
+    "id": "trNwJcVlVBI",
+    "educational": true,
+    "score": 55,
+    "topic": "fitness",
+    "reason": "A short floor-exercise routine with form cues, though the 6-second length and hashtag-heavy metadata limit how much is taught."
+  },
+  "Y2NTQzBF9Ao": {
+    "id": "Y2NTQzBF9Ao",
+    "educational": false,
+    "score": 5,
+    "topic": "fitness",
+    "reason": "An ad for gym equipment with a discount, with no instructional content."
+  },
+  "Roi7u9k_QJ0": {
+    "id": "Roi7u9k_QJ0",
+    "educational": true,
+    "score": 50,
+    "topic": "fitness",
+    "reason": "Promises to explain three common back-jump mistakes, which is tutorial-like, but the 9-second runtime gives little room for real instruction."
+  },
+  "tAasC4wxJyY": {
+    "id": "tAasC4wxJyY",
+    "educational": false,
+    "score": 30,
+    "topic": "fitness",
+    "reason": "A short forearm stand clip labeled as a tutorial with no description, so the instructional value is unclear."
+  },
+  "OGJDI0h1N5c": {
+    "id": "OGJDI0h1N5c",
+    "educational": true,
+    "score": 75,
+    "topic": "fitness",
+    "reason": "An 11-minute mobility routine with chapters covering six exercises, progressions, and form, though it has some promotional links."
+  },
+  "HMb0lGkMPj4": {
+    "id": "HMb0lGkMPj4",
+    "educational": false,
+    "score": 25,
+    "topic": "fitness",
+    "reason": "A short clip with a hype-style claim about spear throwing and a vague description that offers little concrete technique."
+  },
+  "6kU0nrEx2ns": {
+    "id": "6kU0nrEx2ns",
+    "educational": false,
+    "score": 12,
+    "topic": "fitness",
+    "reason": "An 11-second Short with no description; the title hints at a shoulder warm-up but tagged \"satire\" and offers little substance to learn from."
+  },
+  "e6jeElb3Sw0": {
+    "id": "e6jeElb3Sw0",
+    "educational": false,
+    "score": 25,
+    "topic": "fitness",
+    "reason": "A 16-second parkour/acrobatics clip titled as a tutorial, but with no description and too short to convey a real teachable skill."
+  },
+  "jMdcDwcd5Zc": {
+    "id": "jMdcDwcd5Zc",
+    "educational": true,
+    "score": 68,
+    "topic": "fitness",
+    "reason": "Explains common dumbbell pullover form mistakes and correct technique, though it is a very short Short with limited depth."
+  },
+  "uqe3-XGoCsQ": {
+    "id": "uqe3-XGoCsQ",
+    "educational": false,
+    "score": 3,
+    "topic": "fitness",
+    "reason": "A motivational quote-style joke with no instructional content."
+  },
+  "T_FsFvKnX5Q": {
+    "id": "T_FsFvKnX5Q",
+    "educational": true,
+    "score": 35,
+    "topic": "fitness",
+    "reason": "Promises a simple running tip, but the description is mostly a quiz promotion and the Short is too brief to teach much."
+  },
+  "4o3aruK8jy4": {
+    "id": "4o3aruK8jy4",
+    "educational": false,
+    "score": 30,
+    "topic": "fitness",
+    "reason": "A 38-second Short with a vague title and only a repeated one-line description; it may give a small tip but offers little detail."
+  },
+  "lu2HZ9P0biE": {
+    "id": "lu2HZ9P0biE",
+    "educational": true,
+    "score": 82,
+    "topic": "fitness",
+    "reason": "An 11-minute structured explainer on running economy covering form, strength training, and body tension with a clear chapter outline."
+  },
+  "Vc0ffukiOGY": {
+    "id": "Vc0ffukiOGY",
+    "educational": true,
+    "score": 90,
+    "topic": "fitness",
+    "reason": "A six-minute tutorial on running form with a specific, research-referenced test and chaptered explanations, which is highly instructive."
+  },
+  "lLKzp3BuWOk": {
+    "id": "lLKzp3BuWOk",
+    "educational": true,
+    "score": 45,
+    "topic": "fitness",
+    "reason": "A 104-second beginner running tips Short that likely gives some practical technique advice, though the description is generic and depth is limited."
+  },
+  "QjL2c8BxFXE": {
+    "id": "QjL2c8BxFXE",
+    "educational": true,
+    "score": 72,
+    "topic": "fitness",
+    "reason": "Introduces four specific plyometric exercises for running speed with clear purpose and sets/reps guidance, though it is short."
+  },
+  "0LLbiEwhDPw": {
+    "id": "0LLbiEwhDPw",
+    "educational": false,
+    "score": 8,
+    "topic": "fitness",
+    "reason": "A 62-second personal running prep routine clip with no description and no explained information."
+  },
+  "bQQt77dyjW0": {
+    "id": "bQQt77dyjW0",
+    "educational": false,
+    "score": 12,
+    "topic": "fitness",
+    "reason": "Mostly a product ad for running shorts, though it mentions a run-walk beginner plan without teaching it in detail."
+  },
+  "HTZBXUqorLk": {
+    "id": "HTZBXUqorLk",
+    "educational": true,
+    "score": 55,
+    "topic": "fitness",
+    "reason": "Explains a specific arm-swing sprinting technique, but the description is padded and vague, so the actual instruction is thin."
+  },
+  "EPiYpujc_Oc": {
+    "id": "EPiYpujc_Oc",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "A 29-minute research-institute talk explaining evidence on dietary patterns and how to spot nutrition misinformation."
+  },
+  "DjUQzdVIG3A": {
+    "id": "DjUQzdVIG3A",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "A 6-minute evidence summary of a recent omega-3 heart health study with cited references and caveats."
+  },
+  "1UCKLo60ZuU": {
+    "id": "1UCKLo60ZuU",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "Covers foods and nutrients for skin health with a dietitian, though it is marketing-heavy with a challenge framing and some claims may be oversimplified."
+  },
+  "dtQ0nW_RGro": {
+    "id": "dtQ0nW_RGro",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "A 58-minute in-depth conversation with a nutrition scientist about decades of research on diets, fats, and the Netflix twin study."
+  },
+  "XCIDViwGrF0": {
+    "id": "XCIDViwGrF0",
+    "educational": true,
+    "score": 65,
+    "topic": "news",
+    "reason": "A 45-minute expert discussion on nutrition guidelines and evidence-based principles, though it is framed around policy news."
+  },
+  "IQTyqmQ8g-4": {
+    "id": "IQTyqmQ8g-4",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Practice MCQs with answers covering clinical nutrition topics, useful for exam study though promotional and exam-focused."
+  },
+  "hGwQ7n4mw38": {
+    "id": "hGwQ7n4mw38",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A blog promotional presentation that mostly tours the site, with only a brief mention of a simple nutrition principle."
+  },
+  "dCqGy8huFZo": {
+    "id": "dCqGy8huFZo",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "A dietitian-led short rating makhana eating methods on nutritional value, offering evidence-based nutrition information."
+  },
+  "Ob3DQJpsO7g": {
+    "id": "Ob3DQJpsO7g",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A short list of plant-based iron-rich foods plus a practical tip on pairing with vitamin C for absorption."
+  },
+  "woaUmrHHn6g": {
+    "id": "woaUmrHHn6g",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "Mostly a promotion for a book with only a vague mention of evidence-based guidance and no concrete information in the description."
+  },
+  "iGHD3wjJdsw": {
+    "id": "iGHD3wjJdsw",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "A three-hour high-elo gameplay stream with champion pick listings and rank highlights, offering little explained instruction."
+  },
+  "1o0tjQMmLZU": {
+    "id": "1o0tjQMmLZU",
+    "educational": false,
+    "score": 8,
+    "topic": "gaming",
+    "reason": "A 14-minute gameplay video with no description of teaching content, primarily showing play rather than explaining strategy."
+  },
+  "s44g4uRnF-0": {
+    "id": "s44g4uRnF-0",
+    "educational": false,
+    "score": 25,
+    "topic": "gaming",
+    "reason": "Titled as a why-explanation for Lee Sin but the description is only links and hashtags, suggesting mostly gameplay with unclear teaching value."
+  },
+  "JvTn9hJRJqk": {
+    "id": "JvTn9hJRJqk",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "A 24-minute Xin Zhao gameplay video described as gameplay with no explained guide content."
+  },
+  "agoaEkc2wb4": {
+    "id": "agoaEkc2wb4",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "A 171-minute full stream of high-elo gameplay with champion picks, not a structured guide."
+  },
+  "UQEq5Bq12pY": {
+    "id": "UQEq5Bq12pY",
+    "educational": true,
+    "score": 60,
+    "topic": "gaming",
+    "reason": "A short beginner guide explicitly covering essential jungle basics for Wild Rift, which teaches game fundamentals."
+  },
+  "JLjr0oUI3Aw": {
+    "id": "JLjr0oUI3Aw",
+    "educational": false,
+    "score": 18,
+    "topic": "gaming",
+    "reason": "Titled as a champion showcase with hype like BROKEN and a description with no guide content, so it is mainly gameplay."
+  },
+  "i5zRGr_QEak": {
+    "id": "i5zRGr_QEak",
+    "educational": false,
+    "score": 8,
+    "topic": "gaming",
+    "reason": "Title and description suggest a gameplay showcase of Master Yi with no explained guide content."
+  },
+  "7jUjsoTrWE0": {
+    "id": "7jUjsoTrWE0",
+    "educational": false,
+    "score": 25,
+    "topic": "gaming",
+    "reason": "Described as Master Yi gameplay with a tutorial hashtag, but the content appears to be mainly a gameplay showcase."
+  },
+  "85kPvpW6o3c": {
+    "id": "85kPvpW6o3c",
+    "educational": false,
+    "score": 30,
+    "topic": "gaming",
+    "reason": "Titled as a jungle guide with builds and runes, but the description is mostly a list of rank highlights and game counts, so it reads as a gameplay compilation."
+  },
+  "e13UJ3RuWHk": {
+    "id": "e13UJ3RuWHk",
+    "educational": true,
+    "score": 85,
+    "topic": "gaming",
+    "reason": "A macro guide explaining nine specific mid-game mistakes and the reasoning behind fixing them."
+  },
+  "6dGVzc_eKAE": {
+    "id": "6dGVzc_eKAE",
+    "educational": true,
+    "score": 88,
+    "topic": "gaming",
+    "reason": "A macro guide explaining when and why to recall to buy items, with timing breakdowns and wave reasoning."
+  },
+  "MimmWjQVwUM": {
+    "id": "MimmWjQVwUM",
+    "educational": true,
+    "score": 82,
+    "topic": "gaming",
+    "reason": "Explains concrete patch 7.3g stat changes and how they affect ADC play, with champion alternatives and reasoning."
+  },
+  "RIbwDyjCPQw": {
+    "id": "RIbwDyjCPQw",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "Titled as Talon gameplay with no described explanation, so it is primarily a gameplay showcase."
+  },
+  "KgpUIx18s5Q": {
+    "id": "KgpUIx18s5Q",
+    "educational": true,
+    "score": 88,
+    "topic": "gaming",
+    "reason": "A farming guide that explains exact gold math, wave values, and specific farming rules."
+  },
+  "MiOqyqIBbPM": {
+    "id": "MiOqyqIBbPM",
+    "educational": false,
+    "score": 10,
+    "topic": "gaming",
+    "reason": "A 50-second no-commentary highlight edit of combos, with no explanation of how the combos work."
+  },
+  "dlr2wuJeqnQ": {
+    "id": "dlr2wuJeqnQ",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "Described as full Jinx ranked gameplay, which is a showcase rather than a guide despite the build keywords."
+  },
+  "lBdJBYq93CQ": {
+    "id": "lBdJBYq93CQ",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "A 52-second no-commentary highlight edit of Akali outplays, which is gameplay showcase rather than an explanation of combos."
+  },
+  "sMs3Clysq1M": {
+    "id": "sMs3Clysq1M",
+    "educational": true,
+    "score": 82,
+    "topic": "gaming",
+    "reason": "Chaptered guide explaining eight concrete ranked mistakes and how to fix them, including planning, jungle tracking, and engage timing."
+  },
+  "FHi18CBN_4U": {
+    "id": "FHi18CBN_4U",
+    "educational": false,
+    "score": 30,
+    "topic": "gaming",
+    "reason": "A tier list ranking ADCs by personal opinion; it gives opinions rather than teaching a skill, with only limited reasoning on damage and mobility."
+  },
+  "Bw06SQTDrcc": {
+    "id": "Bw06SQTDrcc",
+    "educational": false,
+    "score": 25,
+    "topic": "gaming",
+    "reason": "Rank 1 player's video titled around pathing, but the description is mostly links and promos with no visible explanation of the route itself."
+  },
+  "OGL67dJTfFs": {
+    "id": "OGL67dJTfFs",
+    "educational": true,
+    "score": 62,
+    "topic": "gaming",
+    "reason": "Described as an in-depth Lee Sin jungle gameplay guide for Season 16, though the description is mostly links and the title is hype-heavy."
+  },
+  "wepvefOuEkA": {
+    "id": "wepvefOuEkA",
+    "educational": true,
+    "score": 85,
+    "topic": "gaming",
+    "reason": "Explicit full jungle clear guide with timed blue-start pathing, rune choices, and a stated patch version, so the viewer learns a concrete route."
+  },
+  "U5aqdbdXL_c": {
+    "id": "U5aqdbdXL_c",
+    "educational": true,
+    "score": 58,
+    "topic": "gaming",
+    "reason": "Titled as a how-to for getting fed on Wukong jungle, but the description is thin and mostly links, leaving the actual content unclear."
+  },
+  "aHHjmG_6iYo": {
+    "id": "aHHjmG_6iYo",
+    "educational": true,
+    "score": 88,
+    "topic": "gaming",
+    "reason": "Full clear guide with timestamped sections covering the route, camp-by-camp explanation, and tips for the raptor-start Nidalee clear."
+  },
+  "B9SNbSaXC0k": {
+    "id": "B9SNbSaXC0k",
+    "educational": true,
+    "score": 60,
+    "topic": "gaming",
+    "reason": "Short coaching clip on pathing Graves jungle, which teaches a concrete route, though the 67-second length limits depth and the description is mostly promo."
+  },
+  "SuVMhxpcXLI": {
+    "id": "SuVMhxpcXLI",
+    "educational": true,
+    "score": 45,
+    "topic": "gaming",
+    "reason": "Titled as a correct Cho'Gath jungle guide, but the description is almost entirely links and promotions with no visible outline of the content."
+  },
+  "1i0G0mJh_so": {
+    "id": "1i0G0mJh_so",
+    "educational": true,
+    "score": 72,
+    "topic": "gaming",
+    "reason": "An in-depth Shaco jungle guide covering pathing and mechanics is a strategy guide that teaches gameplay, though the title is hype-heavy."
+  },
+  "_-QOC9AWrQY": {
+    "id": "_-QOC9AWrQY",
+    "educational": true,
+    "score": 72,
+    "topic": "gaming",
+    "reason": "A 'How 2 Shaco jungle' in-depth guide from the same creator teaches jungle strategy and mechanics, despite a casual title."
+  },
+  "3dtieJJ6W34": {
+    "id": "3dtieJJ6W34",
+    "educational": true,
+    "score": 70,
+    "topic": "gaming",
+    "reason": "An in-depth Vi jungle how-to with a pathing cheat sheet reference teaches gameplay strategy."
+  },
+  "jrTB_oKypwo": {
+    "id": "jrTB_oKypwo",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "A short explaining what happens physically when falling into a black hole, with sourced facts, teaches a real physics concept."
+  },
+  "bHbrVxkyr_g": {
+    "id": "bHbrVxkyr_g",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains why atmospheric pressure doesn't crush us, a genuine physics concept, though the short is brief and tag-heavy."
+  },
+  "9cGl1c81UY8": {
+    "id": "9cGl1c81UY8",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how sulfa drugs work by blocking folic acid production in bacteria, with cited sources, teaching a real biology and pharmacology concept."
+  },
+  "80Tkh7GKi3g": {
+    "id": "80Tkh7GKi3g",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Explains how quicksand forms and why struggling makes escape hard, a real physics explanation though the description is somewhat generic."
+  },
+  "e8OltNAnK1M": {
+    "id": "e8OltNAnK1M",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Covers hunger and thirst mechanisms including ghrelin and the hypothalamus, a real biology explanation albeit brief and fact-listy."
+  },
+  "Sw4PBZDTWuY": {
+    "id": "Sw4PBZDTWuY",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains Rayleigh scattering as the reason the sky is blue, a clear and genuine physics concept in a short."
+  },
+  "wVyDd7xDzKM": {
+    "id": "wVyDd7xDzKM",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Description outlines drag, cavitation, and kinetic energy transfer in water, teaching real fluid dynamics concepts despite a hype-style title."
+  },
+  "8ED5hNMjwGI": {
+    "id": "8ED5hNMjwGI",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Briefly explains the biology of muscle growth via stress, repair, and recovery, though it is very short."
+  },
+  "KRPSW_5dcV0": {
+    "id": "KRPSW_5dcV0",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Explains fission, chain reactions, and critical mass in a short animated breakdown of how a nuclear bomb works."
+  },
+  "_qlOCateE6A": {
+    "id": "_qlOCateE6A",
+    "educational": false,
+    "score": 20,
+    "topic": "science",
+    "reason": "Title promises an explanation of moon phases, but the description is generic channel boilerplate with no actual content detail."
+  },
+  "l8XyFvg6A8M": {
+    "id": "l8XyFvg6A8M",
+    "educational": true,
+    "score": 75,
+    "topic": "tech",
+    "reason": "A 3D animation explaining the components and sequence of a fighter jet ejection seat system."
+  },
+  "PyQmRNC-qeg": {
+    "id": "PyQmRNC-qeg",
+    "educational": true,
+    "score": 78,
+    "topic": "tech",
+    "reason": "Explains how a toilet tank's float and fill valve loop prevents overflow, a clear mechanical explanation."
+  },
+  "5w_sTJpsvi8": {
+    "id": "5w_sTJpsvi8",
+    "educational": true,
+    "score": 75,
+    "topic": "tech",
+    "reason": "Describes the working principle of an infrared sensor tap, from detection through solenoid valve control."
+  },
+  "--BbjYfsLkY": {
+    "id": "--BbjYfsLkY",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "Only a one-line fact about nitrogen in plane tires with little explanation and no real depth."
+  },
+  "GV0FIBFef-s": {
+    "id": "GV0FIBFef-s",
+    "educational": true,
+    "score": 77,
+    "topic": "science",
+    "reason": "Explains how Pascal's principle and hydraulic pressure multiply force in a hydraulic press."
+  },
+  "XjgXTYirVEM": {
+    "id": "XjgXTYirVEM",
+    "educational": true,
+    "score": 74,
+    "topic": "tech",
+    "reason": "A cutaway animation walking through the internal mechanism of a dry chemical powder fire extinguisher."
+  },
+  "I6ikUjx6-Cs": {
+    "id": "I6ikUjx6-Cs",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains how laminated glass and polycarbonate layers stop bullets, with a clear physical rationale."
+  },
+  "XbjNp4gnpZ8": {
+    "id": "XbjNp4gnpZ8",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A short 3D explainer of how a motorcycle kick starter and ratchet mechanism work, with a clear step-by-step description."
+  },
+  "iO28XdDz9m4": {
+    "id": "iO28XdDz9m4",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "A short animation explaining the internal mechanics of a ballpoint pen, with a clear description of how ink flows."
+  },
+  "ikqqw7Q7EmY": {
+    "id": "ikqqw7Q7EmY",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A 30-second construction timelapse-style short with vague promotional wording and little actual explanation of the process."
+  },
+  "VLwob7ufAqM": {
+    "id": "VLwob7ufAqM",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Names three concrete study techniques (active recall, spaced repetition, Pomodoro) but a 39-second short gives only shallow coverage."
+  },
+  "4iAuoE8vkVU": {
+    "id": "4iAuoE8vkVU",
+    "educational": true,
+    "score": 90,
+    "topic": "learning",
+    "reason": "A 14-minute evidence-based lecture on learning methods with chapters, research citations, and step-by-step technique explanations."
+  },
+  "ustHfEVCSdY": {
+    "id": "ustHfEVCSdY",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short with three named study techniques (25-minute rule, self-testing, teaching) but described only briefly with motivational filler."
+  },
+  "SU9rblkBg0g": {
+    "id": "SU9rblkBg0g",
+    "educational": true,
+    "score": 65,
+    "topic": "ai",
+    "reason": "Covers practical ChatGPT prompting techniques like ELI5 and quiz-me for studying, which are concrete and usable."
+  },
+  "2Le4iYpGaGo": {
+    "id": "2Le4iYpGaGo",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "Clickbait title ('500x faster') with a generic description and no concrete technique details."
+  },
+  "3MJC9QFHJy8": {
+    "id": "3MJC9QFHJy8",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "Mostly keyword-stuffed promotional content with vague 'smart tips' and no specific techniques named in the description."
+  },
+  "kzTsbDlM7GU": {
+    "id": "kzTsbDlM7GU",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "Names several real methods (active recall, Feynman technique, pre-reading questions) but the short appears to withhold detail and is mostly hype."
+  },
+  "IilpedKgkZM": {
+    "id": "IilpedKgkZM",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Short study tips on active recall and reading aloud, though the content is brief and generic with limited detail."
+  },
+  "vQIx5F8Nvfg": {
+    "id": "vQIx5F8Nvfg",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "Explains the chunking memory method in a short, though fairly thin, description of how to apply it."
+  },
+  "IhUbYdA80Fg": {
+    "id": "IhUbYdA80Fg",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Explains research-backed study techniques like retrieval practice, spaced repetition, and self-explanation in a science-based explainer."
+  },
+  "-bvAKUw5xU0": {
+    "id": "-bvAKUw5xU0",
+    "educational": false,
+    "score": 12,
+    "topic": "music",
+    "reason": "Mostly a short chord progression demo with a promotional MIDI pack link and little explanation of why it works."
+  },
+  "Qq2Mn6wLoTI": {
+    "id": "Qq2Mn6wLoTI",
+    "educational": true,
+    "score": 55,
+    "topic": "music",
+    "reason": "Poses a thoughtful question about harmonic complexity comparing Mozart and pop, offering some conceptual insight in a short format."
+  },
+  "_6NbA2Zw0Nc": {
+    "id": "_6NbA2Zw0Nc",
+    "educational": true,
+    "score": 65,
+    "topic": "music",
+    "reason": "Teaches how to count sharps and use the circle of fifths for key signatures, a concrete music theory skill."
+  },
+  "pJuWFAxFANk": {
+    "id": "pJuWFAxFANk",
+    "educational": true,
+    "score": 92,
+    "topic": "music",
+    "reason": "A full lesson on 90s R&B chord voicings and substitutions with detailed topic outline and theory explanation."
+  },
+  "Sw6HZ-o0XeQ": {
+    "id": "Sw6HZ-o0XeQ",
+    "educational": false,
+    "score": 25,
+    "topic": "music",
+    "reason": "Shows a chord sequence with a promotional link but explains little about the underlying theory beyond naming chords."
+  },
+  "r28i0e9MjR8": {
+    "id": "r28i0e9MjR8",
+    "educational": true,
+    "score": 90,
+    "topic": "music",
+    "reason": "A clear explainer covering harmony, triads, major versus minor, consonance, and progressions with chapters and a quiz."
+  },
+  "IgzG8tu_nCo": {
+    "id": "IgzG8tu_nCo",
+    "educational": true,
+    "score": 45,
+    "topic": "music",
+    "reason": "Briefly contrasts C major, C minor, and Cmaj7 by ear, teaching a little about chord quality but with minimal explanation."
+  },
+  "dhN3fuDED7I": {
+    "id": "dhN3fuDED7I",
+    "educational": true,
+    "score": 55,
+    "topic": "music",
+    "reason": "A 59-second short explaining the chord progression structure of Taylor Swift's Betty, which teaches a concrete music theory idea though briefly."
+  },
+  "vLxoqkm_Bl0": {
+    "id": "vLxoqkm_Bl0",
+    "educational": true,
+    "score": 92,
+    "topic": "music",
+    "reason": "An 11-minute piano lesson that explains and demonstrates chord progressions side by side, teaching how the songs relate and why they work."
+  },
+  "hOmDhA8UeqM": {
+    "id": "hOmDhA8UeqM",
+    "educational": true,
+    "score": 60,
+    "topic": "music",
+    "reason": "A short explaining the I-V-vi-IV pop progression with a piano demo, teaching a common chord pattern in under a minute."
+  },
+  "fJUDj8eNaW0": {
+    "id": "fJUDj8eNaW0",
+    "educational": false,
+    "score": 25,
+    "topic": "music",
+    "reason": "A 23-second short with a vague title and no description, offering only a chord progression with little explanation of what is being learned."
+  },
+  "FUGE6FInwJ4": {
+    "id": "FUGE6FInwJ4",
+    "educational": true,
+    "score": 85,
+    "topic": "music",
+    "reason": "A 9-minute beginner guitar lesson teaching concrete techniques for embellishing and improvising with open chords."
+  },
+  "eYy1Ygvfjmk": {
+    "id": "eYy1Ygvfjmk",
+    "educational": false,
+    "score": 30,
+    "topic": "music",
+    "reason": "A 94-second short titled Spanish Guitar Chords for Beginners with no description, so it may teach chords but offers little detail to confirm substance."
+  },
+  "dai-nOocuxY": {
+    "id": "dai-nOocuxY",
+    "educational": true,
+    "score": 45,
+    "topic": "music",
+    "reason": "A 6-second short showing a chord chart for 16 basic guitar chords, which is useful reference but very brief with limited explanation."
+  },
+  "eVS1EkxGTj0": {
+    "id": "eVS1EkxGTj0",
+    "educational": false,
+    "score": 30,
+    "topic": "music",
+    "reason": "An 8-second short with a title and description that is mostly keyword-stuffed, offering little actual teaching beyond a few chord names."
+  },
+  "mIs9SOA0yZM": {
+    "id": "mIs9SOA0yZM",
+    "educational": true,
+    "score": 50,
+    "topic": "music",
+    "reason": "A 9-second short teaching the chords and a basic approach to playing Love Story, though the content is very brief."
+  },
+  "MjXSCsFxyHA": {
+    "id": "MjXSCsFxyHA",
+    "educational": false,
+    "score": 25,
+    "topic": "music",
+    "reason": "A 9-second short with a keyword-heavy description and no real teaching content visible beyond a list of chord names."
+  },
+  "JcQch8AUtSI": {
+    "id": "JcQch8AUtSI",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "A guitar lesson teaching how to play nine songs with a capo on the 4th fret, with chord-level instruction and linked full lessons."
+  },
+  "-e_H8QcvPvY": {
+    "id": "-e_H8QcvPvY",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "The title indicates a guitar tutorial with easy chords for beginners on a specific song, though the description gives no detail beyond social links."
+  },
+  "DfuYYmo_RT0": {
+    "id": "DfuYYmo_RT0",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A very short clip titled as a barre chord technique hack, which may teach a useful tip but has no description and only 80 seconds to deliver substance."
+  }
+}
