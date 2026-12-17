@@ -10,12 +10,16 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "classify": "tsx --env-file-if-exists=.env scripts/classify.ts",
-    "pipeline": "npm run fetch && npm run classify"
+    "pipeline": "npm run fetch && npm run classify",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "dependencies": {

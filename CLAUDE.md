@@ -48,5 +48,8 @@ npm run typecheck    # tsc
 npm run fetch        # step 1: YouTube -> data/candidates.json (needs YOUTUBE_API_KEY in .env)
 npm run classify     # step 2: Claude -> data/verdicts.json + data/feed.json (needs ANTHROPIC_API_KEY)
 npm run pipeline     # both, in order
+npm run dev          # web app at localhost:5173 (serves data/feed.json)
+npm run build        # static site -> dist/ (feed.json copied in)
 ```
-Copy `.env.example` to `.env` for local runs. CI (`.github/workflows/ci.yml`) runs typecheck + tests on every PR.
+Copy `.env.example` to `.env` for local runs. CI (`.github/workflows/ci.yml`) runs typecheck + tests on every PR. `pages.yml` deploys the site on every push to main.
+Web app code lives in `web/src/`; keep DOM-free logic in `web/src/feed.ts` so it can be unit tested.
