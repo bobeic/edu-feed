@@ -1,10 +1,12 @@
 name: Deploy to GitHub Pages
 # Builds the web app with the latest data/feed.json and publishes it.
-# Runs on every push to main (including the nightly job's data commits).
+# Runs on every push to main, and is called by the nightly job after it updates the feed
+# (commits made by a workflow don't trigger other workflows, so it has to call this directly).
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call: # lets the nightly job redeploy after it commits new data
 permissions:
   contents: read
   pages: write
