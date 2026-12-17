@@ -1,0 +1,46 @@
+name: Nightly feed refresh
+# The "agent that works while you sleep": fetch new videos, let Claude judge them,
+# commit the updated feed, then redeploy the site.
+on:
+  schedule:
+    - cron: "0 4 * * *" # 04:00 UTC every day
+  workflow_dispatch:     # "Run workflow" button in the Actions tab, for a run on demand
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch candidates from YouTube
+        run: npm run fetch
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Classify with Claude
+        run: npm run classify
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Commit updated data
+        run: |
+          git config user.name "edu-feed bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Nightly feed refresh $(date -u +%F)"
+            git push
+          fi
+  deploy:
+    needs: refresh
+    uses: ./.github/workflows/pages.yml
