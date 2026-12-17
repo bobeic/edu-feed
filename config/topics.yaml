@@ -1,0 +1,26 @@
+# Search queries, to discover channels that aren't in channels.yaml yet.
+# Each search costs about 100 of the 10,000 daily quota units, so only `maxSearchesPerRun`
+# queries run each night, rotating through the list.
+maxSearchesPerRun: 15
+topics:
+  ai:
+    - how large language models work explained
+    - AI agents tutorial
+    - machine learning explained simply
+  fitness:
+    - hypertrophy training science
+    - exercise technique tutorial
+    - running form tips 5k
+    - nutrition evidence based
+  gaming:
+    - Wild Rift jungle guide
+    - Wild Rift macro guide
+    - League of Legends jungle pathing guide
+  science:
+    - science explained
+    - how things work engineering
+  learning:
+    - how to learn faster study techniques
+  music:
+    - pop music theory explained
+    - beginner guitar lesson chords

@@ -1,0 +1,26 @@
+# Trusted channels. Cheap to fetch (about 1 quota unit each), so prefer adding a channel here
+# over adding a search query. `handle` is the @name from the channel's URL.
+channels:
+  # AI
+  - { handle: "@3blue1brown", topic: ai }
+  - { handle: "@AndrejKarpathy", topic: ai }
+  - { handle: "@WelchLabsVideo", topic: ai }
+  - { handle: "@aiexplained-official", topic: ai }
+  - { handle: "@TwoMinutePapers", topic: ai }
+  - { handle: "@Fireship", topic: ai }
+  # Workout / health
+  - { handle: "@JeffNippard", topic: fitness }
+  - { handle: "@RenaissancePeriodization", topic: fitness }
+  - { handle: "@BuiltWithScience", topic: fitness }
+  - { handle: "@TheRunningChannel", topic: fitness }
+  # Gaming guides
+  - { handle: "@CoachCurtis", topic: gaming }
+  # General learning
+  - { handle: "@veritasium", topic: science }
+  - { handle: "@kurzgesagt", topic: science }
+  - { handle: "@SteveMould", topic: science }
+  - { handle: "@aliabdaal", topic: learning }
+  # Music
+  - { handle: "@JustinGuitar", topic: music }
+  - { handle: "@12tone", topic: music }
+  - { handle: "@AdamNeely", topic: music }
