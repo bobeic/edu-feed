@@ -83,8 +83,10 @@ capped (e.g. last 30 days).
 - Static site (no server), installable on the phone home screen (PWA).
 - Mode switch between Scroll and Watch. Defaults to Scroll on narrow screens and Watch on wide ones.
 - Embedded YouTube player.
-- 👍 / 👎 on every video, saved in the browser (localStorage). Already watched or 👎'd videos are hidden.
-- Later: export or sync feedback to the repo so the classifier can learn from it.
+- 👍 / 👎 on every video, saved in the browser (localStorage). 👎'd videos are hidden; watched ones move to the end.
+- **Send votes** button opens a prefilled GitHub issue (label `feedback`). The nightly job imports it into
+  `data/feedback.json`, removes 👎'd videos from the feed for every device, closes the issue, and gives Claude
+  the latest 👍/👎 as examples so the feed learns your taste.
 
 ## Build plan (one small PR each)
 

@@ -22,7 +22,7 @@ with Claude, and a static web app (Scroll mode for Shorts, Watch mode for long f
 ```
 config/      channels.yaml, topics.yaml (what to fetch), classifier.yaml (how strict)
 scripts/     fetch.ts, classify.ts         (nightly pipeline)
-data/        candidates.json, seen.json, verdicts.json, feed.json  (pipeline output, committed)
+data/        candidates.json, seen.json, verdicts.json, feed.json, feedback.json  (pipeline output, committed)
 web/         the Vite app
 .github/     workflows (nightly job, Pages deploy)
 ```
@@ -45,6 +45,7 @@ web/         the Vite app
 npm install          # once
 npm test             # Vitest, no network needed
 npm run typecheck    # tsc
+npm run import-feedback  # step 0: 👍/👎 issues -> data/feedback.json (Actions only)
 npm run fetch        # step 1: YouTube -> data/candidates.json (needs YOUTUBE_API_KEY in .env)
 npm run classify     # step 2: Claude -> data/verdicts.json + data/feed.json (needs ANTHROPIC_API_KEY)
 npm run pipeline     # both, in order

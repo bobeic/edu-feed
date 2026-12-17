@@ -13,6 +13,7 @@ import { parse } from "yaml";
 import type { Candidate } from "./lib/candidates.js";
 import { claudeClassifier, type Classifier, type Verdict } from "./lib/classifier.js";
 import { mergeFeed, passes, type ClassifierConfig, type FeedItem } from "./lib/feed.js";
+import { examplesFrom, type Vote } from "./lib/feedback.js";
 import type { FeedbackExample } from "./lib/prompt.js";
 import { readJson, writeJson } from "./lib/store.js";
 
@@ -29,8 +30,10 @@ export async function loadConfig(root: string): Promise<ClassifierConfig> {
 }
 
 export async function runClassify(opts: ClassifyOptions) {
-  const { root, examples = [], now = new Date(), log = console.log } = opts;
+  const { root, now = new Date(), log = console.log } = opts;
   const cfg = await loadConfig(root);
+  // Your recent 👍/👎 votes become examples in the prompt, so Claude learns your taste.
+  const examples = opts.examples ?? examplesFrom(await readJson<Record<string, Vote>>(join(root, "data/feedback.json"), {}));
   const classifier = opts.classifier ?? claudeClassifier(cfg.model);
 
   const candidatesPath = join(root, "data/candidates.json");
