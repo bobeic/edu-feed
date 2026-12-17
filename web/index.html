@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e0f13" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>edu-feed</title>
+  </head>
+  <body>
+    <header class="bar">
+      <span class="logo">edu<b>feed</b></span>
+      <nav class="modes" role="tablist">
+        <button data-mode="scroll" role="tab">Scroll</button>
+        <button data-mode="watch" role="tab">Watch</button>
+      </nav>
+    </header>
+    <main id="app"></main>
+    <dialog id="player"><div class="player-frame"></div><button class="close" aria-label="Close">✕</button></dialog>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

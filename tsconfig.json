@@ -6,7 +6,20 @@
     "strict": true,
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "types": [
+      "node",
+      "vite/client"
+    ],
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ]
   },
-  "include": ["scripts", "tests"]
+  "include": [
+    "scripts",
+    "tests",
+    "web/src",
+    "vite.config.ts"
+  ]
 }
