@@ -1349,5 +1349,124 @@
     "score": 45,
     "topic": "learning",
     "reason": "A very short clip titled as a barre chord technique hack, which may teach a useful tip but has no description and only 80 seconds to deliver substance."
+  },
+  "7GZkLqD6qJg": {
+    "id": "7GZkLqD6qJg",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "A news-style roundup of AI lab reports and hype about a hypothetical model with dramatic framing, though it digests research papers and could contain some substance."
+  },
+  "2L9-watj_fw": {
+    "id": "2L9-watj_fw",
+    "educational": true,
+    "score": 95,
+    "topic": "ai",
+    "reason": "A short explainer covering how LLMs are trained, generate tokens, and when not to use them, with concrete approximate numbers."
+  },
+  "fjt6n0IZ4pA": {
+    "id": "fjt6n0IZ4pA",
+    "educational": true,
+    "score": 93,
+    "topic": "ai",
+    "reason": "A walkthrough of tokens, logits, attention, temperature and inference with live demonstrations on a local model."
+  },
+  "oYPrhYiPaMY": {
+    "id": "oYPrhYiPaMY",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "An interview about a founder's business and marketing playbook, mostly anecdote and company story with limited transferable technical instruction."
+  },
+  "jyEgUPzSzA0": {
+    "id": "jyEgUPzSzA0",
+    "educational": false,
+    "score": 18,
+    "topic": "ai",
+    "reason": "A feature tour and hands-on impressions of a consumer app that is largely product showcase with promotional workshop links."
+  },
+  "A0RYmOuRGfo": {
+    "id": "A0RYmOuRGfo",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "An Indonesian tutorial on setting up a multi-agent AI office with step-by-step setup, though it is partly sponsored hosting promotion."
+  },
+  "1hnIPYZ8FGs": {
+    "id": "1hnIPYZ8FGs",
+    "educational": true,
+    "score": 80,
+    "topic": "ai",
+    "reason": "A long full course covering embeddings, RAG, agent design patterns, MCP and guardrails, which is substantive despite being a vendor course."
+  },
+  "YGrNXw5RB8k": {
+    "id": "YGrNXw5RB8k",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "A short no-code how-to for building a Claude agent, but the 48-second runtime and comment-gated steps give little real detail."
+  },
+  "yF91Io50jv8": {
+    "id": "yF91Io50jv8",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "A nutrition science short explaining that labeled calories and nutrients are not always fully absorbed, backed by cited research."
+  },
+  "bWari-LXz0o": {
+    "id": "bWari-LXz0o",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "A brief explanation of the chemistry of sticky note adhesive microspheres and their history, which teaches a real concept."
+  },
+  "GMZJ5vw5FXc": {
+    "id": "GMZJ5vw5FXc",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "A short explainer on ocean depth and the deepest points on Earth teaches a concrete fact-based concept, though it is brief."
+  },
+  "GIhnqAm4DyI": {
+    "id": "GIhnqAm4DyI",
+    "educational": true,
+    "score": 88,
+    "topic": "tech",
+    "reason": "The description details how a four-stroke single-cylinder engine works, with the cycle, valve train, and bore/stroke explained, so the viewer learns a real mechanical concept."
+  },
+  "8EzTfwR_0gc": {
+    "id": "8EzTfwR_0gc",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "The description names and explains specific evidence-based study techniques like retrieval practice, spaced practice, and interleaving with clear reasoning."
+  },
+  "w2I3M6HDd_Q": {
+    "id": "w2I3M6HDd_Q",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "The description outlines eight research-based learning methods with explanations of why each works, giving substantive learning content."
+  },
+  "393u17S2x1I": {
+    "id": "393u17S2x1I",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "It covers five study techniques with brief explanations, but the description is repetitive and the channel looks thin, so the depth is uncertain."
+  },
+  "FbE5lyLrNq8": {
+    "id": "FbE5lyLrNq8",
+    "educational": true,
+    "score": 62,
+    "topic": "ai",
+    "reason": "It shows specific ChatGPT prompt codes for studying and explains how to use them, which is a practical skill, though it is a short list of prompts rather than deep instruction."
+  },
+  "xAsfFgzOJxM": {
+    "id": "xAsfFgzOJxM",
+    "educational": true,
+    "score": 80,
+    "topic": "music",
+    "reason": "A 61-minute beginner music theory lesson on articulation markings like staccato, legato, and accents teaches real notation concepts."
   }
 }
