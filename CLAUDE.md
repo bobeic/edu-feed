@@ -52,5 +52,5 @@ npm run dev          # web app at localhost:5173 (serves data/feed.json)
 npm run build        # static site -> dist/ (feed.json copied in)
 ```
 Copy `.env.example` to `.env` for local runs. CI (`.github/workflows/ci.yml`) runs typecheck + tests on every PR. `pages.yml` deploys the site on every push to main.
-`nightly.yml` runs the pipeline at 04:00 UTC (or on demand from the Actions tab), commits `data/`, then calls `pages.yml`.
+`nightly.yml` runs the pipeline at 04:00 UTC (or on demand from the Actions tab), commits `data/`, then builds and deploys Pages in the same job.
 Web app code lives in `web/src/`; keep DOM-free logic in `web/src/feed.ts` so it can be unit tested.
