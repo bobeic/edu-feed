@@ -4,7 +4,7 @@ channels:
   # AI
   - { handle: "@3blue1brown", topic: ai }
   - { handle: "@AndrejKarpathy", topic: ai }
-  - { handle: "@WelchLabsVideo", topic: ai }
+  - { handle: "@WelchLabs", topic: ai }
   - { handle: "@aiexplained-official", topic: ai }
   - { handle: "@TwoMinutePapers", topic: ai }
   - { handle: "@Fireship", topic: ai }

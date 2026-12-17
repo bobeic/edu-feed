@@ -86,7 +86,7 @@ export async function runFetch(opts: FetchOptions) {
 
 // Run directly (not when imported by tests).
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const key = process.env.YOUTUBE_API_KEY;
+  const key = process.env.YOUTUBE_API_KEY?.trim();
   if (!key) {
     console.error("Missing YOUTUBE_API_KEY. Put it in .env (see .env.example) or the environment.");
     process.exit(1);

@@ -18,7 +18,10 @@ const BatchResult = z.object({ results: z.array(Verdict) });
 /** Anything that can judge a batch of videos. Tests pass a fake; the real one calls Claude. */
 export type Classifier = (videos: Candidate[], examples: FeedbackExample[]) => Promise<Verdict[]>;
 
-export function claudeClassifier(model: string, client = new Anthropic()): Classifier {
+// .trim(): a key pasted into GitHub secrets often picks up a trailing newline, which breaks the auth header.
+const defaultClient = () => new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY?.trim() });
+
+export function claudeClassifier(model: string, client = defaultClient()): Classifier {
   return async (videos, examples) => {
     const response = await client.messages.parse({
       model,
