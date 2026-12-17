@@ -8,7 +8,9 @@
   "scripts": {
     "fetch": "tsx --env-file-if-exists=.env scripts/fetch.ts",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "classify": "tsx --env-file-if-exists=.env scripts/classify.ts",
+    "pipeline": "npm run fetch && npm run classify"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
@@ -17,6 +19,8 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "yaml": "^2.9.1"
+    "@anthropic-ai/sdk": "^1.22.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
   }
 }
