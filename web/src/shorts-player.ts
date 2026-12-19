@@ -1,101 +1,125 @@
-// Shorts playback via YouTube's official IFrame Player API.
+// One YouTube player for the whole Scroll mode, reused for every Short.
 //
-// Why not just `?autoplay=1` on the embed URL? iOS (especially a home-screen web app) often ignores it.
-// The API lets us wait until the player says it's ready, then mute + call playVideo(), which iOS allows
-// for muted video. If playback still hasn't started shortly after, we show a big "tap to play" button:
-// a tap is a user gesture, which iOS always accepts.
+// iOS only lets a page start video after the person has tapped, and it remembers that permission
+// per player. Creating a fresh player for each Short threw the permission away every time, so every
+// Short needed its own tap. Now there's a single player: after your first tap, swiping just calls
+// loadVideoById() on the same player, and iOS keeps playing (even with sound on).
+//
+// The player sits in a fixed layer behind the scrolling slides and ignores touches
+// (pointer-events: none), so swipes go to the feed. Tapping a slide toggles play/pause instead.
 
 interface YTPlayer {
   playVideo(): void;
   pauseVideo(): void;
+  loadVideoById(id: string): void;
+  cueVideoById(id: string): void;
   mute(): void;
   unMute(): void;
   getPlayerState(): number;
-  destroy(): void;
 }
 interface YTNamespace {
   Player: new (el: HTMLElement, opts: Record<string, unknown>) => YTPlayer;
-  PlayerState: { PLAYING: number };
 }
 declare global {
   interface Window { YT?: YTNamespace; onYouTubeIframeAPIReady?: () => void }
 }
 
+const PLAYING = 1;
+const ENDED = 0;
+
 let apiReady: Promise<YTNamespace> | null = null;
 function loadApi(): Promise<YTNamespace> {
-  if (!apiReady) {
-    apiReady = new Promise((resolve) => {
-      if (window.YT?.Player) return resolve(window.YT);
-      window.onYouTubeIframeAPIReady = () => resolve(window.YT!);
-      const s = document.createElement("script");
-      s.src = "https://www.youtube.com/iframe_api";
-      document.head.append(s);
-    });
-  }
+  apiReady ??= new Promise((resolve) => {
+    if (window.YT?.Player) return resolve(window.YT);
+    window.onYouTubeIframeAPIReady = () => resolve(window.YT!);
+    const s = document.createElement("script");
+    s.src = "https://www.youtube.com/iframe_api";
+    document.head.append(s);
+  });
   return apiReady;
 }
 
-const PLAYING = 1;
-const players = new Set<ShortPlayer>();
-
-export class ShortPlayer {
+export class ShortsPlayer {
   private player: YTPlayer | null = null;
-  private destroyed = false;
-  private tapButton: HTMLButtonElement;
+  private ready: Promise<void>;
+  private current: string | null = null;
+  private wantPlaying = true;
+  private tapHint: HTMLButtonElement;
+  private hintTimer = 0;
 
-  constructor(private container: HTMLElement, videoId: string, private soundOn: () => boolean) {
+  constructor(private layer: HTMLElement, private soundOn: () => boolean) {
     const mount = document.createElement("div");
-    container.append(mount);
-    this.tapButton = document.createElement("button");
-    this.tapButton.className = "tap-play";
-    this.tapButton.textContent = "▶";
-    this.tapButton.setAttribute("aria-label", "Play");
-    this.tapButton.hidden = true;
-    this.tapButton.onclick = () => this.play();
-    container.append(this.tapButton);
-    players.add(this);
+    layer.append(mount);
+    this.tapHint = document.createElement("button");
+    this.tapHint.className = "tap-play";
+    this.tapHint.textContent = "▶";
+    this.tapHint.setAttribute("aria-label", "Play");
+    this.tapHint.hidden = true;
+    this.tapHint.onclick = () => this.play();
+    document.body.append(this.tapHint);
 
-    loadApi().then((YT) => {
-      if (this.destroyed) return;
-      this.player = new YT.Player(mount, {
-        videoId,
-        host: "https://www.youtube-nocookie.com",
-        width: "100%",
-        height: "100%",
-        playerVars: { autoplay: 1, mute: 1, playsinline: 1, loop: 1, playlist: videoId, rel: 0, modestbranding: 1, origin: location.origin },
-        events: {
-          onReady: () => {
-            this.play();
-            // If iOS still blocked it, offer a tap.
-            setTimeout(() => { if (!this.destroyed && this.player?.getPlayerState() !== PLAYING) this.tapButton.hidden = false; }, 1500);
-          },
-          onStateChange: (e: { data: number }) => { if (e.data === PLAYING) this.tapButton.hidden = true; },
-        },
-      });
-    });
+    this.ready = loadApi().then(
+      (YT) =>
+        new Promise<void>((resolve) => {
+          this.player = new YT.Player(mount, {
+            host: "https://www.youtube-nocookie.com",
+            width: "100%",
+            height: "100%",
+            playerVars: { playsinline: 1, rel: 0, modestbranding: 1, controls: 0, mute: 1, origin: location.origin },
+            events: {
+              onReady: () => resolve(),
+              onStateChange: (e: { data: number }) => {
+                if (e.data === PLAYING) this.tapHint.hidden = true;
+                if (e.data === ENDED && this.wantPlaying) this.player?.playVideo(); // loop the Short
+              },
+            },
+          });
+        }),
+    );
   }
 
+  /** Show this Short. Reuses the same player, so permission from an earlier tap carries over. */
+  async show(id: string) {
+    await this.ready;
+    if (this.current === id) return;
+    this.current = id;
+    this.wantPlaying = true;
+    this.applySound();
+    this.player!.loadVideoById(id); // loads and starts playing
+    clearTimeout(this.hintTimer);
+    // If iOS blocked playback (no tap yet this session), offer one.
+    this.hintTimer = window.setTimeout(() => {
+      if (this.player!.getPlayerState() !== PLAYING) this.tapHint.hidden = false;
+    }, 1500);
+  }
+
+  /** Called from a tap, which counts as a user gesture on iOS. */
   play() {
     if (!this.player) return;
-    this.player.mute(); // muted start is what mobile browsers allow
+    this.wantPlaying = true;
+    this.applySound();
     this.player.playVideo();
-    if (this.soundOn()) this.player.unMute();
   }
 
-  setSound(on: boolean) {
+  toggle() {
     if (!this.player) return;
-    if (on) this.player.unMute();
+    if (this.player.getPlayerState() === PLAYING) {
+      this.wantPlaying = false;
+      this.player.pauseVideo();
+    } else this.play();
+  }
+
+  stop() {
+    this.wantPlaying = false;
+    this.current = null;
+    clearTimeout(this.hintTimer);
+    this.tapHint.hidden = true;
+    this.player?.pauseVideo();
+  }
+
+  applySound() {
+    if (!this.player) return;
+    if (this.soundOn()) this.player.unMute();
     else this.player.mute();
-  }
-
-  destroy() {
-    this.destroyed = true;
-    players.delete(this);
-    this.player?.destroy();
-    this.container.replaceChildren();
-  }
-
-  static setSoundAll(on: boolean) {
-    players.forEach((p) => p.setSound(on));
   }
 }
