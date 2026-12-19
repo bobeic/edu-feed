@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { defaultMode, embedUrl, playerCommand, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem } from "../web/src/feed.js";
+import { defaultMode, embedUrl, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem } from "../web/src/feed.js";
 
 const item = (id: string, isShort: boolean, topic = "ai"): FeedItem => ({
   id, url: "", title: id, channelTitle: "c", publishedAt: "2026-12-15T00:00:00Z", durationSeconds: isShort ? 40 : 600,
@@ -50,6 +50,14 @@ describe("web feed helpers", () => {
     expect(u.searchParams.get("autoplay")).toBe("1");
     expect(u.searchParams.get("enablejsapi")).toBe("1");
     expect(u.searchParams.get("origin")).toBe("https://bobeic.github.io");
-    expect(JSON.parse(playerCommand("unMute"))).toEqual({ event: "command", func: "unMute", args: [] });
+  });
+});
+
+import { isNewer } from "../web/src/update.js";
+describe("update check", () => {
+  it("only reloads for a different deployed build", () => {
+    expect(isNewer("b2", "b1")).toBe(true);
+    expect(isNewer("b1", "b1")).toBe(false);
+    expect(isNewer(undefined, "b1")).toBe(false);
   });
 });
