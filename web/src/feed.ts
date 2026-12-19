@@ -40,10 +40,15 @@ export function topicsIn(items: FeedItem[]): string[] {
   return [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => t);
 }
 
-export function embedUrl(id: string, opts: { autoplay?: boolean; mute?: boolean; loop?: boolean } = {}): string {
+export function embedUrl(
+  id: string,
+  opts: { autoplay?: boolean; mute?: boolean; loop?: boolean; jsApi?: boolean; origin?: string } = {},
+): string {
   const p = new URLSearchParams({ playsinline: "1", rel: "0", modestbranding: "1" });
   if (opts.autoplay) p.set("autoplay", "1");
   if (opts.mute) p.set("mute", "1");
+  if (opts.jsApi) p.set("enablejsapi", "1"); // lets the page send it commands (mute/unmute)
+  if (opts.origin) p.set("origin", opts.origin);
   if (opts.loop) { p.set("loop", "1"); p.set("playlist", id); }
   return `https://www.youtube-nocookie.com/embed/${id}?${p}`;
 }
@@ -51,4 +56,9 @@ export function embedUrl(id: string, opts: { autoplay?: boolean; mute?: boolean;
 /** Display name for a topic label ("ai" -> "AI", "fitness" -> "Fitness"). */
 export function topicLabel(t: string): string {
   return t.length <= 2 ? t.toUpperCase() : t[0].toUpperCase() + t.slice(1);
+}
+
+/** A message for a YouTube embed made with enablejsapi=1 (sent with iframe.contentWindow.postMessage). */
+export function playerCommand(func: "mute" | "unMute" | "playVideo" | "pauseVideo"): string {
+  return JSON.stringify({ event: "command", func, args: [] });
 }
