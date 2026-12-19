@@ -58,7 +58,3 @@ export function topicLabel(t: string): string {
   return t.length <= 2 ? t.toUpperCase() : t[0].toUpperCase() + t.slice(1);
 }
 
-/** A message for a YouTube embed made with enablejsapi=1 (sent with iframe.contentWindow.postMessage). */
-export function playerCommand(func: "mute" | "unMute" | "playVideo" | "pauseVideo"): string {
-  return JSON.stringify({ event: "command", func, args: [] });
-}

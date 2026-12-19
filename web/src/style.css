@@ -89,3 +89,10 @@ body[data-mode="scroll"] .chips { position: fixed; top: var(--bar); inset-inline
 }
 .slide .sound-btn, .slide .thumb-btn { width: 50px; height: 50px; background: rgb(0 0 0 / 0.55); border: 1px solid rgb(255 255 255 / 0.18); font-size: 21px; }
 .sound-btn { border-radius: 999px; }
+
+.frame { position: relative; }
+.frame > div, .frame iframe { width: 100%; height: 100%; border: 0; }
+.tap-play {
+  position: absolute; inset: 0; margin: auto; width: 88px; height: 88px; border-radius: 999px;
+  background: rgb(0 0 0 / 0.6); color: #fff; font-size: 36px; border: 1px solid rgb(255 255 255 / 0.25);
+}

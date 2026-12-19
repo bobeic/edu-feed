@@ -20,9 +20,29 @@ function feedJson(): Plugin {
   };
 }
 
+// A unique id per build. The app knows its own id, and version.json holds the deployed one,
+// so an installed app can tell when it's out of date (see web/src/update.ts).
+const BUILD_ID = new Date().toISOString();
+
+function versionJson(): Plugin {
+  return {
+    name: "version-json",
+    configureServer(server) {
+      server.middlewares.use("/version.json", (_req, res) => {
+        res.setHeader("Content-Type", "application/json");
+        res.end(JSON.stringify({ build: BUILD_ID }));
+      });
+    },
+    generateBundle() {
+      this.emitFile({ type: "asset", fileName: "version.json", source: JSON.stringify({ build: BUILD_ID }) });
+    },
+  };
+}
+
 export default defineConfig({
+  define: { __BUILD_ID__: JSON.stringify(BUILD_ID) },
   root: "web",
   base: "./", // works at bobeic.github.io/edu-feed/ and locally
   build: { outDir: "../dist", emptyOutDir: true },
-  plugins: [feedJson()],
+  plugins: [feedJson(), versionJson()],
 });

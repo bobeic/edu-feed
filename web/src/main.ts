@@ -1,6 +1,8 @@
 import "./style.css";
-import { defaultMode, embedUrl, formatDuration, itemsFor, playerCommand, topicLabel, topicsIn, type FeedItem, type Mode } from "./feed.js";
+import { defaultMode, embedUrl, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem, type Mode } from "./feed.js";
 import * as votes from "./votes.js";
+import { ShortPlayer } from "./shorts-player.js";
+import { startUpdateChecks } from "./update.js";
 
 const app = document.getElementById("app")!;
 const player = document.getElementById("player") as HTMLDialogElement;
@@ -38,23 +40,8 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: 
   return e;
 }
 
-// Phones (iPhones especially) only autoplay video that starts muted. Shorts therefore always start muted,
-// and if you've turned sound on we unmute straight after load. The 🔊 button is a tap, which browsers allow.
+// Shorts start muted (the only way phones allow autoplay); the remembered 🔊 button unmutes them.
 let soundOn = localStorage.getItem("sound") === "on";
-
-function send(f: HTMLIFrameElement, func: Parameters<typeof playerCommand>[0]) {
-  f.contentWindow?.postMessage(playerCommand(func), "*");
-}
-
-function shortFrame(id: string): HTMLIFrameElement {
-  const f = el("iframe");
-  f.src = embedUrl(id, { autoplay: true, mute: true, loop: true, jsApi: true, origin: location.origin });
-  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-  f.title = "YouTube Short";
-  // The player needs a moment after load before it accepts commands.
-  f.addEventListener("load", () => { if (soundOn) [300, 1000, 2000].forEach((ms) => setTimeout(() => send(f, "unMute"), ms)); });
-  return f;
-}
 
 function soundButton(): HTMLButtonElement {
   const b = el("button", "sound-btn");
@@ -66,7 +53,7 @@ function soundButton(): HTMLButtonElement {
   b.onclick = () => {
     soundOn = !soundOn;
     localStorage.setItem("sound", soundOn ? "on" : "off");
-    document.querySelectorAll<HTMLIFrameElement>(".frame iframe").forEach((f) => send(f, soundOn ? "unMute" : "mute"));
+    ShortPlayer.setSoundAll(soundOn);
     paint();
     document.querySelectorAll(".sound-btn").forEach((x) => { x.textContent = b.textContent; });
   };
@@ -135,17 +122,19 @@ function empty(): HTMLElement {
 function renderScroll(items: FeedItem[]) {
   const list = el("div", "scroll");
   const timers = new Map<string, number>();
+  const live = new Map<string, ShortPlayer>();
   const observer = new IntersectionObserver((entries) => {
     for (const { target, isIntersecting } of entries) {
       const slide = target as HTMLElement;
       const frame = slide.querySelector(".frame")!;
       const id = slide.dataset.id!;
-      if (isIntersecting && !frame.firstChild) {
-        frame.append(shortFrame(id));
+      if (isIntersecting && !live.has(id)) {
+        live.set(id, new ShortPlayer(frame as HTMLElement, id, () => soundOn));
         timers.set(id, window.setTimeout(() => setState(votes.markWatched(state, id)), 3000));
       }
       if (!isIntersecting) {
-        frame.replaceChildren(); // stop playback + free memory
+        live.get(id)?.destroy(); // stop playback + free memory
+        live.delete(id);
         clearTimeout(timers.get(id));
       }
     }
@@ -225,3 +214,5 @@ async function load() {
 }
 updateSync();
 load();
+// Home-screen web apps have no reload button: check for a new version (and fresh videos) whenever the app is reopened.
+startUpdateChecks(load);
