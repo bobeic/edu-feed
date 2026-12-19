@@ -1,5 +1,5 @@
 import "./style.css";
-import { defaultMode, embedUrl, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem, type Mode } from "./feed.js";
+import { defaultMode, embedUrl, formatDuration, itemsFor, playerCommand, topicLabel, topicsIn, type FeedItem, type Mode } from "./feed.js";
 import * as votes from "./votes.js";
 
 const app = document.getElementById("app")!;
@@ -36,6 +36,41 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: 
   if (cls) e.className = cls;
   if (text !== undefined) e.textContent = text;
   return e;
+}
+
+// Phones (iPhones especially) only autoplay video that starts muted. Shorts therefore always start muted,
+// and if you've turned sound on we unmute straight after load. The 🔊 button is a tap, which browsers allow.
+let soundOn = localStorage.getItem("sound") === "on";
+
+function send(f: HTMLIFrameElement, func: Parameters<typeof playerCommand>[0]) {
+  f.contentWindow?.postMessage(playerCommand(func), "*");
+}
+
+function shortFrame(id: string): HTMLIFrameElement {
+  const f = el("iframe");
+  f.src = embedUrl(id, { autoplay: true, mute: true, loop: true, jsApi: true, origin: location.origin });
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.title = "YouTube Short";
+  // The player needs a moment after load before it accepts commands.
+  f.addEventListener("load", () => { if (soundOn) [300, 1000, 2000].forEach((ms) => setTimeout(() => send(f, "unMute"), ms)); });
+  return f;
+}
+
+function soundButton(): HTMLButtonElement {
+  const b = el("button", "sound-btn");
+  const paint = () => {
+    b.textContent = soundOn ? "🔊" : "🔇";
+    b.setAttribute("aria-label", soundOn ? "Mute" : "Turn sound on");
+  };
+  paint();
+  b.onclick = () => {
+    soundOn = !soundOn;
+    localStorage.setItem("sound", soundOn ? "on" : "off");
+    document.querySelectorAll<HTMLIFrameElement>(".frame iframe").forEach((f) => send(f, soundOn ? "unMute" : "mute"));
+    paint();
+    document.querySelectorAll(".sound-btn").forEach((x) => { x.textContent = b.textContent; });
+  };
+  return b;
 }
 
 function iframe(id: string, autoplay: boolean): HTMLIFrameElement {
@@ -106,7 +141,7 @@ function renderScroll(items: FeedItem[]) {
       const frame = slide.querySelector(".frame")!;
       const id = slide.dataset.id!;
       if (isIntersecting && !frame.firstChild) {
-        frame.append(iframe(id, true));
+        frame.append(shortFrame(id));
         timers.set(id, window.setTimeout(() => setState(votes.markWatched(state, id)), 3000));
       }
       if (!isIntersecting) {
@@ -119,7 +154,9 @@ function renderScroll(items: FeedItem[]) {
   for (const item of items) {
     const slide = el("section", "slide");
     slide.dataset.id = item.id;
-    slide.append(el("div", "frame"), meta(item, false), thumbs(item));
+    const side = thumbs(item);
+    side.prepend(soundButton());
+    slide.append(el("div", "frame"), meta(item, false), side);
     list.append(slide);
     observer.observe(slide);
   }

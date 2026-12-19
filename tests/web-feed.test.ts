@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { defaultMode, embedUrl, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem } from "../web/src/feed.js";
+import { defaultMode, embedUrl, playerCommand, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem } from "../web/src/feed.js";
 
 const item = (id: string, isShort: boolean, topic = "ai"): FeedItem => ({
   id, url: "", title: id, channelTitle: "c", publishedAt: "2026-12-15T00:00:00Z", durationSeconds: isShort ? 40 : 600,
@@ -42,5 +42,14 @@ describe("web feed helpers", () => {
   it("labels topics nicely", () => {
     expect(topicLabel("ai")).toBe("AI");
     expect(topicLabel("fitness")).toBe("Fitness");
+  });
+
+  it("builds a muted, scriptable embed for Shorts (needed for iPhone autoplay)", () => {
+    const u = new URL(embedUrl("abc", { autoplay: true, mute: true, jsApi: true, origin: "https://bobeic.github.io" }));
+    expect(u.searchParams.get("mute")).toBe("1");
+    expect(u.searchParams.get("autoplay")).toBe("1");
+    expect(u.searchParams.get("enablejsapi")).toBe("1");
+    expect(u.searchParams.get("origin")).toBe("https://bobeic.github.io");
+    expect(JSON.parse(playerCommand("unMute"))).toEqual({ event: "command", func: "unMute", args: [] });
   });
 });
