@@ -1,5 +1,6 @@
 import "./style.css";
 import { defaultMode, embedUrl, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem, type Mode } from "./feed.js";
+import * as votes from "./votes.js";
 
 const app = document.getElementById("app")!;
 const player = document.getElementById("player") as HTMLDialogElement;
@@ -8,6 +9,26 @@ const modeButtons = document.querySelectorAll<HTMLButtonElement>(".modes button"
 let feed: FeedItem[] = [];
 let mode: Mode = defaultMode(window.innerWidth, localStorage.getItem("mode"));
 let topic: string | null = null;
+let state = votes.load(localStorage);
+const syncButton = document.getElementById("sync") as HTMLButtonElement;
+
+function setState(next: votes.State) {
+  state = next;
+  votes.save(localStorage, state);
+  updateSync();
+}
+
+function updateSync() {
+  const n = votes.unsynced(state).length;
+  syncButton.hidden = n === 0;
+  syncButton.textContent = `Send ${n} vote${n === 1 ? "" : "s"}`;
+}
+
+syncButton.onclick = () => {
+  const pending = votes.unsynced(state);
+  window.open(votes.issueUrl(pending), "_blank", "noopener");
+  setState(votes.markSynced(state, pending.map((v) => v.id)));
+};
 
 /** Tiny element helper. Text always goes through textContent, so titles can't inject HTML. */
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
@@ -26,7 +47,25 @@ function iframe(id: string, autoplay: boolean): HTMLIFrameElement {
   return f;
 }
 
-function meta(item: FeedItem): HTMLElement {
+function thumbs(item: FeedItem): HTMLElement {
+  const box = el("div", "thumbs");
+  const make = (vote: "up" | "down", icon: string, label: string) => {
+    const b = el("button", "thumb-btn", icon);
+    b.setAttribute("aria-label", label);
+    b.setAttribute("aria-pressed", String(state.votes[item.id]?.vote === vote));
+    b.onclick = (e) => {
+      e.stopPropagation(); // don't open the player in Watch mode
+      setState(votes.toggleVote(state, item, vote));
+      if (state.votes[item.id]?.vote === "down") render(); // 👎 hides it
+      else box.querySelectorAll("button").forEach((x, i) => x.setAttribute("aria-pressed", String(state.votes[item.id]?.vote === (i ? "down" : "up"))));
+    };
+    return b;
+  };
+  box.append(make("up", "👍", "More like this"), make("down", "👎", "Not for me"));
+  return box;
+}
+
+function meta(item: FeedItem, withThumbs = true): HTMLElement {
   const m = el("div", "meta");
   m.append(
     el("span", "topic", item.verdict.topic),
@@ -34,6 +73,7 @@ function meta(item: FeedItem): HTMLElement {
     el("p", "channel", item.channelTitle),
     el("p", "reason", item.verdict.reason),
   );
+  if (withThumbs) m.append(thumbs(item));
   return m;
 }
 
@@ -59,19 +99,27 @@ function empty(): HTMLElement {
 // ── Scroll mode: one Short per screen, swipe up for the next. Only the visible one has a player.
 function renderScroll(items: FeedItem[]) {
   const list = el("div", "scroll");
+  const timers = new Map<string, number>();
   const observer = new IntersectionObserver((entries) => {
     for (const { target, isIntersecting } of entries) {
       const slide = target as HTMLElement;
       const frame = slide.querySelector(".frame")!;
-      if (isIntersecting && !frame.firstChild) frame.append(iframe(slide.dataset.id!, true));
-      if (!isIntersecting) frame.replaceChildren(); // stop playback + free memory
+      const id = slide.dataset.id!;
+      if (isIntersecting && !frame.firstChild) {
+        frame.append(iframe(id, true));
+        timers.set(id, window.setTimeout(() => setState(votes.markWatched(state, id)), 3000));
+      }
+      if (!isIntersecting) {
+        frame.replaceChildren(); // stop playback + free memory
+        clearTimeout(timers.get(id));
+      }
     }
   }, { threshold: 0.6 });
 
   for (const item of items) {
     const slide = el("section", "slide");
     slide.dataset.id = item.id;
-    slide.append(el("div", "frame"), meta(item));
+    slide.append(el("div", "frame"), meta(item, false), thumbs(item));
     list.append(slide);
     observer.observe(slide);
   }
@@ -82,7 +130,9 @@ function renderScroll(items: FeedItem[]) {
 function renderWatch(items: FeedItem[]) {
   const grid = el("div", "grid");
   for (const item of items) {
-    const card = el("button", "card");
+    const card = el("div", "card");
+    card.tabIndex = 0;
+    card.setAttribute("role", "button");
     const thumb = el("div", "thumb");
     const img = el("img");
     img.src = item.thumbnail;
@@ -90,7 +140,9 @@ function renderWatch(items: FeedItem[]) {
     img.loading = "lazy";
     thumb.append(img, el("span", "dur", formatDuration(item.durationSeconds)));
     card.append(thumb, meta(item));
-    card.onclick = () => openPlayer(item.id);
+    card.onclick = () => { openPlayer(item.id); setState(votes.markWatched(state, item.id)); };
+    card.onkeydown = (e) => { if (e.key === "Enter" && e.target === card) card.click(); };
+    if (state.watched[item.id]) card.classList.add("watched");
     grid.append(card);
   }
   app.append(grid);
@@ -109,7 +161,7 @@ function render() {
   modeButtons.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.mode === mode)));
   const all = itemsFor(mode, feed);
   if (topic && !all.some((i) => i.verdict.topic === topic)) topic = null;
-  const items = itemsFor(mode, feed, topic);
+  const items = votes.visible(itemsFor(mode, feed, topic), state);
   app.replaceChildren();
   if (all.length) app.append(topicChips(all));
   if (!items.length) app.append(empty());
@@ -134,4 +186,5 @@ async function load() {
   }
   render();
 }
+updateSync();
 load();

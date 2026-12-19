@@ -13,7 +13,8 @@
     "pipeline": "npm run fetch && npm run classify",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "import-feedback": "tsx scripts/import-feedback.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

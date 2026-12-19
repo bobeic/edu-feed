@@ -1,5 +1,5 @@
 name: Nightly feed refresh
-# The "agent that works while you sleep": fetch new videos, let Claude judge them,
+# The "agent that works while you sleep": import your votes, fetch new videos, let Claude judge them,
 # commit the updated feed, then redeploy the site, all in one job.
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
   workflow_dispatch:     # "Run workflow" button in the Actions tab, for a run on demand
 permissions:
   contents: write
+  issues: write # read 👍/👎 feedback issues and close them
   pages: write
   id-token: write
 concurrency:
@@ -25,6 +26,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Import 👍/👎 feedback from issues
+        run: npm run import-feedback
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Fetch candidates from YouTube
         run: npm run fetch
         env:
