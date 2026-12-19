@@ -1839,5 +1839,327 @@
     "score": 20,
     "topic": "music",
     "reason": "A 7-second short with no description of content beyond a title and tag list, offering essentially no teachable payoff."
+  },
+  "I0wufgGa6VI": {
+    "id": "I0wufgGa6VI",
+    "educational": true,
+    "score": 82,
+    "topic": "tech",
+    "reason": "Explains the origin of the Year 2038 problem in 32-bit time, a concrete technical concept, though the description is partly promotional."
+  },
+  "Is7ze0p8Dgg": {
+    "id": "Is7ze0p8Dgg",
+    "educational": true,
+    "score": 85,
+    "topic": "ai",
+    "reason": "Beginner tutorial explaining how LLMs work, covering tokens, embeddings, attention, and transformers."
+  },
+  "VFDFoTS-xxc": {
+    "id": "VFDFoTS-xxc",
+    "educational": true,
+    "score": 93,
+    "topic": "ai",
+    "reason": "Detailed, chaptered explainer of LLM internals including tokens, attention, sampling, KV cache, and RLHF."
+  },
+  "aMmuJw0mwj4": {
+    "id": "aMmuJw0mwj4",
+    "educational": true,
+    "score": 88,
+    "topic": "ai",
+    "reason": "Chaptered walkthrough of LLM mechanics like tokens, embeddings, attention, and hallucinations with clear takeaways."
+  },
+  "hkMvZsa8s8g": {
+    "id": "hkMvZsa8s8g",
+    "educational": false,
+    "score": 12,
+    "topic": "ai",
+    "reason": "Description is a product introduction for a tool with no concrete teaching content, reading as promotion for Director and Cloudroom."
+  },
+  "Dr222Xcx1xM": {
+    "id": "Dr222Xcx1xM",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Product showcase of Gemini Agent use cases; some practical demos but mainly feature promotion with limited transferable instruction."
+  },
+  "VqHuMTX4FHc": {
+    "id": "VqHuMTX4FHc",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Short vague pitch that withholds the actual method behind a comment-for-guide funnel, with little concrete teaching in the description."
+  },
+  "lWkuR6KHtvE": {
+    "id": "lWkuR6KHtvE",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Describes a free course on building AI agents with ADK, MCP, and multi-agent systems, but it is a course promo rather than direct teaching."
+  },
+  "l-9S3vk3RP4": {
+    "id": "l-9S3vk3RP4",
+    "educational": true,
+    "score": 80,
+    "topic": "ai",
+    "reason": "Concise explainer of supervised, unsupervised, and reinforcement learning with clear examples, though it is a short overview from a training company."
+  },
+  "W7c_W-q7DM4": {
+    "id": "W7c_W-q7DM4",
+    "educational": true,
+    "score": 88,
+    "topic": "ai",
+    "reason": "Thorough animated explainer covering how models learn, neural networks, and limitations, with a clear chaptered structure."
+  },
+  "bCudSwVNtyE": {
+    "id": "bCudSwVNtyE",
+    "educational": true,
+    "score": 92,
+    "topic": "ai",
+    "reason": "A clear explainer with chapters covering what AI and machine learning are, how learning works, and deep learning concepts, with sources cited."
+  },
+  "OVngwQWhEBc": {
+    "id": "OVngwQWhEBc",
+    "educational": true,
+    "score": 88,
+    "topic": "fitness",
+    "reason": "Evidence-based explanation of training frequency, volume, full body vs split routines, and progressive overload with research references."
+  },
+  "ROTak8Rhlio": {
+    "id": "ROTak8Rhlio",
+    "educational": true,
+    "score": 45,
+    "topic": "fitness",
+    "reason": "A short that briefly explains muscle growth occurring during rest and that soreness isn't growth, but it is very brief with little detail."
+  },
+  "1MraPqts734": {
+    "id": "1MraPqts734",
+    "educational": true,
+    "score": 60,
+    "topic": "fitness",
+    "reason": "Title promises common lunge mistakes and correct form, but the 5-second length likely offers too little actual instruction to learn from."
+  },
+  "N5un1rT7do0": {
+    "id": "N5un1rT7do0",
+    "educational": false,
+    "score": 10,
+    "topic": "fitness",
+    "reason": "A 16-second aerial clip with no description or detail, giving no evident concept or instruction to learn."
+  },
+  "Nb2UrJQoI1s": {
+    "id": "Nb2UrJQoI1s",
+    "educational": true,
+    "score": 50,
+    "topic": "fitness",
+    "reason": "A short handstand tutorial with steps, though the 15-second length and keyword-stuffed description limit how much can actually be learned."
+  },
+  "_4oJvbaGTzk": {
+    "id": "_4oJvbaGTzk",
+    "educational": true,
+    "score": 55,
+    "topic": "fitness",
+    "reason": "Explains anterior pelvic tilt and demonstrates corrective exercises like glute bridges and hip flexor stretches, though the 37-second format is brief."
+  },
+  "ZahBcuXX190": {
+    "id": "ZahBcuXX190",
+    "educational": true,
+    "score": 65,
+    "topic": "fitness",
+    "reason": "Gives four concrete running form fixes with practical guidance on pacing and pain, though it's a short format."
+  },
+  "Ue59yafFH_s": {
+    "id": "Ue59yafFH_s",
+    "educational": true,
+    "score": 50,
+    "topic": "fitness",
+    "reason": "Promises a running warm-up routine with benefits, but the description lacks the specific movements, so the viewer may learn little."
+  },
+  "gMnUh-u1nI0": {
+    "id": "gMnUh-u1nI0",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A 'foods that lower cholesterol' list short with no description, which is likely listicle hype with limited substance."
+  },
+  "KMjBjiaQ_HA": {
+    "id": "KMjBjiaQ_HA",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Short explainer on recent data showing high-protein parenteral nutrition is safe for ICU patients, with a clear factual takeaway."
+  },
+  "9l-Dh36fTpA": {
+    "id": "9l-Dh36fTpA",
+    "educational": false,
+    "score": 18,
+    "topic": "fitness",
+    "reason": "A list of foods by vague category labels with little explanation of why or how they help, mostly a promotional listicle."
+  },
+  "vVUOb0mYuLQ": {
+    "id": "vVUOb0mYuLQ",
+    "educational": true,
+    "score": 55,
+    "topic": "fitness",
+    "reason": "Lists common nutrient deficiencies and their warning signs with a medical caveat, giving some useful health information in a very short format."
+  },
+  "0nCqXnhHtSU": {
+    "id": "0nCqXnhHtSU",
+    "educational": true,
+    "score": 80,
+    "topic": "gaming",
+    "reason": "A 12-minute guide explaining concrete habits such as wave management, minimap tracking, and champion pools to improve at Wild Rift."
+  },
+  "3Jui1unc_Gg": {
+    "id": "3Jui1unc_Gg",
+    "educational": false,
+    "score": 10,
+    "topic": "gaming",
+    "reason": "A no-commentary highlight edit of gameplay outplays with no explanation of how the combos work."
+  },
+  "OhHpalqNGF4": {
+    "id": "OhHpalqNGF4",
+    "educational": false,
+    "score": 10,
+    "topic": "gaming",
+    "reason": "A no-commentary highlight edit of gameplay outplays with no explanation of how the combos work."
+  },
+  "_hj0ucPS1hg": {
+    "id": "_hj0ucPS1hg",
+    "educational": true,
+    "score": 78,
+    "topic": "gaming",
+    "reason": "A 27-minute jungle tutorial covering pathing and early-game strategy for Cho'Gath, which teaches game strategy."
+  },
+  "yBTrMCaFPrY": {
+    "id": "yBTrMCaFPrY",
+    "educational": true,
+    "score": 62,
+    "topic": "gaming",
+    "reason": "A 26-minute in-depth Nocturne jungle pathing guide, though the title and framing lean toward commentary and reactions."
+  },
+  "Rk--yIe4sEk": {
+    "id": "Rk--yIe4sEk",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Short science explainer on how magma, gas, and pressure drive volcanic eruptions, though brief and light on depth."
+  },
+  "a6u7_YAuBSA": {
+    "id": "a6u7_YAuBSA",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Brief explanation of how dissolved CO2 and bubble nucleation cause shaken soda to erupt, a clear if simple physics concept."
+  },
+  "ilcidzKU69s": {
+    "id": "ilcidzKU69s",
+    "educational": true,
+    "score": 72,
+    "topic": "tech",
+    "reason": "Short explainer on how a self-climbing tower crane raises its own structure with hydraulics, teaching a real mechanism in brief form."
+  },
+  "etBCWgU4Fmc": {
+    "id": "etBCWgU4Fmc",
+    "educational": true,
+    "score": 68,
+    "topic": "science",
+    "reason": "Explains the physical mechanism of how an Etch A Sketch draws and erases, a clear how-it-works explanation despite its brevity."
+  },
+  "WhBLav6D1Cc": {
+    "id": "WhBLav6D1Cc",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "Visual explainer of how the RPG-7 engineering and launching mechanism works, though it leans toward general overview."
+  },
+  "5ACyj_kYJAc": {
+    "id": "5ACyj_kYJAc",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "Short animated explanation of how a radial engine's pistons share one crankshaft, teaching a real engineering concept."
+  },
+  "aiHBA1BlRZg": {
+    "id": "aiHBA1BlRZg",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "Asks why lighthouses have stripes and gives a vague answer with little detail in the description, so the payoff is uncertain."
+  },
+  "IiFCbV1oUNw": {
+    "id": "IiFCbV1oUNw",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Explains how glass-bulb fire sprinklers activate, though the storytelling framing dilutes the technical content."
+  },
+  "EDkx7g4RB50": {
+    "id": "EDkx7g4RB50",
+    "educational": true,
+    "score": 88,
+    "topic": "learning",
+    "reason": "A full lesson on evidence-based study techniques like retrieval practice and spaced repetition that the viewer can apply directly."
+  },
+  "ZAn1lGNGjFw": {
+    "id": "ZAn1lGNGjFw",
+    "educational": true,
+    "score": 78,
+    "topic": "learning",
+    "reason": "A learning coach lays out three principles for learning efficiency, offering substantive, actionable guidance."
+  },
+  "oR8-cvkLC6E": {
+    "id": "oR8-cvkLC6E",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Covers science-backed learning techniques like active recall, spaced repetition, and interleaving with concrete explanation."
+  },
+  "q6VnG9ZX7YE": {
+    "id": "q6VnG9ZX7YE",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "Mostly motivational framing and a teaser for a test, with the description offering little concrete technique before the viewer is asked to watch to the end."
+  },
+  "gVQYSOFIxCE": {
+    "id": "gVQYSOFIxCE",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "A 14-minute music theory lesson teaching the six-chord map and the major scale chord pattern for any key, with chapters showing the shapes concretely."
+  },
+  "cMUy4K__CJc": {
+    "id": "cMUy4K__CJc",
+    "educational": true,
+    "score": 92,
+    "topic": "learning",
+    "reason": "A concise theory explainer on the circle-of-fifths chord progression covering all seven chords of a key with voice-leading demonstrations."
+  },
+  "vWdcRYJZDec": {
+    "id": "vWdcRYJZDec",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "A 22-minute essay examining common defenses of 'bad music' to reveal what music as an art form means, offering conceptual substance rather than just opinion."
+  },
+  "YwuNCSwPTBk": {
+    "id": "YwuNCSwPTBk",
+    "educational": true,
+    "score": 45,
+    "topic": "music",
+    "reason": "A 12-second Short breaking down a chord progression, but the content is brief and only lightly explains why the progression works."
+  },
+  "_AALC0DR3_s": {
+    "id": "_AALC0DR3_s",
+    "educational": true,
+    "score": 88,
+    "topic": "gaming",
+    "reason": "A 12-minute guitar lesson teaching concrete techniques (bass runs, secondary dominants, rhythm fills) for connecting chords, though the topic label is music-focused rather than gaming."
+  },
+  "o1u7jWughq8": {
+    "id": "o1u7jWughq8",
+    "educational": false,
+    "score": 12,
+    "topic": "music",
+    "reason": "A 66-second Short with no description that only teases a barre-free B chord with no visible explanation of how it is played."
   }
 }
