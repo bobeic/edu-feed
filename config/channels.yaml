@@ -11,5 +11,11 @@ channels:
   - { handle: "@aiexplained-official", topic: ai }
   - { handle: "@TwoMinutePapers", topic: ai }
   - { handle: "@Fireship", topic: ai }
-  # Mental health
+  # Mental health & psychology
   - { handle: "@HealthyGamerGG", topic: mental-health }
+  - { handle: "@TherapyinaNutshell", topic: mental-health }
+  - { handle: "@DrTraceyMarks", topic: mental-health }
+  - { handle: "@theschooloflifetv", topic: psychology }
+  - { handle: "@bigthink", topic: psychology }
+  - { handle: "@hubermanlab", topic: health }
+  - { handle: "@Charismaoncommand", topic: psychology }
