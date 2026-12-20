@@ -9889,5 +9889,2910 @@
     "score": 70,
     "topic": "music",
     "reason": "A short tutorial demonstrating eight A minor chord variations, though brief and with limited explanation of how to use them."
+  },
+  "1SMmc9gQmHQ": {
+    "id": "1SMmc9gQmHQ",
+    "educational": true,
+    "score": 92,
+    "topic": "maths",
+    "reason": "Explains how to count to 1000 on two hands using binary, teaching a concrete concept."
+  },
+  "XFDM1ip5HdU": {
+    "id": "XFDM1ip5HdU",
+    "educational": true,
+    "score": 85,
+    "topic": "maths",
+    "reason": "A 3Blue1Brown exploration of infinite sums and metrics, offering real mathematical concepts despite a philosophical framing."
+  },
+  "-9OUyo8NFZg": {
+    "id": "-9OUyo8NFZg",
+    "educational": true,
+    "score": 95,
+    "topic": "maths",
+    "reason": "Explains planar graph duality and an elegant proof of Euler's characteristic formula."
+  },
+  "zLzLxVeqdQg": {
+    "id": "zLzLxVeqdQg",
+    "educational": false,
+    "score": 25,
+    "topic": "maths",
+    "reason": "A poem about Euler's formula that is artistic rather than an explanation, though it relates to a math concept."
+  },
+  "F_0yfvm0UoU": {
+    "id": "F_0yfvm0UoU",
+    "educational": true,
+    "score": 93,
+    "topic": "maths",
+    "reason": "Offers a conceptual explanation of why e^(pi i) = -1 by treating numbers as actions."
+  },
+  "5U_Q2Lmnq_c": {
+    "id": "5U_Q2Lmnq_c",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "A news-style summary of a DeepMind research announcement with little hands-on explanation of how it works."
+  },
+  "SdZiYRfGdKU": {
+    "id": "SdZiYRfGdKU",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Hype-driven overview of an AI software engineer product with limited real explanation."
+  },
+  "4NZc0rH9gco": {
+    "id": "4NZc0rH9gco",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Hype-titled summary of an AI worm research paper with little substantive teaching."
+  },
+  "9b7bx423SWk": {
+    "id": "9b7bx423SWk",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Mostly a product comparison and benchmark news rundown with minimal learnable explanation."
+  },
+  "GiyGW1tCMOA": {
+    "id": "GiyGW1tCMOA",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Hype-driven overview of an image model's availability rather than a real explanation of how it works."
+  },
+  "-ZSVkjukC1U": {
+    "id": "-ZSVkjukC1U",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Explains the Genie research paper's approach to generating interactive game environments, though the short format and hype-leaning title limit the depth of learning."
+  },
+  "PddEGvUFZDQ": {
+    "id": "PddEGvUFZDQ",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "The title and description are promotional around Stable Diffusion 3 with little concrete explanation of how it works."
+  },
+  "8RbP4GlTM3o": {
+    "id": "8RbP4GlTM3o",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "A closer look at OpenAI's Sora research page may explain how video generation models work as world simulators, but the short format limits depth."
+  },
+  "oJVwmxTOLd8": {
+    "id": "oJVwmxTOLd8",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Mostly a hyped overview of Gemini 1.5's long-context capability, with little concrete explanation of how it works."
+  },
+  "2hfPVBDMB-o": {
+    "id": "2hfPVBDMB-o",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Covers the MotionCtrl motion-control method for video generation and links to try it, but the hype-driven title and brief runtime give limited concept depth."
+  },
+  "nbPbK1xYSNY": {
+    "id": "nbPbK1xYSNY",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "The title \"The Age Of AI Is Here!\" signals hype about the Sora announcement with little substantive explanation."
+  },
+  "BufUW7h9TB8": {
+    "id": "BufUW7h9TB8",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Explains the GraphCast research on AI weather forecasting, which can teach the core idea behind learned medium-range weather prediction."
+  },
+  "POJ1w8H8OjY": {
+    "id": "POJ1w8H8OjY",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Summarizes the SUPIR image super-resolution paper, but the title is hype-driven and the short runtime offers only a surface-level idea of the method."
+  },
+  "6_WorScanR8": {
+    "id": "6_WorScanR8",
+    "educational": false,
+    "score": 15,
+    "topic": "tech",
+    "reason": "A product news update on Google's Bard becoming Gemini with no real instructional content."
+  },
+  "_RSoTpAeiMM": {
+    "id": "_RSoTpAeiMM",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Summarizes the Lumiere space-time video diffusion paper, but the sensational title and short format offer limited technical learning."
+  },
+  "Fv4q4UWyLMQ": {
+    "id": "Fv4q4UWyLMQ",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A research-news style showcase of a paper on simulated tennis skills with hype title and little explanatory depth, though the AI topic is relevant."
+  },
+  "zCNrB4wNJUU": {
+    "id": "zCNrB4wNJUU",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A hype-titled news-style overview of a video generation paper that mainly showcases results rather than teaching how it works."
+  },
+  "klmLiZH_gbo": {
+    "id": "klmLiZH_gbo",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A brief paper roundup with clickbait title ('50x Smaller Virtual Worlds') and no real teaching payoff."
+  },
+  "WKF0QgxmGKs": {
+    "id": "WKF0QgxmGKs",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Covers the AlphaGeometry paper at a surface level with a hype title, offering limited concept explanation."
+  },
+  "IU0cJaUqVM8": {
+    "id": "IU0cJaUqVM8",
+    "educational": false,
+    "score": 20,
+    "topic": "science",
+    "reason": "A showcase of a climate vegetation simulation paper with a clickbait title and little instructional content."
+  },
+  "qBfkccnyPys": {
+    "id": "qBfkccnyPys",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "Vague hype title ('Supercharging AI Research') with no description detail suggesting real explanation."
+  },
+  "3pb_-oLfWJ4": {
+    "id": "3pb_-oLfWJ4",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Lists viral ChatGPT examples as hype applications with limited explanation of how they work."
+  },
+  "bBIoWVXY1gM": {
+    "id": "bBIoWVXY1gM",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A showcase of a root-growth simulation paper with clickbait framing and no real teaching payoff."
+  },
+  "AnCsmHrMPy0": {
+    "id": "AnCsmHrMPy0",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A hype-driven showcase of an AI dance video paper with no real explanation of the method."
+  },
+  "V2_Xf24FpBU": {
+    "id": "V2_Xf24FpBU",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "Covers ray tracing and rendering techniques with a free light transport course and paper links, suggesting some technical explanation despite the hype title."
+  },
+  "Nnpm-rJfFjQ": {
+    "id": "Nnpm-rJfFjQ",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Two Minute Papers summary of a curiosity-driven robot learning paper; it explains a research concept at a high level but is mostly a paper-news overview with limited depth."
+  },
+  "Iol2rb65aSk": {
+    "id": "Iol2rb65aSk",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Mostly a hype-style showcase of new image generation models and speed claims, with a brief research overview rather than a real explanation of how it works."
+  },
+  "EXC2MOyGhO8": {
+    "id": "EXC2MOyGhO8",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Vague 'how ChatGPT is changing the world' framing with a list of loosely related examples and no concrete teaching payoff."
+  },
+  "UsyZR0-6Fb4": {
+    "id": "UsyZR0-6Fb4",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Explains the ideas behind several NVIDIA research papers on faster neural rendering, giving some conceptual insight despite the hype-driven title."
+  },
+  "-LhxuyevVFg": {
+    "id": "-LhxuyevVFg",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Rapid roundup of several unrelated AI demos and a Gemini update with little explanation of how any of them work."
+  },
+  "_AnovXOJOaw": {
+    "id": "_AnovXOJOaw",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Covers a physics-based motion retargeting paper, which may briefly explain the method, but the focus is on a headline statistic rather than teaching."
+  },
+  "ex1GeX0IhJQ": {
+    "id": "ex1GeX0IhJQ",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Overview of the Gemini model family and its paper that gives some sense of what multimodal models do, though it is largely a news-style summary."
+  },
+  "7rvjZQy_RQs": {
+    "id": "7rvjZQy_RQs",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Mainly a hyped showcase of text-to-image research demos with little explanation of the underlying techniques."
+  },
+  "XwDaQKOxgFY": {
+    "id": "XwDaQKOxgFY",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Largely a showcase of video generation model outputs and benchmarks, with limited explanation of how the models work."
+  },
+  "HELwJW1WvFo": {
+    "id": "HELwJW1WvFo",
+    "educational": false,
+    "score": 15,
+    "topic": "science",
+    "reason": "A 44-second teaser clip for a longer video with only a paper link, giving too little substance to teach anything."
+  },
+  "5_E5HNk3UN4": {
+    "id": "5_E5HNk3UN4",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A Two Minute Papers news-style overview of a Blender release with some Blender feature context, but mostly hype and little hands-on instruction."
+  },
+  "NUNUvFwbdtk": {
+    "id": "NUNUvFwbdtk",
+    "educational": false,
+    "score": 15,
+    "topic": "science",
+    "reason": "A 55-second teaser short that points to a full video and offers little standalone explanation."
+  },
+  "_3zbfgHmcJ4": {
+    "id": "_3zbfgHmcJ4",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A hype-style news piece on NVIDIA hardware and training speed with little real explanation of how it works."
+  },
+  "HNBegd3FvYo": {
+    "id": "HNBegd3FvYo",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A news recap of the OpenAI leadership drama with no concept or skill taught."
+  },
+  "057OY3ZyFtc": {
+    "id": "057OY3ZyFtc",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Clickbait-style summary of a research paper on LLM reward design, mostly hype with limited depth in the description."
+  },
+  "LfjwO5RKkZg": {
+    "id": "LfjwO5RKkZg",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A clickbait comparison of image generators built around social media reactions rather than teaching how they work."
+  },
+  "Vog9AuGaIA4": {
+    "id": "Vog9AuGaIA4",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A hype announcement about ChatGPT GPTs features that reads like a product update rather than a real explanation."
+  },
+  "y0ls3lH3rYM": {
+    "id": "y0ls3lH3rYM",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Covers why multimodal models get fooled by illusions, which may teach something, but the framing is clickbait with mostly anecdotal examples."
+  },
+  "wKgMxrWcW1s": {
+    "id": "wKgMxrWcW1s",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Explains the 3D Gaussian Splatting technique for faster virtual world creation, which conveys a real concept though in a short, hype-leaning format."
+  },
+  "FEOAnDgCD5A": {
+    "id": "FEOAnDgCD5A",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A hype-driven overview of a text-to-3D research model with mostly demo clips and little explanation of the method."
+  },
+  "KAukqp4AdaA": {
+    "id": "KAukqp4AdaA",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short hype-style news summary of an NVIDIA research paper on texture compression, with little real explanation of how it works."
+  },
+  "8xqMWXn3gDk": {
+    "id": "8xqMWXn3gDk",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A short announcement-style video about DALL-E 3 availability with sample showcase images and no real teaching payload."
+  },
+  "hVKLouJhlcw": {
+    "id": "hVKLouJhlcw",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A brief hype summary of a NVIDIA paper on mesh extraction with a headline-style title and no deep explanation."
+  },
+  "bD_HyxHMHPo": {
+    "id": "bD_HyxHMHPo",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Clickbait-titled summary of an image completion paper ('This Should Be Impossible!') that delivers only a short surface-level overview."
+  },
+  "ffarLQDQmC4": {
+    "id": "ffarLQDQmC4",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short research news rundown with hype framing about a material appearance model, offering limited conceptual explanation."
+  },
+  "obPjNYm3xIA": {
+    "id": "obPjNYm3xIA",
+    "educational": false,
+    "score": 10,
+    "topic": "gaming",
+    "reason": "A hype announcement of Unreal Engine 5.3 features with no real tutorial or in-depth explanation."
+  },
+  "BWFEtLm0Zdc": {
+    "id": "BWFEtLm0Zdc",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Clickbait-titled paper summary ('But Why?') of motion generation from video that is mostly a brief showcase rather than a real explanation."
+  },
+  "Zlgkzjndpak": {
+    "id": "Zlgkzjndpak",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A hyped summary of a multi-agent software development paper framed as a viral stunt, with little detailed teaching content."
+  },
+  "bSHz0NexLBU": {
+    "id": "bSHz0NexLBU",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A short hype-style rundown of NVIDIA neural surface reconstruction and avatar papers with a gaming-anywhere clickbait framing."
+  },
+  "k2bynqQ6el4": {
+    "id": "k2bynqQ6el4",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A brief hype-style news video about a ChatGPT feature announcement with no substantive how-it-works explanation."
+  },
+  "BRWquZdEigw": {
+    "id": "BRWquZdEigw",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Explains how the MusicGen model learns and generates music from training audio, though the title is hype-driven and the video is a brief paper summary."
+  },
+  "BAfOGBojiEU": {
+    "id": "BAfOGBojiEU",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Mostly a hype-heavy announcement recap of DALL-E 3 with little real explanation of how it works."
+  },
+  "hr85Lc_WT38": {
+    "id": "hr85Lc_WT38",
+    "educational": true,
+    "score": 60,
+    "topic": "gaming",
+    "reason": "Chaptered breakdown of how DLSS upscaling, optical flow, and ray reconstruction work, giving real technical concepts despite a sensational title."
+  },
+  "9o_hFlsfaBI": {
+    "id": "9o_hFlsfaBI",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Covers the Reflexion method of verbal reinforcement learning for language agents, but the title is hype and the explanation is likely shallow."
+  },
+  "qcfC53c3tSc": {
+    "id": "qcfC53c3tSc",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "Summarizes a brain-decoding study with a sensational title, giving only a light overview of the method."
+  },
+  "TLK3TDDcJFU": {
+    "id": "TLK3TDDcJFU",
+    "educational": true,
+    "score": 50,
+    "topic": "tech",
+    "reason": "Explains the 3D Gaussian Splatting rendering approach at a high level, though it leans on showcase hype and a short runtime."
+  },
+  "UyoXmHS-KGc": {
+    "id": "UyoXmHS-KGc",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Introduces the GigaGAN super-resolution/text-to-image model and its scaling idea, but the title is hype and detail is limited."
+  },
+  "PAjlXQBGK8U": {
+    "id": "PAjlXQBGK8U",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Focuses on showing impressive driving-agent results with a hype title rather than teaching the underlying method."
+  },
+  "z-OBapDD340": {
+    "id": "z-OBapDD340",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "Presents a brain-to-video reconstruction study as a spectacle with a clickbait title and limited explanation of how it works."
+  },
+  "UTUnVEiO-TU": {
+    "id": "UTUnVEiO-TU",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Summarizes research on adversarial attacks against Go AI, which can teach a real concept about AI vulnerabilities, but the title is hype and the coverage is brief."
+  },
+  "LEYK1HqAnko": {
+    "id": "LEYK1HqAnko",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Mostly a showcase of NVIDIA Omniverse's capabilities with little explanation of how the technology works."
+  },
+  "_X6zIVPlJ6w": {
+    "id": "_X6zIVPlJ6w",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Briefly explains a research method for physically plausible character-scene interaction, though the short format gives limited depth."
+  },
+  "kkYaikeLJdc": {
+    "id": "kkYaikeLJdc",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Reads as a model-release announcement with links to try it, with little explanation of the underlying concepts."
+  },
+  "nAMSfmHuMOQ": {
+    "id": "nAMSfmHuMOQ",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Summarizes the CALM approach for directable virtual characters, which teaches a concept, though only at a high level."
+  },
+  "y1sxsye11xk": {
+    "id": "y1sxsye11xk",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Covers a multimodal any-to-any generation paper, but the clickbait title and brief runtime limit the payoff."
+  },
+  "k4k5RTNX-Js": {
+    "id": "k4k5RTNX-Js",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Introduces a text-to-image personalization technique, but mostly as a surface-level research highlight."
+  },
+  "KStJfpHsImE": {
+    "id": "KStJfpHsImE",
+    "educational": false,
+    "score": 20,
+    "topic": "gaming",
+    "reason": "A hype-focused showcase of Unreal Engine simulation visuals with no real instruction."
+  },
+  "jbe6t4GiljU": {
+    "id": "jbe6t4GiljU",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Touches on how Midjourney prompt weights work and cites prompt examples, which gives some practical learning value."
+  },
+  "AjkiBRNVeV8": {
+    "id": "AjkiBRNVeV8",
+    "educational": true,
+    "score": 35,
+    "topic": "tech",
+    "reason": "Discusses ray tracing and wave-optics rendering research, but the speed-up claim is hyped and the explanation is likely shallow."
+  },
+  "3Hs-tyr4FFA": {
+    "id": "3Hs-tyr4FFA",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Explains a dual-camera defocus control technique and its refocusing approach, though briefly."
+  },
+  "DaLS4Baiqgk": {
+    "id": "DaLS4Baiqgk",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Showcases Stable Diffusion results with a paper and ControlNet install guide links, giving some technique context but mostly a showcase of outputs."
+  },
+  "31oxj6mcsOM": {
+    "id": "31oxj6mcsOM",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Covers Zip-NeRF and PhotoMat research papers, explaining new rendering techniques at a high level in a short summary format."
+  },
+  "n2qCry_o2Fs": {
+    "id": "n2qCry_o2Fs",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Explains DeepMind's AlphaDev discovering faster sorting algorithms via reinforcement learning, a real concept though presented with hype framing."
+  },
+  "KFsfv-BL0N0": {
+    "id": "KFsfv-BL0N0",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Summarizes a neural denoising paper for ray tracing, touching on how the technique works, though brief and hype-styled."
+  },
+  "PncTPQJDUDs": {
+    "id": "PncTPQJDUDs",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Covers Neuralangelo surface reconstruction and brachiation RL research, but the title is hype-driven and the explanation is likely shallow."
+  },
+  "Y119ZaHIPp0": {
+    "id": "Y119ZaHIPp0",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "Mostly a hyped product feature announcement for Photoshop generative fill with a list of links rather than substantive teaching."
+  },
+  "VKEA5cJluc0": {
+    "id": "VKEA5cJluc0",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Explains the Voyager LLM agent that learns Minecraft, giving some insight into agent design, though framed as a hype showcase."
+  },
+  "m2UzT_5beko": {
+    "id": "m2UzT_5beko",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Title and description are hype with no concrete explanation of GPT-4 capabilities or how it works."
+  },
+  "dVgx3uJuHOE": {
+    "id": "dVgx3uJuHOE",
+    "educational": false,
+    "score": 20,
+    "topic": "gaming",
+    "reason": "Vague hype title about Unreal Engine 5 with no real explanation in the description."
+  },
+  "l-Hf8msz9bY": {
+    "id": "l-Hf8msz9bY",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Discusses Khanmigo and ChatGPT in education, offering some information on AI tutoring, though largely an opinion-driven overview."
+  },
+  "t1yoA8hcnc0": {
+    "id": "t1yoA8hcnc0",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A Bard-versus-ChatGPT comparison that mostly reports on product news rather than teaching how either model works."
+  },
+  "1RvZWHtFXuY": {
+    "id": "1RvZWHtFXuY",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Explains ControlNet's control mechanism for Stable Diffusion and links a practical install-and-use guide, so viewers may pick up a usable technique."
+  },
+  "eVjhOzY9KvY": {
+    "id": "eVjhOzY9KvY",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "Showcases an NVIDIA hair simulation result with little explanation of the underlying method, so it reads as a demo highlight."
+  },
+  "muNkPjigQEE": {
+    "id": "muNkPjigQEE",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A hype-titled showcase of a video generation tool with no real explanation of how it works."
+  },
+  "efw8xuex4uI": {
+    "id": "efw8xuex4uI",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Shows robot soccer footage from a research paper, which is spectacle rather than an explanation of the method."
+  },
+  "5kBu7z7Ye7M": {
+    "id": "5kBu7z7Ye7M",
+    "educational": false,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Discusses the GPT-4 'Sparks of AGI' paper at a headline level, with limited depth on how the capabilities arise."
+  },
+  "3A3OuTdsPEk": {
+    "id": "3A3OuTdsPEk",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "Hype-titled product-style showcase ('Game Changer!') with no concrete teaching payoff."
+  },
+  "LqjVMy2qhRY": {
+    "id": "LqjVMy2qhRY",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Demos AutoGPT with hype framing and a list of example tweets, offering only a shallow overview of how it works."
+  },
+  "rzKVInXep5M": {
+    "id": "rzKVInXep5M",
+    "educational": false,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Covers many Stable Diffusion tools and resources in a fast showcase, with some useful pointers but little actual explanation."
+  },
+  "NfGcWGaO1E4": {
+    "id": "NfGcWGaO1E4",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Recaps a generative agents simulation experiment as entertainment, without teaching a concept or skill."
+  },
+  "twKgWGmsBLY": {
+    "id": "twKgWGmsBLY",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "The video mainly showcases Midjourney image outputs and lists tools and prompts, with little explanation of how the technology works."
+  },
+  "bQE5CPxlBz0": {
+    "id": "bQE5CPxlBz0",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "The title and description focus on a hyped NVIDIA AI announcement and sponsor links, with no sign of a real explanation."
+  },
+  "hX0OUFJs9nQ": {
+    "id": "hX0OUFJs9nQ",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "The video is a rundown of impressive GPT-4 example tweets and apps rather than a lesson on how to use or understand it."
+  },
+  "wHiOKDlA8Ac": {
+    "id": "wHiOKDlA8Ac",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "It covers a research paper on GPT-4 capabilities, which may hold some substance, but the framing is a hype-driven summary with limited detail in the description."
+  },
+  "Fjh1kwOzr7c": {
+    "id": "Fjh1kwOzr7c",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "The chapters show demo-style use cases such as meal planning and browsing, which is showcase content rather than instruction."
+  },
+  "1KQc6zHOmtU": {
+    "id": "1KQc6zHOmtU",
+    "educational": false,
+    "score": 35,
+    "topic": "science",
+    "reason": "It discusses AlphaFold's protein structure work, which is scientifically relevant, but the title is hype and the description gives little explanatory detail."
+  },
+  "mKbssV5hTLE": {
+    "id": "mKbssV5hTLE",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "The description is a long list of Twitter examples of Midjourney outputs, which is showcase content with no concept taught."
+  },
+  "at9zPRcvPIw": {
+    "id": "at9zPRcvPIw",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "The video is about how people are using GPT-4 in examples, which is entertainment-style showcase rather than learning material."
+  },
+  "7VSWyghVZIg": {
+    "id": "7VSWyghVZIg",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "The title is pure hype ('The Future Is Here!') and the description contains only links and sponsor text with no real explanation."
+  },
+  "EggmA0g71xA": {
+    "id": "EggmA0g71xA",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "It introduces Google's MusicLM as a news-style showcase, with a hype title and no substantive explanation of how it works."
+  },
+  "8gnhA-zqD-o": {
+    "id": "8gnhA-zqD-o",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Two Minute Papers explainer on a style-transfer AI paper gives some concept insight, but the short format and hype-style title limit depth."
+  },
+  "NMfqlscAU3M": {
+    "id": "NMfqlscAU3M",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Overview of a long-video generation research paper explains the idea at a high level, though the hype framing and brief length limit real learning."
+  },
+  "pPCHSWCA4hg": {
+    "id": "pPCHSWCA4hg",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Covers how a face restoration model works at a surface level, but the description is mostly links and the title is largely a teaser."
+  },
+  "qnHbGXmGJCM": {
+    "id": "qnHbGXmGJCM",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Summarizes a fast text-to-image GAN paper with some conceptual content, but the title is hype-driven and the coverage is shallow."
+  },
+  "G1dXEM_7lh8": {
+    "id": "G1dXEM_7lh8",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Brief showcase of a video editing diffusion model, mostly demonstrating results rather than teaching how it works."
+  },
+  "L5KOQkZOusE": {
+    "id": "L5KOQkZOusE",
+    "educational": false,
+    "score": 20,
+    "topic": "gaming",
+    "reason": "Mainly a showcase of an AI soccer juggling animation with hype-style framing and little actual explanation for the viewer to learn from."
+  },
+  "8wCK_PcAz6w": {
+    "id": "8wCK_PcAz6w",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "News-style update about ChatGPT waitlists and product access, which is mostly announcement rather than a concept or skill taught."
+  },
+  "A2hOWShiYoM": {
+    "id": "A2hOWShiYoM",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Hype-titled showcase of a DeepMind agent with some research context, but it mostly presents results rather than teaching a concept."
+  },
+  "LVcxmmXNaj4": {
+    "id": "LVcxmmXNaj4",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Mostly a roundup of impressive ChatGPT demos and exam results, with little explanation of how it works or how to use it."
+  },
+  "mFzgTcTpqtI": {
+    "id": "mFzgTcTpqtI",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Hype-driven showcase of a text-to-video model with minimal explanation of the underlying method."
+  },
+  "F6HSsVIkqIU": {
+    "id": "F6HSsVIkqIU",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "A Two Minute Papers summary of Microsoft's VALL-E voice cloning research, which gives some explanation of how the model works but is mostly a high-level news-style overview."
+  },
+  "2AsoWS2t484": {
+    "id": "2AsoWS2t484",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Summarizes the Muse text-to-image paper and explains its masked generative transformer approach at a brief, high-level level."
+  },
+  "r2zv3sNsnqo": {
+    "id": "r2zv3sNsnqo",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Explains a research paper on disentangling random and cyclic effects in time-lapse videos, giving a modest conceptual takeaway with hype-driven framing."
+  },
+  "fxxIfojgV9Y": {
+    "id": "fxxIfojgV9Y",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Covers DeepMind's Dramatron language model for screenplay co-writing and its evaluation by industry professionals, offering a light conceptual overview."
+  },
+  "8U9o5aZ2y5w": {
+    "id": "8U9o5aZ2y5w",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Introduces the Text2LIVE paper on text-driven image and video editing, mostly as a brief showcase of what the method can do."
+  },
+  "HTON7odbW0o": {
+    "id": "HTON7odbW0o",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Explains a DeepMind paper on training simulated humanoid football agents with reinforcement learning, with some insight into the training approach despite a clickbait title."
+  },
+  "uzF6CTtjn-g": {
+    "id": "uzF6CTtjn-g",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Summarizes the Tune-A-Video paper on adapting image diffusion models to text-to-video generation, with a short high-level overview."
+  },
+  "2A9PLW6BCx4": {
+    "id": "2A9PLW6BCx4",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Discusses ChatGPT's performance on IQ and SAT tests and its failure modes, giving some insight into what the model can and cannot do."
+  },
+  "C9LDMzMRZv8": {
+    "id": "C9LDMzMRZv8",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Presents the VToonify paper on controllable portrait video style transfer, offering a brief explanation of the technique alongside demo showcases."
+  },
+  "wAbLsRymXe4": {
+    "id": "wAbLsRymXe4",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Explains the DeepPhase periodic autoencoder paper for learning motion manifolds in game character animation, giving a conceptual overview of the method."
+  },
+  "VvzZG-HP4DA": {
+    "id": "VvzZG-HP4DA",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Summarizes a DeepMind paper on training agents with human feedback, giving some conceptual explanation of the method but mostly a high-level news-style overview."
+  },
+  "VCLW_nZWyQY": {
+    "id": "VCLW_nZWyQY",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Explains how the eDiff-I text-to-image diffusion approach with expert denoisers works, though briefly and with a hype-driven framing."
+  },
+  "V2RoqUr0qDU": {
+    "id": "V2RoqUr0qDU",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Covers how ChatGPT was trained with reinforcement learning from human feedback and shows example behaviors, but it stays a surface-level overview."
+  },
+  "rpUEkHJIu4Q": {
+    "id": "rpUEkHJIu4Q",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Introduces Google's image generation research and related StyleGAN work at a high level, with limited depth on how it works."
+  },
+  "aQctoORQwLE": {
+    "id": "aQctoORQwLE",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Briefly explains the variable bitrate neural fields technique for compressing graphics data, which offers some real conceptual content despite a short runtime."
+  },
+  "HytucGhwTRs": {
+    "id": "HytucGhwTRs",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Mostly a showcase and release announcement for Stable Diffusion v2 with sample images, offering little real explanation."
+  },
+  "zOU6usZRJvA": {
+    "id": "zOU6usZRJvA",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Describes DeepMind's Flamingo visual language model at a high level, giving some sense of how it combines vision and language."
+  },
+  "shy51E-MU8Y": {
+    "id": "shy51E-MU8Y",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Presents NVIDIA's GET3D 3D shape generation model with a brief overview, though the explanation is likely thin and showcase-heavy."
+  },
+  "263vx1g52eM": {
+    "id": "263vx1g52eM",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Explains the fill-in-the-middle training technique for language models, a concrete and understandable idea, though covered briefly."
+  },
+  "Dt0cA2phKfU": {
+    "id": "Dt0cA2phKfU",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Overviews Ubisoft's ZeroEGGS speech-to-gesture generation method with some explanation of the approach but limited depth."
+  },
+  "--ZXFpt2S1E": {
+    "id": "--ZXFpt2S1E",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "Two Minute Papers style showcase of a physics simulation result with a short paper mention; it gives a glimpse of research but little actual teaching of a concept."
+  },
+  "nE5iVtwKerA": {
+    "id": "nE5iVtwKerA",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Mostly a feature showcase of Whisper's capabilities with a brief mention of how it was trained, so it offers limited real explanation."
+  },
+  "eM5jn8vY2OQ": {
+    "id": "eM5jn8vY2OQ",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "A demo-driven overview of DALL-E 2 results with a light-transport aside, giving impressive visuals but little explanation of how the model works."
+  },
+  "hPR5kU91Ef4": {
+    "id": "hPR5kU91Ef4",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A showcase of a robot learning table tennis with hype framing and no real technical teaching in the description."
+  },
+  "bT8e1EV5-ic": {
+    "id": "bT8e1EV5-ic",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A list of Stable Diffusion creative examples and credits with no instructional content about how to use or how it works."
+  },
+  "k54cpsAbMn4": {
+    "id": "k54cpsAbMn4",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Hype-driven demo of voice cloning with a paper link, lacking an explanation of the method for the viewer."
+  },
+  "YxmAQiiHOkA": {
+    "id": "YxmAQiiHOkA",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Showcase of Google's text-to-video results with a sponsor segment and little explanation of the diffusion approach."
+  },
+  "Ybk8hxKeMYQ": {
+    "id": "Ybk8hxKeMYQ",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Hype video about a robot planning with language models; the description only links a paper and gives no substantive explanation."
+  },
+  "VxbTiuabW0k": {
+    "id": "VxbTiuabW0k",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Showcase of Intel's neural denoising results with a paper link, offering visual demos rather than a clear explanation."
+  },
+  "L3G0dx1Q0R8": {
+    "id": "L3G0dx1Q0R8",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Overview of DreamFusion text-to-3D results that touches on the 2D diffusion idea but mainly shows impressive demos."
+  },
+  "NRmkr50mkEE": {
+    "id": "NRmkr50mkEE",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Two Minute Papers explainer on how NVIDIA's ray tracing research works, which conveys real concepts about light transport though framed as a hype-style showcase."
+  },
+  "wqvAconYgK0": {
+    "id": "wqvAconYgK0",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Mostly a showcase of a research result with a hype title; it gives little explanation of how the learning method actually works."
+  },
+  "8NAi30ZBpJU": {
+    "id": "8NAi30ZBpJU",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Covers the physics of realistic fluid simulation from the creator's own paper, which likely explains concepts at a high level."
+  },
+  "XW_nO2NMH_g": {
+    "id": "XW_nO2NMH_g",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Explains prompt-to-prompt cross-attention editing for image models, a concept-level topic, though the video is brief and hype-styled."
+  },
+  "H-pTZf1zsa8": {
+    "id": "H-pTZf1zsa8",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Short showcase of a generative view-synthesis paper with a clickbait title and little technical explanation."
+  },
+  "xYvJV_z5Sxc": {
+    "id": "xYvJV_z5Sxc",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Presents a robot navigation demo with enthusiasm; it mentions the approach but offers limited real explanation."
+  },
+  "NnoTWZ9qgYg": {
+    "id": "NnoTWZ9qgYg",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Demo-focused video on DreamBooth personalization with a flashy title, giving only light explanation of how it works."
+  },
+  "bVxS9RXt2q8": {
+    "id": "bVxS9RXt2q8",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Showcases a NeuralVDB simulation result with hype framing and little technical teaching."
+  },
+  "lj8qofm4n4o": {
+    "id": "lj8qofm4n4o",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Demo showcase of deepfake and talking-head synthesis with a hype title and no substantive explanation."
+  },
+  "G7gdOPEd6mU": {
+    "id": "G7gdOPEd6mU",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Explains what AlphaFold does and why protein structure prediction matters, giving a genuinely useful conceptual overview despite the hype title."
+  },
+  "_Y1-KlTEmwk": {
+    "id": "_Y1-KlTEmwk",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "A Two Minute Papers summary of a view-synthesis research paper that explains the idea briefly, though it stays surface-level and mostly showcases results."
+  },
+  "nVhmFski3vg": {
+    "id": "nVhmFski3vg",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Explains how latent diffusion image models work at a high level and points to tools to run them, though it is largely a showcase with links."
+  },
+  "jRMy6lxlqjM": {
+    "id": "jRMy6lxlqjM",
+    "educational": true,
+    "score": 35,
+    "topic": "science",
+    "reason": "Summarizes a large-scale fluid simulation paper with some conceptual explanation, but mostly presents impressive visuals with little teaching depth."
+  },
+  "FCf8OA4GPvI": {
+    "id": "FCf8OA4GPvI",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Gives an overview of how DALL-E 2 generates images from text with CLIP latents, but is mainly a showcase of art examples."
+  },
+  "uboj01Gfy1A": {
+    "id": "uboj01Gfy1A",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Covers a 3D-consistent image generation paper at a high level, mostly showing results rather than teaching the underlying method."
+  },
+  "ICQIx_C8mHo": {
+    "id": "ICQIx_C8mHo",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Discusses how Minerva solves quantitative reasoning problems with language models, offering some insight into the approach but framed in hype-driven terms."
+  },
+  "6-FESfXHF5s": {
+    "id": "6-FESfXHF5s",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Explains a dense-landmark 3D face reconstruction method with chapters on the approach, though the framing leans toward showcasing results."
+  },
+  "7iy0WJwNmv4": {
+    "id": "7iy0WJwNmv4",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Summarizes a NeRF low-light view synthesis paper with a light explanation, primarily presenting visual results."
+  },
+  "JkUF40kPV4M": {
+    "id": "JkUF40kPV4M",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Briefly describes a one-shot megapixel avatar paper, mostly demonstrating results rather than explaining how it works."
+  },
+  "fJn9B64Znrk": {
+    "id": "fJn9B64Znrk",
+    "educational": true,
+    "score": 40,
+    "topic": "gaming",
+    "reason": "Explains at a high level how video pretraining lets an AI learn Minecraft, with chapters describing the approach, though it is largely a showcase."
+  },
+  "TW2w-z0UtQU": {
+    "id": "TW2w-z0UtQU",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A short showcase of DALL-E 2 image results with mostly sponsor and link content, giving little explanation of how the model works."
+  },
+  "W1UDzxtrhes": {
+    "id": "W1UDzxtrhes",
+    "educational": true,
+    "score": 45,
+    "topic": "tech",
+    "reason": "Covers a real-time ray tracing research paper on rendering techniques, though the Two Minute Papers format gives only a brief overview."
+  },
+  "XgdgSHweBUI": {
+    "id": "XgdgSHweBUI",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "Shows impressive text-to-image outputs of Google Parti as a showcase, with little explanation of the underlying method."
+  },
+  "5LL6z1Ganbw": {
+    "id": "5LL6z1Ganbw",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Explains the MineDojo approach to training agents on internet knowledge, with chapters describing the training method, though it is largely a showcase."
+  },
+  "QqHchIFPE7g": {
+    "id": "QqHchIFPE7g",
+    "educational": false,
+    "score": 12,
+    "topic": "ai",
+    "reason": "A conference promo and channel-plug style video with no clear teaching content in the description."
+  },
+  "fVrcBY0lOWw": {
+    "id": "fVrcBY0lOWw",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A demo-driven video on robotic hand imitation learned from YouTube, with some technical idea but mostly a showcase."
+  },
+  "1kV-rZZw50Q": {
+    "id": "1kV-rZZw50Q",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Covers the ASE method for physically simulated character skills, with chapters explaining the training approach, though presented as a brief overview."
+  },
+  "Q9FGUii_4Ok": {
+    "id": "Q9FGUii_4Ok",
+    "educational": false,
+    "score": 12,
+    "topic": "ai",
+    "reason": "A top-images showcase of DALL-E 2 outputs with no real explanation of how it works."
+  },
+  "19gzG-AsBNU": {
+    "id": "19gzG-AsBNU",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A visual showcase of differentiable rendering results with a vague title and limited explanatory detail in the description."
+  },
+  "MO2K0JXAedM": {
+    "id": "MO2K0JXAedM",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Showcases StyleGAN-NADA face synthesis results with little explanation of the method beyond a brief overview."
+  },
+  "a0ubtHxj1UA": {
+    "id": "a0ubtHxj1UA",
+    "educational": true,
+    "score": 62,
+    "topic": "ai",
+    "reason": "A Two Minute Papers explainer on evolution strategies for image generation that likely conveys how the technique works, though it is short and papers-summary style."
+  },
+  "imuarn1A6p8": {
+    "id": "imuarn1A6p8",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "Explains a volume rendering research technique from NVIDIA with some concept-level detail, but the short format and hype title limit how much is taught."
+  },
+  "8hXsUNr3TXs": {
+    "id": "8hXsUNr3TXs",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Summarizes DeepMind's Gato generalist agent paper, giving a conceptual overview of what the model is, though it stays high-level."
+  },
+  "mtkBIOK_28A": {
+    "id": "mtkBIOK_28A",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Covers how DALL-E 2 generates images from text via CLIP latents, but much of the video is artistic comparison rather than deep technical explanation."
+  },
+  "HyOW6fmkgrc": {
+    "id": "HyOW6fmkgrc",
+    "educational": true,
+    "score": 58,
+    "topic": "ai",
+    "reason": "Chapters indicate an explanation of what DALL-E 2 is and how Google's Imagen differs, which gives some conceptual learning about text-to-image diffusion."
+  },
+  "D0vpgZKNEy0": {
+    "id": "D0vpgZKNEy0",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "Explains the SayCan approach to grounding language in robot affordances, a real concept, though presented as a brief showcase."
+  },
+  "lbUluHiqwoA": {
+    "id": "lbUluHiqwoA",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Mainly showcases more DALL-E 2 image results with hype and little technical explanation, plus promotion of unrelated papers and tools."
+  },
+  "MUDveGZIRaM": {
+    "id": "MUDveGZIRaM",
+    "educational": true,
+    "score": 55,
+    "topic": "gaming",
+    "reason": "Explains ReSTIR-based real-time ray tracing for many lights, a genuine graphics concept, though the summary format keeps depth limited."
+  },
+  "N-Pf9lCFi4E": {
+    "id": "N-Pf9lCFi4E",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Summarizes Mip-NeRF 360 and how neural radiance fields handle unbounded scenes, conveying a real technical idea briefly."
+  },
+  "ayuEnJmwocE": {
+    "id": "ayuEnJmwocE",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Describes a method for recovering human motion from monocular video with moving cameras, a conceptual computer vision explanation delivered briefly."
+  },
+  "aPiHhJjN3hI": {
+    "id": "aPiHhJjN3hI",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short hype-style Two Minute Papers summary of a DeepMind paper; it gives a light overview of a research result but little practical understanding of how it works."
+  },
+  "5j8I7V6blqM": {
+    "id": "5j8I7V6blqM",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A brief hype-style summary of an NVIDIA research paper on 3D model extraction, offering only a surface-level look at the technique."
+  },
+  "CFT-2soU508": {
+    "id": "CFT-2soU508",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short hype-style overview of a DeepMind research paper on cultural transmission in agents, with limited explanatory depth."
+  },
+  "L9kA8nSJdYw": {
+    "id": "L9kA8nSJdYw",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short hype-style summary of a DeepMind agents paper, mostly impressive-sounding framing rather than a real explanation."
+  },
+  "-t-Pze6DNig": {
+    "id": "-t-Pze6DNig",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A brief hype-style summary of the CLIPort robotics paper with little substantive teaching of how it works."
+  },
+  "zxyZSxnTrZs": {
+    "id": "zxyZSxnTrZs",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short hype-style summary of a MuZero video compression paper, with a sponsor segment and limited technical explanation."
+  },
+  "YNY_ZEuDncM": {
+    "id": "YNY_ZEuDncM",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A short showcase of a hair try-on AI tool that is mostly a demo rather than an explanation of how it works."
+  },
+  "yl1jkmF7Xug": {
+    "id": "yl1jkmF7Xug",
+    "educational": true,
+    "score": 45,
+    "topic": "gaming",
+    "reason": "Covers the Neural Control Variates rendering research with some technical context on ray tracing, though it is still a brief paper summary."
+  },
+  "0YypAl8mBsY": {
+    "id": "0YypAl8mBsY",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A short hype summary of OpenAI's GPT-3 insert and edit feature, offering only a light overview of a product capability."
+  },
+  "X3_LD3R_Ygs": {
+    "id": "X3_LD3R_Ygs",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A showcase of top DALL-E 2 image results with a brief mention of how the model evolved, mostly hype and entertainment rather than real learning."
+  },
+  "cS4jCvzey-4": {
+    "id": "cS4jCvzey-4",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "A short Two Minute Papers summary of EditGAN that explains a research technique at a high level, though it is mostly a news-style paper highlight with limited depth."
+  },
+  "4lQkQSmA8nA": {
+    "id": "4lQkQSmA8nA",
+    "educational": true,
+    "score": 40,
+    "topic": "ai",
+    "reason": "Covers how GAN-based facial editing of video works at a conceptual level, but is a brief paper showcase rather than a real explainer."
+  },
+  "PmxhCyhevMY": {
+    "id": "PmxhCyhevMY",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Clickbait-titled summary of an OpenAI instruction-following paper with mostly hype and a demo-driven framing and little real explanation."
+  },
+  "qtOkktTNs-k": {
+    "id": "qtOkktTNs-k",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "Hype-driven cat video demo with a clickbait title; it shows a result rather than teaching the viewer how the method works."
+  },
+  "8AZhcnWOK7M": {
+    "id": "8AZhcnWOK7M",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "Mostly a showcase of Waymo's Block-NeRF reconstruction with a hype title, giving only a shallow sense of how the technique works."
+  },
+  "AdygBbbEnco": {
+    "id": "AdygBbbEnco",
+    "educational": true,
+    "score": 75,
+    "topic": "tech",
+    "reason": "Fireship's comparison of macOS, Windows, and Linux for programmers gives practical, concrete pros and cons that a developer can use to choose an OS."
+  },
+  "TsKHjFeonRE": {
+    "id": "TsKHjFeonRE",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "Explains ARM vs x86, RISC vs CISC, and why NPUs matter for on-device AI, though it leans toward a product-news overview."
+  },
+  "ehTIhQpj9ys": {
+    "id": "ehTIhQpj9ys",
+    "educational": false,
+    "score": 35,
+    "topic": "learning",
+    "reason": "A list of programmer regrets is opinion-driven and anecdotal, offering some career advice but little concrete learning."
+  },
+  "S_RorY_FRvo": {
+    "id": "S_RorY_FRvo",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "A first-look news and product reaction to GitHub Copilot Workspace with limited hands-on instruction."
+  },
+  "bS9em7Bg0iU": {
+    "id": "bS9em7Bg0iU",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Explains how the XZ Utils backdoor worked and why it happened, giving real insight into software supply chain security."
+  },
+  "CWeSzhJpJ9U": {
+    "id": "CWeSzhJpJ9U",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "A news-style roundup of tech criminals' legal troubles with little instructional content, mainly entertainment about past events."
+  },
+  "8BrLNgKLWzs": {
+    "id": "8BrLNgKLWzs",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Explains how the Neuralink N1 implant is installed and how it reads brainwaves, which teaches a real neurotech concept despite some hype framing."
+  },
+  "M7uo5jmFDUw": {
+    "id": "M7uo5jmFDUw",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A concise explainer covering Erlang basics, the BEAM VM, and how it relates to Elixir and Gleam."
+  },
+  "2hlD7dWp09M": {
+    "id": "2hlD7dWp09M",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Mostly a first-look hype piece about a robot demo with speculative framing and little technical explanation."
+  },
+  "AgyJv2Qelwk": {
+    "id": "AgyJv2Qelwk",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A reaction-style first look at the Devin announcement that leans on hype and speculation about jobs rather than teaching how to use or build with it."
+  },
+  "rIrNIzy6U_g": {
+    "id": "rIrNIzy6U_g",
+    "educational": true,
+    "score": 92,
+    "topic": "tech",
+    "reason": "A comprehensive Docker tutorial covering images, containers, and core concepts for beginners."
+  },
+  "wbQwD3QS19I": {
+    "id": "wbQwD3QS19I",
+    "educational": false,
+    "score": 15,
+    "topic": "news",
+    "reason": "A news and drama report on the Apple and Epic Games dispute with no real skill or concept taught."
+  },
+  "pPStdjuYzSI": {
+    "id": "pPStdjuYzSI",
+    "educational": true,
+    "score": 88,
+    "topic": "tech",
+    "reason": "A quick but genuine tutorial explaining CUDA, GPU parallel computing, and basic C++ usage."
+  },
+  "m_xoN8KlP3w": {
+    "id": "m_xoN8KlP3w",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "A first-look model comparison with hype-driven title and benchmark claims, offering limited lasting learning value."
+  },
+  "KbzGy3whpy0": {
+    "id": "KbzGy3whpy0",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A breakdown of a lawsuit and corporate drama, which is news commentary rather than a concept or skill."
+  },
+  "i_mAHOhpBSA": {
+    "id": "i_mAHOhpBSA",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A quick explainer of what the Drizzle ORM is and how object relational mapping works, with resource links for follow-up learning."
+  },
+  "A5s4uMI2Ri4": {
+    "id": "A5s4uMI2Ri4",
+    "educational": false,
+    "score": 20,
+    "topic": "news",
+    "reason": "Covers a lawsuit and legal news about Nintendo and Yuzu, with only light technical context on hacking exploits."
+  },
+  "4k6Xgjqkad4": {
+    "id": "4k6Xgjqkad4",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A first look at React 19 changes and comparisons with other frameworks, which gives some useful technical overview despite being a short look."
+  },
+  "ZRjmGq1gAEQ": {
+    "id": "ZRjmGq1gAEQ",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A short quiz-style lesson comparing let and var in JavaScript, teaching a concrete language difference."
+  },
+  "xPA0LFzUDiE": {
+    "id": "xPA0LFzUDiE",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "Mostly covers AI industry news, controversies, and rumors about Gmail rather than teaching how the models work."
+  },
+  "vFW_TxKLyrE": {
+    "id": "vFW_TxKLyrE",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A fundamentals overview of building cross-platform mobile apps with Expo and React Native."
+  },
+  "JGz7Ou0Nwo8": {
+    "id": "JGz7Ou0Nwo8",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A first-look review of the Zed editor that is mostly opinion and comparison rather than a hands-on how-to."
+  },
+  "tWP6z0hvw1M": {
+    "id": "tWP6z0hvw1M",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Promises to explain how Sora works, but the description is mostly announcement and speculation about its impact."
+  },
+  "DuqLkG75BE8": {
+    "id": "DuqLkG75BE8",
+    "educational": false,
+    "score": 10,
+    "topic": "tech",
+    "reason": "A commentary and drama piece about Zuckerberg's review of Apple Vision Pro with no real instruction."
+  },
+  "X8LglXSG53A": {
+    "id": "X8LglXSG53A",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains the Boids flocking algorithm, a concrete artificial life concept with a clear learning payoff."
+  },
+  "4Wa5DivljOM": {
+    "id": "4Wa5DivljOM",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "Explains how cloud providers' business models work and strategies for cutting costs and avoiding vendor lock-in, giving real conceptual understanding."
+  },
+  "ucd63nIZZ60": {
+    "id": "ucd63nIZZ60",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A first-look news-style comparison of Gemini Ultra versus GPT-4 that mostly reports a product release rather than teaching a skill or concept."
+  },
+  "gGWQfV1FCis": {
+    "id": "gGWQfV1FCis",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Short tutorial showing how to use browser 3D view to debug HTML and CSS layout, a concrete useful skill despite its brevity."
+  },
+  "eHzoTLwx01E": {
+    "id": "eHzoTLwx01E",
+    "educational": false,
+    "score": 15,
+    "topic": "tech",
+    "reason": "A roundup of hyped CES 2024 product announcements with little explanation of underlying concepts."
+  },
+  "9T_wv6D8PYo": {
+    "id": "9T_wv6D8PYo",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Mostly hype about making money from a ChatGPT store, though the description promises some info on building GPT actions."
+  },
+  "K9mzg8ueiYA": {
+    "id": "K9mzg8ueiYA",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "A quick explainer covering Pascal basics and its history, teaching a clear concept in a short format."
+  },
+  "SmyPTnlqhlk": {
+    "id": "SmyPTnlqhlk",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "A deep-enough overview of several real algorithms with explanations of how techniques like wave function collapse work."
+  },
+  "aXcuz6fn8_w": {
+    "id": "aXcuz6fn8_w",
+    "educational": false,
+    "score": 5,
+    "topic": "humor",
+    "reason": "The description says it is humor and the title is a joke with no real information."
+  },
+  "GyllRd2E6fg": {
+    "id": "GyllRd2E6fg",
+    "educational": true,
+    "score": 75,
+    "topic": "ai",
+    "reason": "Explains the Mixtral mixture-of-experts model and walks through running and fine-tuning models locally with open-source tools."
+  },
+  "7h732qLxtAk": {
+    "id": "7h732qLxtAk",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Mostly a rundown of recent AI coding assistant updates and speculation about future programmer jobs rather than hands-on teaching."
+  },
+  "gVzHNGyA_a4": {
+    "id": "gVzHNGyA_a4",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "A legal news explainer about the Epic vs Google lawsuit, mostly reporting on a court outcome rather than teaching a skill or concept."
+  },
+  "CgruI1RjH_c": {
+    "id": "CgruI1RjH_c",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A first-look comparison of Grok versus ChatGPT with little technical explanation of how the model works."
+  },
+  "90CYYfl9ntM": {
+    "id": "90CYYfl9ntM",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "Covers the Gemini demo controversy and drama, which is news-style commentary rather than a lesson."
+  },
+  "q5qAVmXSecQ": {
+    "id": "q5qAVmXSecQ",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "A first look at Gemini that touches on multimodal capabilities and TPU training, but is mainly a model announcement overview."
+  },
+  "vyQv563Y-fk": {
+    "id": "vyQv563Y-fk",
+    "educational": false,
+    "score": 20,
+    "topic": "tech",
+    "reason": "A top-10 trends roundup with predictions and hype, offering little concrete teaching."
+  },
+  "ekPbZqPvCRA": {
+    "id": "ekPbZqPvCRA",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A product-announcement recap of AWS services launched at re:Invent, closer to news than instruction."
+  },
+  "ky5ZB-mqZKM": {
+    "id": "ky5ZB-mqZKM",
+    "educational": true,
+    "score": 60,
+    "topic": "ai",
+    "reason": "Includes a practical tutorial on running Stable Diffusion XL and Fooocus locally, though the title leans toward business hype."
+  },
+  "ANCm3oG7htM": {
+    "id": "ANCm3oG7htM",
+    "educational": true,
+    "score": 75,
+    "topic": "tech",
+    "reason": "Walks through concrete new JavaScript language features and framework changes, teaching specific updates a developer can use."
+  },
+  "QQu1_bf1Bdo": {
+    "id": "QQu1_bf1Bdo",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "Mostly covers the YouTube versus ad blocker controversy with opinion and debate rather than a how-to, though it briefly explains how adblockers work."
+  },
+  "4Ff2ZrhVkp0": {
+    "id": "4Ff2ZrhVkp0",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A timeline of the OpenAI leadership drama, which is news and gossip rather than learning material."
+  },
+  "mVKAyw0xqxw": {
+    "id": "mVKAyw0xqxw",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A short explainer of what Tails OS is, how Tor routing and privacy work, though brief and somewhat surface-level."
+  },
+  "dWqNgzZwVJQ": {
+    "id": "dWqNgzZwVJQ",
+    "educational": true,
+    "score": 65,
+    "topic": "webdev",
+    "reason": "Explains what Bun is and how it compares to Node.js and Deno, giving a useful overview of JavaScript runtimes."
+  },
+  "5ChkQKUzDCs": {
+    "id": "5ChkQKUzDCs",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Explains the pros and cons of TypeScript versus plain JavaScript using concrete examples from real projects."
+  },
+  "7bmsDg4BaKw": {
+    "id": "7bmsDg4BaKw",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Briefly shows a small JavaScript technique to re-enable paste, a minor but concrete coding trick, though mostly humorous."
+  },
+  "HzBA6FIn_Bo": {
+    "id": "HzBA6FIn_Bo",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "Explains the Terraform BSL license change, the OpenTF fork, and open-source licensing concepts, though framed as drama."
+  },
+  "r5NQecwZs1A": {
+    "id": "r5NQecwZs1A",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A conceptual explainer of how CPUs, GPUs, TPUs, DPUs and QPUs compute differently, with real substance."
+  },
+  "8ofsE7xiGho": {
+    "id": "8ofsE7xiGho",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "Mainly a product announcement about Python support in Excel with limited hands-on teaching."
+  },
+  "r6tH55syq0o": {
+    "id": "r6tH55syq0o",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A humorous top-10 list of developer boasting and flexing with no real technical lesson, and it is sponsored."
+  },
+  "kxT8-C1vmd4": {
+    "id": "kxT8-C1vmd4",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A quick tutorial introducing the Zig language basics, allocators, and how it compares to C and Rust."
+  },
+  "BPadRwJbylY": {
+    "id": "BPadRwJbylY",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Gives a quick explanation of what superconductors are and the claims and skepticism around LK-99, with some useful science context."
+  },
+  "cXlxMP9PU8I": {
+    "id": "cXlxMP9PU8I",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A news-style look at Stack Overflow's traffic decline and a new AI tool, with little teaching value beyond commentary."
+  },
+  "n2Fluyr3lbc": {
+    "id": "n2Fluyr3lbc",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A short tutorial explaining what PostgreSQL is and how it compares to other databases."
+  },
+  "AE3iXR1JFak": {
+    "id": "AE3iXR1JFak",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A commentary piece on Twitter's rebrand to X with no real instruction."
+  },
+  "DXWwCggFROk": {
+    "id": "DXWwCggFROk",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Compares Llama 2 with GPT-4 and PaLM, which may give some understanding of how open models stack up, though the description is mostly news framing."
+  },
+  "H1eEFfAkIik": {
+    "id": "H1eEFfAkIik",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A short explainer covering what SvelteKit is, how it works, and how it compares to Next.js and Nuxt."
+  },
+  "-Bdb2KOb_zI": {
+    "id": "-Bdb2KOb_zI",
+    "educational": true,
+    "score": 50,
+    "topic": "tech",
+    "reason": "Explains how C2PA content provenance and cryptographic validation work, a substantive topic though framed around disinformation policy."
+  },
+  "p6Yw0Bx5dbw": {
+    "id": "p6Yw0Bx5dbw",
+    "educational": true,
+    "score": 70,
+    "topic": "ai",
+    "reason": "Shows what the ChatGPT Code Interpreter plugin does and how to use it to run Python, a practical AI tool explanation."
+  },
+  "r-GSGH2RxJs": {
+    "id": "r-GSGH2RxJs",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A short tutorial introducing htmx and how it handles data fetching without heavy JavaScript."
+  },
+  "3AS5x05XIyg": {
+    "id": "3AS5x05XIyg",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "A speculative take on Twitter's rate limit reasons, mostly news commentary rather than a concept taught."
+  },
+  "M_wZpSEvOkc": {
+    "id": "M_wZpSEvOkc",
+    "educational": false,
+    "score": 20,
+    "topic": "news",
+    "reason": "A story about a startup faking users, which is drama and news rather than a skill or concept taught."
+  },
+  "3Ay6qZ88boI": {
+    "id": "3Ay6qZ88boI",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Breaks down StackOverflow 2023 survey data on languages, salaries and AI tool usage, giving some useful career and industry context though more news-like than instructional."
+  },
+  "JY_d0vf-rfw": {
+    "id": "JY_d0vf-rfw",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A concise explainer of SST, an infrastructure-as-code tool for deploying apps to AWS, with a quickstart-style overview."
+  },
+  "1GSq7Je32iw": {
+    "id": "1GSq7Je32iw",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "A weekly roundup of tech news stories such as the Google Domains sale and cyberattacks, mostly reporting rather than teaching a skill."
+  },
+  "dCxSsr5xuL8": {
+    "id": "dCxSsr5xuL8",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A quickstart explainer covering what Nuxt is, its features, and how it compares to Next.js and React."
+  },
+  "Ch6zNEq9fwM": {
+    "id": "Ch6zNEq9fwM",
+    "educational": false,
+    "score": 20,
+    "topic": "news",
+    "reason": "A news story about the Reddit API pricing controversy and subreddit protests, primarily drama and reporting."
+  },
+  "VkezQMb1DHw": {
+    "id": "VkezQMb1DHw",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "Explains how Million.js speeds up React by bypassing the virtual DOM, teaching some rendering performance concepts in a short format."
+  },
+  "Uc6lM1Aig9c": {
+    "id": "Uc6lM1Aig9c",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A first look and reaction to the Apple Vision Pro announcement, mostly product news with limited instructional content."
+  },
+  "Ibjm2KHfymo": {
+    "id": "Ibjm2KHfymo",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "Covers new Java 21 features like unnamed classes and string templates, which teaches concrete language concepts."
+  },
+  "q1fsBWLpYW4": {
+    "id": "q1fsBWLpYW4",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A practical breakdown of modern web platform features in HTML, CSS and JavaScript that developers can apply directly."
+  },
+  "V4qrvoFodmo": {
+    "id": "V4qrvoFodmo",
+    "educational": false,
+    "score": 30,
+    "topic": "finance",
+    "reason": "Covers the Worldcoin crypto launch and its controversies, with some explanation of iris verification but largely hype and opinion."
+  },
+  "0xnuhmqRvVQ": {
+    "id": "0xnuhmqRvVQ",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A very short explainer comparing FAT32, exFAT, NTFS, APFS and EXT4 file systems, though the title is misleading and the content is brief."
+  },
+  "4_MDP6TcHwU": {
+    "id": "4_MDP6TcHwU",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "Mostly a personal side-hustle story with some business advice; the validation techniques are only lightly covered and it leans toward a vlog."
+  },
+  "A4_TFHzqAAg": {
+    "id": "A4_TFHzqAAg",
+    "educational": false,
+    "score": 25,
+    "topic": "finance",
+    "reason": "A business-advice guide to earning money as a solo developer, but it is largely motivational and promotional rather than a concrete skill teaching."
+  },
+  "CDokUdux0rc": {
+    "id": "CDokUdux0rc",
+    "educational": false,
+    "score": 20,
+    "topic": "politics",
+    "reason": "A news-style reaction to congressional AI regulation discussions, which is current events commentary rather than an explanation of a concept."
+  },
+  "nmfRDRNjCnM": {
+    "id": "nmfRDRNjCnM",
+    "educational": false,
+    "score": 20,
+    "topic": "news",
+    "reason": "A roundup of product announcements from Google I/O, which is news rather than a teaching explainer."
+  },
+  "0rIvB3LZiKA": {
+    "id": "0rIvB3LZiKA",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "A tutorial-style walkthrough of setting up Home Assistant on a Raspberry Pi and connecting an OpenAI integration, which teaches a practical skill."
+  },
+  "H1sXIUbpRCU": {
+    "id": "H1sXIUbpRCU",
+    "educational": false,
+    "score": 5,
+    "topic": "ai",
+    "reason": "A humorous day-in-the-life short with no real information about prompt engineering."
+  },
+  "qQk94CjRvIs": {
+    "id": "qQk94CjRvIs",
+    "educational": true,
+    "score": 50,
+    "topic": "tech",
+    "reason": "Examines Amazon's monolith-versus-microservices cost decision and explains architecture tradeoffs, offering some real explanation of software design."
+  },
+  "V4gGJ7XXlC0": {
+    "id": "V4gGJ7XXlC0",
+    "educational": true,
+    "score": 50,
+    "topic": "tech",
+    "reason": "Introduces the Mojo language and compares it with Python, Rust and C++, which gives a moderate overview of the language's design."
+  },
+  "PR_ykicOZYU": {
+    "id": "PR_ykicOZYU",
+    "educational": false,
+    "score": 15,
+    "topic": "news",
+    "reason": "A news roundup on AI job losses and public figures' statements, with hype and little concept explanation."
+  },
+  "Km0aNxhVuC4": {
+    "id": "Km0aNxhVuC4",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A news-style roundup of Vercel product announcements and a leaked feature, offering little hands-on teaching despite some technical context."
+  },
+  "bOCHTHkBoAs": {
+    "id": "bOCHTHkBoAs",
+    "educational": true,
+    "score": 80,
+    "topic": "maths",
+    "reason": "Covers ten math concepts for programmers with a topic list including linear algebra, Boolean algebra, and Big-O notation, which should teach real concepts."
+  },
+  "tszI9GrH1u0": {
+    "id": "tszI9GrH1u0",
+    "educational": false,
+    "score": 20,
+    "topic": "tech",
+    "reason": "Mostly a review and build-along of a visual IDE tool, which is closer to product evaluation than teaching a transferable skill."
+  },
+  "LkrI3erbUtw": {
+    "id": "LkrI3erbUtw",
+    "educational": false,
+    "score": 15,
+    "topic": "music",
+    "reason": "A commentary on the music industry and AI voice cloning news with little explanation of how the technology actually works."
+  },
+  "FJACTC9wFhU": {
+    "id": "FJACTC9wFhU",
+    "educational": false,
+    "score": 20,
+    "topic": "ai",
+    "reason": "A first-look review and announcement coverage of a new AI code completion product rather than a tutorial or real explanation."
+  },
+  "91IPJ6LFmto": {
+    "id": "91IPJ6LFmto",
+    "educational": false,
+    "score": 10,
+    "topic": "ai",
+    "reason": "A 27-second short that only announces a new search tool with no substantive explanation."
+  },
+  "nQ2A30cD3Q8": {
+    "id": "nQ2A30cD3Q8",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "Explains Angular signals and how reactive primitives compare to Vue, Solid, React, and Svelte, which teaches a concept despite its news framing."
+  },
+  "_rGXIXyNqpk": {
+    "id": "_rGXIXyNqpk",
+    "educational": false,
+    "score": 35,
+    "topic": "ai",
+    "reason": "Primarily a showcase of a personal AI video project with some discussion of AutoGPT and related tools, but mostly hype and demonstration."
+  },
+  "klTvEwg3oJ4": {
+    "id": "klTvEwg3oJ4",
+    "educational": true,
+    "score": 70,
+    "topic": "ai",
+    "reason": "Explains what vector databases and ML embeddings are and how they add memory to LLMs, which is a useful concept explainer."
+  },
+  "WrxnpxKarxU": {
+    "id": "WrxnpxKarxU",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A very short announcement of Meta's SAM model with minimal explanation of how it works."
+  },
+  "iO1mwxPNP5A": {
+    "id": "iO1mwxPNP5A",
+    "educational": true,
+    "score": 72,
+    "topic": "ai",
+    "reason": "A tutorial showing how to build a React app with TypeScript using AI prompting and coding techniques, so it teaches practical skills."
+  },
+  "GXN34w8kju4": {
+    "id": "GXN34w8kju4",
+    "educational": false,
+    "score": 20,
+    "topic": "news",
+    "reason": "A news-style commentary on Twitter's open-sourced algorithm with speculation about Elon Musk's strategy, offering little concrete learning."
+  },
+  "J1U1h_EjkPs": {
+    "id": "J1U1h_EjkPs",
+    "educational": false,
+    "score": 3,
+    "topic": "ai",
+    "reason": "The description explicitly says it is satire, so it offers no real information to learn."
+  },
+  "ZzI9JE0i6Lc": {
+    "id": "ZzI9JE0i6Lc",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A short roast of AWS with criticism and opinion rather than a real explanation of how to use it."
+  },
+  "TpZcGhYp4rw": {
+    "id": "TpZcGhYp4rw",
+    "educational": false,
+    "score": 18,
+    "topic": "news",
+    "reason": "An opinion piece reacting to a petition about GPT-5 with debate-style claims rather than a concept explained in depth."
+  },
+  "xRMPKQweySE": {
+    "id": "xRMPKQweySE",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A 100-second explainer covering what Ansible is, how it automates servers, and how it compares to Terraform."
+  },
+  "-HYbFm67Gs8": {
+    "id": "-HYbFm67Gs8",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Shows how to read EEG brainwaves with JavaScript and call the OpenAI API, a tutorial with some technical payoff though framed as a stunt."
+  },
+  "qLGmj86-j4k": {
+    "id": "qLGmj86-j4k",
+    "educational": false,
+    "score": 22,
+    "topic": "gaming",
+    "reason": "A first-look news and announcement overview of Unreal Engine 5.2 features that mostly reports what's new rather than teaching a skill."
+  },
+  "mpnh1YTT66w": {
+    "id": "mpnh1YTT66w",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Mostly a product announcement about ChatGPT plugins and features, with limited explanation of how to use them."
+  },
+  "q1HZj40ZQrM": {
+    "id": "q1HZj40ZQrM",
+    "educational": false,
+    "score": 28,
+    "topic": "tech",
+    "reason": "A product announcement news piece about GitHub Copilot X features with little hands-on teaching."
+  },
+  "xW9DJTvB3NI": {
+    "id": "xW9DJTvB3NI",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "A quick first-look comparison of Bard and GPT-4 that explains what an LLM is, though it is mostly news-style overview with limited depth."
+  },
+  "ORMx45xqWkA": {
+    "id": "ORMx45xqWkA",
+    "educational": true,
+    "score": 85,
+    "topic": "ai",
+    "reason": "A short tutorial on what PyTorch is and how to build a basic neural network with it."
+  },
+  "nYqeHIRKboM": {
+    "id": "nYqeHIRKboM",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "Mostly a product first look and ethics/copyright discussion of Midjourney 5 with little hands-on teaching despite the tutorial tag."
+  },
+  "EunbKbPV2C0": {
+    "id": "EunbKbPV2C0",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "A news-style announcement of GPT-4's capabilities with limited explanation of how it works."
+  },
+  "nMdwS3A6zck": {
+    "id": "nMdwS3A6zck",
+    "educational": false,
+    "score": 20,
+    "topic": "finance",
+    "reason": "A news recap of the Silicon Valley Bank collapse and USDC depeg, labeled finance news rather than teaching a concept."
+  },
+  "-J7EWBYipqI": {
+    "id": "-J7EWBYipqI",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A very short explanation of the Linux PATH environment variable and how to update it."
+  },
+  "26Mayv5JPz0": {
+    "id": "26Mayv5JPz0",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A quick 100-seconds explainer of what FFmpeg is and how it is used for media processing with a quick start."
+  },
+  "c4OyfL5o7DU": {
+    "id": "c4OyfL5o7DU",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "A short explainer of what Neovim is and how it differs from Vim, though it is brief and comparative rather than instructional."
+  },
+  "6V-eRPPLSy0": {
+    "id": "6V-eRPPLSy0",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A short comparison explaining the relative sizes of data units from megabytes to yottabytes."
+  },
+  "y3iLOxBTuy4": {
+    "id": "y3iLOxBTuy4",
+    "educational": false,
+    "score": 15,
+    "topic": "ai",
+    "reason": "A commentary-style video about a ChatGPT jailbreak exploit that is mostly entertainment and hype with little real learning."
+  },
+  "jb2AvF8XzII": {
+    "id": "jb2AvF8XzII",
+    "educational": true,
+    "score": 72,
+    "topic": "tech",
+    "reason": "Overview of 15 newer database systems with brief explanations of what each does, giving a conceptual survey of database options."
+  },
+  "2OTq15A5s0Y": {
+    "id": "2OTq15A5s0Y",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "Compares alternatives to create-react-app and explains how to start React projects with Vite, Nx, Next.js, and others."
+  },
+  "1LV1K69885E": {
+    "id": "1LV1K69885E",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Mostly speculative predictions about AI in music, though it touches on how models like MusicLM generate audio, so some conceptual content is present."
+  },
+  "DXDe-2BC4cE": {
+    "id": "DXDe-2BC4cE",
+    "educational": true,
+    "score": 70,
+    "topic": "gaming",
+    "reason": "A short explainer of what Unreal Engine is and how Blueprints and C++ fit into game development."
+  },
+  "T6L9EoBy8Zk": {
+    "id": "T6L9EoBy8Zk",
+    "educational": true,
+    "score": 75,
+    "topic": "tech",
+    "reason": "Short explainer covering graph database concepts and basic Cypher queries, though it is sponsored by Neo4j."
+  },
+  "Z8omJ59hNfY": {
+    "id": "Z8omJ59hNfY",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A personal opinion story about AI and the future with no concrete teaching content."
+  },
+  "Aa83vRghue4": {
+    "id": "Aa83vRghue4",
+    "educational": false,
+    "score": 30,
+    "topic": "ai",
+    "reason": "Business idea brainstorming with hype framing and little concrete how-to, despite some mention of MLOps and integration."
+  },
+  "lHZwlzOUOZ4": {
+    "id": "lHZwlzOUOZ4",
+    "educational": true,
+    "score": 50,
+    "topic": "tech",
+    "reason": "Discusses pros and cons of Tailwind CSS, though framed partly around Twitter drama, with some practical tips."
+  },
+  "vdiYtiKD8eI": {
+    "id": "vdiYtiKD8eI",
+    "educational": false,
+    "score": 35,
+    "topic": "tech",
+    "reason": "A survey-results ranking of JavaScript frameworks and salaries that is more entertainment than instruction."
+  },
+  "uvb00oaa3k8": {
+    "id": "uvb00oaa3k8",
+    "educational": true,
+    "score": 78,
+    "topic": "tech",
+    "reason": "Concise explainer of what Apache Kafka is and how it handles streaming data, with basic examples."
+  },
+  "1CDfTpD8dxo": {
+    "id": "1CDfTpD8dxo",
+    "educational": false,
+    "score": 5,
+    "topic": "other",
+    "reason": "A 23-second joke short about writing an infinite loop, with no real instructional payoff."
+  },
+  "NGXW4xhlYa4": {
+    "id": "NGXW4xhlYa4",
+    "educational": true,
+    "score": 72,
+    "topic": "tech",
+    "reason": "Breaks down how the CryptoZoo smart contracts, tokens, and NFTs work under the hood, which explains real blockchain concepts."
+  },
+  "5_t_I_4OuwQ": {
+    "id": "5_t_I_4OuwQ",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A quick tutorial teaching the basics of the grep command-line tool for finding strings and patterns in files."
+  },
+  "66tfvFeALBQ": {
+    "id": "66tfvFeALBQ",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Walks through seven learning roadmaps for beginner developers, giving practical guidance on how to start programming."
+  },
+  "U_QNznf2FZA": {
+    "id": "U_QNznf2FZA",
+    "educational": true,
+    "score": 68,
+    "topic": "tech",
+    "reason": "Explains the practical differences between JPG, PNG, WEBP, GIF, and SVG image formats."
+  },
+  "M93w3TjzVUE": {
+    "id": "M93w3TjzVUE",
+    "educational": true,
+    "score": 62,
+    "topic": "tech",
+    "reason": "Covers web app security practices such as spam prevention, captchas, and DDoS protection with real technical detail."
+  },
+  "K7iRfOs-aUw": {
+    "id": "K7iRfOs-aUw",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A short explainer on horizontal versus vertical database scaling, though brief and light on depth."
+  },
+  "gUYBFDPZ5qk": {
+    "id": "gUYBFDPZ5qk",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A full build-along of a realtime chat app with Svelte and PocketBase, including deployment and scalability analysis."
+  },
+  "8B20fRB78nA": {
+    "id": "8B20fRB78nA",
+    "educational": false,
+    "score": 5,
+    "topic": "other",
+    "reason": "A comedic short listing website features that annoy visitors, with no real instruction."
+  },
+  "uEJ-Rnm2yOE": {
+    "id": "uEJ-Rnm2yOE",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A first look at SvelteKit's features with comparisons to Next.js and Nuxt, giving useful framework context."
+  },
+  "1ENiVwk8idM": {
+    "id": "1ENiVwk8idM",
+    "educational": true,
+    "score": 85,
+    "topic": "tech",
+    "reason": "A concise explainer covering Arduino architecture, microcontrollers, and programming basics, teaching real concepts despite its short length."
+  },
+  "eaedq1Jl2fc": {
+    "id": "eaedq1Jl2fc",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A speculative opinion piece about AI's future in programming with little concrete instruction or explanation of how the tools work."
+  },
+  "1v_TEnpqHXE": {
+    "id": "1v_TEnpqHXE",
+    "educational": false,
+    "score": 15,
+    "topic": "tech",
+    "reason": "A trends roundup and predictions with mostly opinion and hype rather than teaching a concept or skill."
+  },
+  "zBZgdTb-dns": {
+    "id": "zBZgdTb-dns",
+    "educational": true,
+    "score": 82,
+    "topic": "tech",
+    "reason": "A short explainer on what Supabase is and how it compares to Firebase, conveying a useful concept."
+  },
+  "aXOChLn5ZdQ": {
+    "id": "aXOChLn5ZdQ",
+    "educational": false,
+    "score": 5,
+    "topic": "other",
+    "reason": "A comedic roast of JavaScript with no real instructional content."
+  },
+  "lkIFF4maKMU": {
+    "id": "lkIFF4maKMU",
+    "educational": true,
+    "score": 88,
+    "topic": "tech",
+    "reason": "A rapid survey of over 100 core JavaScript concepts such as closures and prototypal inheritance, directly teaching programming knowledge."
+  },
+  "DVWu2b7mvFg": {
+    "id": "DVWu2b7mvFg",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A first look at building full-stack apps with SolidStart that explains SSR and framework concepts, though it leans toward an announcement overview."
+  },
+  "2pfcynxODJc": {
+    "id": "2pfcynxODJc",
+    "educational": false,
+    "score": 12,
+    "topic": "news",
+    "reason": "A news reaction to Meta layoffs and tech hiring freezes with no real skill or concept taught."
+  },
+  "WHyOHQ_GkNo": {
+    "id": "WHyOHQ_GkNo",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A quick tutorial introducing Nim's fundamentals and how it compares to C and Rust."
+  },
+  "HleppfVh8jc": {
+    "id": "HleppfVh8jc",
+    "educational": false,
+    "score": 15,
+    "topic": "news",
+    "reason": "A news item about the Remix acquisition by Shopify with little explanatory teaching value."
+  },
+  "_w0Ikk4JY7U": {
+    "id": "_w0Ikk4JY7U",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A quick first look at Next.js 13 changes and Turbopack gives some useful orientation, though it is mostly news-style overview with limited depth."
+  },
+  "Zs9Tifup1Bc": {
+    "id": "Zs9Tifup1Bc",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A speculative opinion piece on whether coding is dying, with little concrete skill or concept taught."
+  },
+  "QKgTZWbwD1U": {
+    "id": "QKgTZWbwD1U",
+    "educational": true,
+    "score": 60,
+    "topic": "gaming",
+    "reason": "A short explainer covering what the Godot engine is, its scripting language, and how it compares to Unity, though very brief."
+  },
+  "X3jw1JVNdPE": {
+    "id": "X3jw1JVNdPE",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "The description promises concrete debugging techniques, tools, and VS Code debugger usage that a developer could apply."
+  },
+  "INUHCQST7CU": {
+    "id": "INUHCQST7CU",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "A 100-second overview of Lisp's history and key ideas that teaches some concepts, though only at a surface level."
+  },
+  "h55emgImrLk": {
+    "id": "h55emgImrLk",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "An opinion-style take on the Fleet IDE that mostly argues against a hype label, offering limited hands-on learning."
+  },
+  "OoQLoKHhohg": {
+    "id": "OoQLoKHhohg",
+    "educational": false,
+    "score": 5,
+    "topic": "other",
+    "reason": "A comedic list of programmer complaints with no real instruction or concept explained."
+  },
+  "rIfdg_Ot-LI": {
+    "id": "rIfdg_Ot-LI",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A short fundamentals overview of Laravel and the MVC pattern that conveys real concepts despite its brevity."
+  },
+  "x2eF3YLiNhY": {
+    "id": "x2eF3YLiNhY",
+    "educational": true,
+    "score": 45,
+    "topic": "tech",
+    "reason": "Explains Qwik's resumability concept versus hydration, a genuine technical idea, though framed partly as hype."
+  },
+  "C7WFwgDRStM": {
+    "id": "C7WFwgDRStM",
+    "educational": true,
+    "score": 40,
+    "topic": "tech",
+    "reason": "A brief overview of SurrealDB's multi-model design and SQL-based querying, but it is a product introduction with little depth."
+  },
+  "Wqy3PBEglXQ": {
+    "id": "Wqy3PBEglXQ",
+    "educational": true,
+    "score": 45,
+    "topic": "tech",
+    "reason": "A quick first look at PocketBase that explains what it is and compares it to Firebase and Supabase, giving some conceptual understanding though it is brief and partly overview."
+  },
+  "SXmYUalHyYk": {
+    "id": "SXmYUalHyYk",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "Compares Firebase alternatives and their pros and cons, offering useful decision-making explanation for backend choice."
+  },
+  "NQ3fZtyXji0": {
+    "id": "NQ3fZtyXji0",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A 100-second explainer of RabbitMQ concepts and how message queues work, with a basic tutorial reference."
+  },
+  "ciF7WZXmpjU": {
+    "id": "ciF7WZXmpjU",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A news-style update about Copilot pricing, Heroku's free tier, and a framework release with no real teaching payoff."
+  },
+  "QXxNlpjnulI": {
+    "id": "QXxNlpjnulI",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "A short explainer of how Blazor uses WebAssembly to build web frontends with C# instead of JavaScript."
+  },
+  "pEfrdAtAmqk": {
+    "id": "pEfrdAtAmqk",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A humorous tour of programming languages and memes; it gives some overview of languages but is mostly entertainment rather than a structured lesson."
+  },
+  "gxBkghlglTg": {
+    "id": "gxBkghlglTg",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A launch-news style video with hype framing ('ultimate framework?') and limited concrete teaching content."
+  },
+  "SJeBRW1QQMA": {
+    "id": "SJeBRW1QQMA",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Walks through how to choose a JavaScript framework using a flow chart and explains building a framework from scratch, which teaches real concepts."
+  },
+  "0RKpf3rK57I": {
+    "id": "0RKpf3rK57I",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A concise explainer of Hugo, how static site generators work, and why it is fast, with a basic getting-started overview."
+  },
+  "i8NETqtGHms": {
+    "id": "i8NETqtGHms",
+    "educational": true,
+    "score": 70,
+    "topic": "ai",
+    "reason": "A short explainer of TensorFlow, neural networks, and how ML models are built and deployed."
+  },
+  "1t1_a1BZ04o": {
+    "id": "1t1_a1BZ04o",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "A mock technical interview walkthrough with concrete problem-solving tips teaches practical interview skills."
+  },
+  "h7gf5M04hdg": {
+    "id": "h7gf5M04hdg",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A short explainer on TempleOS teaches what the OS is and its history, though it is brief and mostly overview."
+  },
+  "-bHK0qmp06c": {
+    "id": "-bHK0qmp06c",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Explains the Carbon language's goals and how it compares to C++ and Rust, giving real conceptual information in a short format."
+  },
+  "8PhdfcX9tG0": {
+    "id": "8PhdfcX9tG0",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A top-10 editor list is mostly opinion and ranking with little concrete instruction on how to use the tools."
+  },
+  "NLtt4S9ErIA": {
+    "id": "NLtt4S9ErIA",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A concise explainer of how gzip compression works teaches a clear computing concept."
+  },
+  "ziq7FUKpCS8": {
+    "id": "ziq7FUKpCS8",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A short overview of Cassandra's design and when to use it teaches a database concept, though it is high-level."
+  },
+  "yOP5-3_WFus": {
+    "id": "yOP5-3_WFus",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "Benchmarks edge computing against serverless alternatives and covers cold starts and drawbacks, teaching real tradeoffs."
+  },
+  "FMhScnY0dME": {
+    "id": "FMhScnY0dME",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A first look at Bun explains JavaScript runtimes and why Bun is fast, though it leans toward announcement coverage."
+  },
+  "4boXExbbGCk": {
+    "id": "4boXExbbGCk",
+    "educational": false,
+    "score": 35,
+    "topic": "tech",
+    "reason": "Mostly a announcement of a new framework with a brief feature overview and little hands-on instruction."
+  },
+  "gdlTFPebzAU": {
+    "id": "gdlTFPebzAU",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A short explainer of Storybook's purpose and use for isolated UI component testing teaches a practical developer tool concept."
+  },
+  "rFP7rUYtOOg": {
+    "id": "rFP7rUYtOOg",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A structured walkthrough of eight key decisions for choosing a modern web and mobile tech stack, which teaches useful architectural concepts."
+  },
+  "erEgovG9WBs": {
+    "id": "erEgovG9WBs",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "A 13-minute introduction to core web development concepts covering HTML, CSS, and JavaScript basics for beginners."
+  },
+  "HDZWWFSZUF0": {
+    "id": "HDZWWFSZUF0",
+    "educational": false,
+    "score": 20,
+    "topic": "tech",
+    "reason": "A short news-style take on Web5 hype based on tweets and a pitch deck, offering little real explanation of how it works."
+  },
+  "NMWzgy8FsKs": {
+    "id": "NMWzgy8FsKs",
+    "educational": true,
+    "score": 70,
+    "topic": "tech",
+    "reason": "A 100-second explainer covering Fortran's history, purpose, and basic usage in scientific computing."
+  },
+  "o5Mwa_TJ3HM": {
+    "id": "o5Mwa_TJ3HM",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "A short explainer of RedwoodJS's architecture combining React, GraphQL, and Prisma, giving a conceptual overview."
+  },
+  "BT2Cv-Tjq7Q": {
+    "id": "BT2Cv-Tjq7Q",
+    "educational": true,
+    "score": 75,
+    "topic": "tech",
+    "reason": "Explains what LLVM is and how compilers are structured, including lexer and parser concepts, which is genuinely instructive."
+  },
+  "_k-F-MMvQV4": {
+    "id": "_k-F-MMvQV4",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A comedic list of programmer stereotypes with no technical instruction."
+  },
+  "JYs_94znYy0": {
+    "id": "JYs_94znYy0",
+    "educational": true,
+    "score": 65,
+    "topic": "tech",
+    "reason": "A short overview of the Julia language, its JIT compilation, and its type system, giving a concise conceptual introduction."
+  },
+  "hw3Bx5vxKl0": {
+    "id": "hw3Bx5vxKl0",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A short explainer of SolidJS and how it differs from React's virtual DOM approach."
+  },
+  "g-_hVXzkn0o": {
+    "id": "g-_hVXzkn0o",
+    "educational": false,
+    "score": 25,
+    "topic": "finance",
+    "reason": "A market-news commentary on a tech stock decline that reports events more than it teaches a lasting skill or concept."
+  },
+  "-X8evddpu7M": {
+    "id": "-X8evddpu7M",
+    "educational": true,
+    "score": 72,
+    "topic": "tech",
+    "reason": "A short explainer on what Tauri is and how it compares to Electron for building desktop apps, though it is brief."
+  },
+  "-uleG_Vecis": {
+    "id": "-uleG_Vecis",
+    "educational": true,
+    "score": 82,
+    "topic": "learning",
+    "reason": "Rapid breakdown of over 100 core computer science concepts, a broad foundational lesson."
+  },
+  "74_7LrRe5DI": {
+    "id": "74_7LrRe5DI",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Short overview of what Perl is, its history, and how it compares to Python, with some basic tutorial content."
+  },
+  "noq-ZHTD2Cg": {
+    "id": "noq-ZHTD2Cg",
+    "educational": true,
+    "score": 62,
+    "topic": "tech",
+    "reason": "A first look at Nuxt 3's features and how it compares to Next.js and Remix, with some substance."
+  },
+  "HyWYpM_S-2c": {
+    "id": "HyWYpM_S-2c",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "Largely a comedic take on criticisms of React with little concrete instruction on how to use it."
+  },
+  "_shA5Xwe8_4": {
+    "id": "_shA5Xwe8_4",
+    "educational": true,
+    "score": 68,
+    "topic": "tech",
+    "reason": "Explains what Redux is, when to use it, and gives a quickstart overview of the pattern."
+  },
+  "4gwYkEK0gOk": {
+    "id": "4gwYkEK0gOk",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Teaches the basics of assembly language, registers, and hello world in NASM, a concrete low-level skill."
+  },
+  "UgIwjLg4ONk": {
+    "id": "UgIwjLg4ONk",
+    "educational": true,
+    "score": 77,
+    "topic": "tech",
+    "reason": "A tutorial showing how to build a parallax scrolling effect with React Spring, with source code provided."
+  },
+  "R7t7zca8SyM": {
+    "id": "R7t7zca8SyM",
+    "educational": true,
+    "score": 64,
+    "topic": "tech",
+    "reason": "Introduces Elixir, its concurrency model, and how it compares to Ruby and Haskell, at a high level."
+  },
+  "alJdw4JDJ4o": {
+    "id": "alJdw4JDJ4o",
+    "educational": false,
+    "score": 28,
+    "topic": "ai",
+    "reason": "A hype-driven announcement of DALL-E 2 with limited explanation of how it actually works."
+  },
+  "FQPlEnKav48": {
+    "id": "FQPlEnKav48",
+    "educational": true,
+    "score": 90,
+    "topic": "tech",
+    "reason": "A 14-minute comparison that explains MVC architecture and fullstack web fundamentals through building the same app in ten frameworks."
+  },
+  "UA7NSpzG98s": {
+    "id": "UA7NSpzG98s",
+    "educational": false,
+    "score": 25,
+    "topic": "tech",
+    "reason": "A 35-second joke short about not getting paid, with only a vague nod to a JavaScript repo and little real instruction."
+  },
+  "m4-HM_sCvtQ": {
+    "id": "m4-HM_sCvtQ",
+    "educational": false,
+    "score": 10,
+    "topic": "tech",
+    "reason": "A comedic roast of Java meant as entertainment, with little actual teaching content."
+  },
+  "BQqzfHQkREo": {
+    "id": "BQqzfHQkREo",
+    "educational": true,
+    "score": 80,
+    "topic": "tech",
+    "reason": "A short explainer covering what Cypress is and how it compares to Jest and Jasmine for JavaScript testing."
+  },
+  "j_I9nkpovCQ": {
+    "id": "j_I9nkpovCQ",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "A 3-minute walkthrough of running Arch Linux on an M1 Mac with setup caveats, which teaches a concrete process though it leans toward a showcase."
+  },
+  "6rr3bwAP_Eg": {
+    "id": "6rr3bwAP_Eg",
+    "educational": true,
+    "score": 75,
+    "topic": "fitnesss",
+    "reason": "A short explainer of the mechanisms of muscle hypertrophy and the factors that support growth, grounded in training science."
+  },
+  "SRQgpDpWw3k": {
+    "id": "SRQgpDpWw3k",
+    "educational": false,
+    "score": 10,
+    "topic": "fitness",
+    "reason": "The title and empty description give no indication of what technique or information the video contains."
+  },
+  "pX49tDLiUlQ": {
+    "id": "pX49tDLiUlQ",
+    "educational": true,
+    "score": 70,
+    "topic": "fitness",
+    "reason": "A short running form drill that teaches a specific midfoot striking check and cadence tip."
+  },
+  "h1yZyMaS-Ic": {
+    "id": "h1yZyMaS-Ic",
+    "educational": true,
+    "score": 55,
+    "topic": "gaming",
+    "reason": "A short gaming video that explains macro concepts such as rotations and wave management, though the description is hype-heavy and light on detail."
+  },
+  "rc055ZS9V6o": {
+    "id": "rc055ZS9V6o",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "A short explainer on the chemistry behind firework colors, which teaches the underlying science of metal ion emission."
+  },
+  "0u4fMGadat4": {
+    "id": "0u4fMGadat4",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the chemistry of why onions cause tears and a practical tip to reduce irritation, with cited sources in the description."
+  },
+  "jdlpea1ke0c": {
+    "id": "jdlpea1ke0c",
+    "educational": true,
+    "score": 60,
+    "topic": "tech",
+    "reason": "Short explainer on how a drill chuck's jaw mechanism works, though very brief and light on detail."
+  },
+  "0nq2QpcCRQ4": {
+    "id": "0nq2QpcCRQ4",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "Presents concrete, research-backed study techniques like active recall and the testing effect that the viewer can apply."
+  },
+  "wDeQBpAhjpE": {
+    "id": "wDeQBpAhjpE",
+    "educational": true,
+    "score": 45,
+    "topic": "music",
+    "reason": "Original harmonic transcription and analysis of a song, but the description is mostly commentary with limited explanation of the theory itself."
+  },
+  "WbX772D3HsQ": {
+    "id": "WbX772D3HsQ",
+    "educational": true,
+    "score": 70,
+    "topic": "gaming",
+    "reason": "A beginner guitar lesson teaching how to play Hotel California, which is a concrete skill, though the topic label is best fit as music and the description is empty."
   }
 }

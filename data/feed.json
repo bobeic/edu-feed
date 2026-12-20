@@ -7438,6 +7438,35 @@
     }
   },
   {
+    "id": "AdygBbbEnco",
+    "url": "https://www.youtube.com/watch?v=AdygBbbEnco",
+    "title": "Best OS for programming? Mac vs Windows vs Linux debate settled",
+    "description": "What is the best operating system for programming? Learn the pros and cons of MacOS, Windows, and Linux from the perspective of a programmer. \n\n⚡ Try out JetBrains IDEs for free https://jb.gg/Get_JetB",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-05-10T18:41:50Z",
+    "durationSeconds": 521,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/AdygBbbEnco/hqdefault.jpg",
+    "viewCount": 2430204,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "AdygBbbEnco",
+      "educational": true,
+      "score": 75,
+      "topic": "tech",
+      "reason": "Fireship's comparison of macOS, Windows, and Linux for programmers gives practical, concrete pros and cons that a developer can use to choose an OS."
+    }
+  },
+  {
     "id": "Phscjl0u6TI",
     "url": "https://www.youtube.com/watch?v=Phscjl0u6TI",
     "title": "How the Bizarre Path of Mars Reshaped Astronomy [Kepler's Laws Part 1]",
@@ -7459,6 +7488,35 @@
       "score": 92,
       "topic": "science",
       "reason": "A 17-minute deep dive into how Mars observations shaped Kepler's laws, backed by historical references, should genuinely teach astronomy concepts."
+    }
+  },
+  {
+    "id": "TsKHjFeonRE",
+    "url": "https://www.youtube.com/watch?v=TsKHjFeonRE",
+    "title": "The ARM chip race is getting wild… Apple M4 unveiled",
+    "description": "Apple just released their latest M4 chip. Let's take a look at it's performance specs and AI neural engine features. Compare M4 to Snapdragon and find out why big tech companies are competing to build",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-05-08T18:47:45Z",
+    "durationSeconds": 247,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/TsKHjFeonRE/hqdefault.jpg",
+    "viewCount": 1509432,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "TsKHjFeonRE",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "Explains ARM vs x86, RISC vs CISC, and why NPUs matter for on-device AI, though it leans toward a product-news overview."
     }
   },
   {
@@ -7643,6 +7701,35 @@
     }
   },
   {
+    "id": "bS9em7Bg0iU",
+    "url": "https://www.youtube.com/watch?v=bS9em7Bg0iU",
+    "title": "Linux got wrecked by backdoor attack",
+    "description": "A popular compression library called XZ Utils was recently backdoored by a hacker which compromised Linux distros like Debian, OpenSUSE, Fedora, and Kali. Learn how the liblzma hack happened who is be",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-04-01T17:52:48Z",
+    "durationSeconds": 272,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/bS9em7Bg0iU/hqdefault.jpg",
+    "viewCount": 1300574,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "bS9em7Bg0iU",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "Explains how the XZ Utils backdoor worked and why it happened, giving real insight into software supply chain security."
+    }
+  },
+  {
     "id": "Y9cwnHor8es",
     "url": "https://www.youtube.com/watch?v=Y9cwnHor8es",
     "title": "NVIDIA GTC: This Is The Future Of Everything!",
@@ -7670,6 +7757,64 @@
     }
   },
   {
+    "id": "8BrLNgKLWzs",
+    "url": "https://www.youtube.com/watch?v=8BrLNgKLWzs",
+    "title": "Neuralink full send... Elon's brain chips actually work on humans",
+    "description": "Neuralink recently demonstrated the results of a brainchip installed in their first human patient. Learn how the Neuralink N1 is installed and how it reads brainwaves to perform actions entirely from ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-03-21T19:38:19Z",
+    "durationSeconds": 266,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/8BrLNgKLWzs/hqdefault.jpg",
+    "viewCount": 1092918,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "8BrLNgKLWzs",
+      "educational": true,
+      "score": 55,
+      "topic": "science",
+      "reason": "Explains how the Neuralink N1 implant is installed and how it reads brainwaves, which teaches a real neurotech concept despite some hype framing."
+    }
+  },
+  {
+    "id": "M7uo5jmFDUw",
+    "url": "https://www.youtube.com/shorts/M7uo5jmFDUw",
+    "title": "Erlang in 100 Seconds",
+    "description": "Erlang is a functional programming language know for message-based concurrency model. Its BEAM virtual machine is still used by modern languages like Elixir and Gleam. Learn the basics of Erlang in th",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-03-18T15:01:39Z",
+    "durationSeconds": 164,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/M7uo5jmFDUw/hqdefault.jpg",
+    "viewCount": 574617,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "M7uo5jmFDUw",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A concise explainer covering Erlang basics, the BEAM VM, and how it relates to Elixir and Gleam."
+    }
+  },
+  {
     "id": "Dbog8Yw3kEM",
     "url": "https://www.youtube.com/watch?v=Dbog8Yw3kEM",
     "title": "AI Agents Take the Wheel: Devin, SIMA, Figure 01 and The Future of Jobs",
@@ -7691,6 +7836,64 @@
       "score": 50,
       "topic": "ai",
       "reason": "Walks through papers on AI agents such as SWE-bench, SIMA, and Devin, which may build understanding of how agents work, though it leans toward news."
+    }
+  },
+  {
+    "id": "rIrNIzy6U_g",
+    "url": "https://www.youtube.com/watch?v=rIrNIzy6U_g",
+    "title": "100+ Docker Concepts you Need to Know",
+    "description": "Learn everything you ever wanted to know about containerization is the ultimate Docker tutorial. Build Docker images, run containers, and scale your infrastructure in the cloud  with Docker 101. \n\n#co",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-03-12T17:14:20Z",
+    "durationSeconds": 508,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/rIrNIzy6U_g/hqdefault.jpg",
+    "viewCount": 1568430,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "rIrNIzy6U_g",
+      "educational": true,
+      "score": 92,
+      "topic": "tech",
+      "reason": "A comprehensive Docker tutorial covering images, containers, and core concepts for beginners."
+    }
+  },
+  {
+    "id": "pPStdjuYzSI",
+    "url": "https://www.youtube.com/watch?v=pPStdjuYzSI",
+    "title": "Nvidia CUDA in 100 Seconds",
+    "description": "What is CUDA? And how does parallel computing on the GPU enable developers to unlock the full potential of AI? Learn the basics of Nvidia CUDA programming in this quick tutorial. \n\nSponsor Disclaimer:",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-03-07T18:46:21Z",
+    "durationSeconds": 193,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/pPStdjuYzSI/hqdefault.jpg",
+    "viewCount": 2586719,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "pPStdjuYzSI",
+      "educational": true,
+      "score": 88,
+      "topic": "tech",
+      "reason": "A quick but genuine tutorial explaining CUDA, GPU parallel computing, and basic C++ usage."
     }
   },
   {
@@ -7718,6 +7921,64 @@
     }
   },
   {
+    "id": "i_mAHOhpBSA",
+    "url": "https://www.youtube.com/shorts/i_mAHOhpBSA",
+    "title": "Drizzle ORM in 100 Seconds",
+    "description": "Drizzle is a  serverless TypeScript ORM designed for PostgreSQL, MySQL and SQLite.  Get started with Drizzle by hooking it up to Neon's free serverless database https://neon.tech/fireship\n\n#programmin",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-02-29T18:33:17Z",
+    "durationSeconds": 174,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/i_mAHOhpBSA/hqdefault.jpg",
+    "viewCount": 566848,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "i_mAHOhpBSA",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A quick explainer of what the Drizzle ORM is and how object relational mapping works, with resource links for follow-up learning."
+    }
+  },
+  {
+    "id": "4k6Xgjqkad4",
+    "url": "https://www.youtube.com/watch?v=4k6Xgjqkad4",
+    "title": "They made React great again?",
+    "description": "Let's take a first look at React 19 and a variety of changes will improve the developer experience. We compare React's changes to other JavaScript frameworks like Svelte, Vue, and Angular. \n\n#webdevel",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-02-26T21:41:45Z",
+    "durationSeconds": 251,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4k6Xgjqkad4/hqdefault.jpg",
+    "viewCount": 1154599,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "4k6Xgjqkad4",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A first look at React 19 changes and comparisons with other frameworks, which gives some useful technical overview despite being a short look."
+    }
+  },
+  {
     "id": "gGKsfXkSXv8",
     "url": "https://www.youtube.com/watch?v=gGKsfXkSXv8",
     "title": "The AI 'Genie' is Out + Humanoid Robotics Step Closer",
@@ -7739,6 +8000,64 @@
       "score": 50,
       "topic": "ai",
       "reason": "Explains the Genie paper's approach to generating interactive environments, though much of the video covers news items."
+    }
+  },
+  {
+    "id": "ZRjmGq1gAEQ",
+    "url": "https://www.youtube.com/shorts/ZRjmGq1gAEQ",
+    "title": "Let’s play… Does your code suck? JavaScript Variables Edition",
+    "description": "Can you tell which code example is bad? Learn the subtle differences between variables in JavaScript by comparing let vs var. \n\nLearn more about JS in my full course https://fireship.io/courses/js/\n\n#",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-02-25T19:51:24Z",
+    "durationSeconds": 38,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ZRjmGq1gAEQ/hqdefault.jpg",
+    "viewCount": 1789371,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "ZRjmGq1gAEQ",
+      "educational": true,
+      "score": 70,
+      "topic": "learning",
+      "reason": "A short quiz-style lesson comparing let and var in JavaScript, teaching a concrete language difference."
+    }
+  },
+  {
+    "id": "vFW_TxKLyrE",
+    "url": "https://www.youtube.com/shorts/vFW_TxKLyrE",
+    "title": "Expo in 100 Seconds",
+    "description": "Learn the fundamentals of React Native development in Expo in this quick breakdown. With Expo, we can build apps for iOS, Android, and the web from a single JavaScript codebase. \n\n#programming #javasc",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-02-22T19:09:16Z",
+    "durationSeconds": 159,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/vFW_TxKLyrE/hqdefault.jpg",
+    "viewCount": 879872,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "vFW_TxKLyrE",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "A fundamentals overview of building cross-platform mobile apps with Expo and React Native."
     }
   },
   {
@@ -7838,6 +8157,92 @@
     }
   },
   {
+    "id": "BufUW7h9TB8",
+    "url": "https://www.youtube.com/watch?v=BufUW7h9TB8",
+    "title": "DeepMind’s New AI Beats Billion Dollar Systems - For Free!",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The paper \"GraphCast: Learning skillful medium-range global weather forecasting\" is available here:\nhttps://",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2024-02-15T17:32:09Z",
+    "durationSeconds": 440,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "deepmind",
+      "deepmind ai"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/BufUW7h9TB8/hqdefault.jpg",
+    "viewCount": 305962,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "BufUW7h9TB8",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Explains the GraphCast research on AI weather forecasting, which can teach the core idea behind learned medium-range weather prediction."
+    }
+  },
+  {
+    "id": "X8LglXSG53A",
+    "url": "https://www.youtube.com/shorts/X8LglXSG53A",
+    "title": "how god programmed birds probably",
+    "description": "Learn the steps behind Boids Algorithm - an artificial life program that simulates the flocking behavior of birds.\n\n#programming #computerscience #science \n\n💬 Chat with Me on Discord\n\nhttps://discord",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-02-13T20:47:24Z",
+    "durationSeconds": 40,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/X8LglXSG53A/hqdefault.jpg",
+    "viewCount": 3063041,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "X8LglXSG53A",
+      "educational": true,
+      "score": 75,
+      "topic": "science",
+      "reason": "Explains the Boids flocking algorithm, a concrete artificial life concept with a clear learning payoff."
+    }
+  },
+  {
+    "id": "4Wa5DivljOM",
+    "url": "https://www.youtube.com/watch?v=4Wa5DivljOM",
+    "title": "Why you're addicted to cloud computing",
+    "description": "Learn how big cloud providers like AWS, Microsoft Azure, and Google Cloud operate from a business perspective. Explore strategies for optimizing cloud computing costs and avoiding vendor lock-in. \n\n#p",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-02-12T19:25:39Z",
+    "durationSeconds": 325,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4Wa5DivljOM/hqdefault.jpg",
+    "viewCount": 1195528,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "4Wa5DivljOM",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "Explains how cloud providers' business models work and strategies for cutting costs and avoiding vendor lock-in, giving real conceptual understanding."
+    }
+  },
+  {
     "id": "OjIwCOevUew",
     "url": "https://www.youtube.com/watch?v=OjIwCOevUew",
     "title": "The Most Useful Curve in Mathematics [Logarithms]",
@@ -7891,6 +8296,35 @@
       "score": 50,
       "topic": "science",
       "reason": "A short simulating electric fields and a moving charge, which may illustrate a physics idea but is too brief to teach it fully."
+    }
+  },
+  {
+    "id": "gGWQfV1FCis",
+    "url": "https://www.youtube.com/shorts/gGWQfV1FCis",
+    "title": "real HTML programmers debug in 3D",
+    "description": "Learn how to use 3D view in the browser to debug HTML and CSS layout issues\n\n#webdevelopment #javascript #shorts\n\n💬 Chat with Me on Discord\n\nhttps://discord.gg/fireship\n\n🔥 Get More Content - Upgrade",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-01-24T17:29:07Z",
+    "durationSeconds": 50,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/gGWQfV1FCis/hqdefault.jpg",
+    "viewCount": 1944267,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "gGWQfV1FCis",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "Short tutorial showing how to use browser 3D view to debug HTML and CSS layout, a concrete useful skill despite its brevity."
     }
   },
   {
@@ -8166,6 +8600,63 @@
     }
   },
   {
+    "id": "K9mzg8ueiYA",
+    "url": "https://www.youtube.com/shorts/K9mzg8ueiYA",
+    "title": "Pascal in 100 Seconds",
+    "description": "Learn the basics of the Pascal in this quick tutorial. Find out why Turbo Pascal was one of the world's most popular programming languages. In memory of Pascal creator Niklaus Wirth, who passed away o",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2024-01-04T20:39:26Z",
+    "durationSeconds": 163,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/K9mzg8ueiYA/hqdefault.jpg",
+    "viewCount": 664382,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "K9mzg8ueiYA",
+      "educational": true,
+      "score": 65,
+      "topic": "learning",
+      "reason": "A quick explainer covering Pascal basics and its history, teaching a clear concept in a short format."
+    }
+  },
+  {
+    "id": "V2_Xf24FpBU",
+    "url": "https://www.youtube.com/watch?v=V2_Xf24FpBU",
+    "title": "This Is Ray Tracing Supercharged!",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\nThe free light transport course is available here - let me know if you enjoyed it!\nhttps://users.cg.tuwien.ac.a",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2024-01-04T16:31:22Z",
+    "durationSeconds": 497,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "nvidia",
+      "nvidia rtx"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/V2_Xf24FpBU/hqdefault.jpg",
+    "viewCount": 149910,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "V2_Xf24FpBU",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "Covers ray tracing and rendering techniques with a free light transport course and paper links, suggesting some technical explanation despite the hype title."
+    }
+  },
+  {
     "id": "teYL0Er4c3g",
     "url": "https://www.youtube.com/shorts/teYL0Er4c3g",
     "title": "A beautiful international math olympiad problem",
@@ -8251,6 +8742,32 @@
       "score": 68,
       "topic": "ai",
       "reason": "Covers how architectures like Mamba and data quality work and why they matter, which teaches AI concepts."
+    }
+  },
+  {
+    "id": "Nnpm-rJfFjQ",
+    "url": "https://www.youtube.com/watch?v=Nnpm-rJfFjQ",
+    "title": "This Curious Robot Should Be Impossible!",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.me/papers\n\n📝 The paper \"Curiosity-Driven Learning of\nJoint Locomotion and Manipulation Tasks\" is available here:\nhttps://",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2024-01-01T16:02:21Z",
+    "durationSeconds": 418,
+    "isShort": false,
+    "tags": [
+      "ai"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Nnpm-rJfFjQ/hqdefault.jpg",
+    "viewCount": 259048,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "Nnpm-rJfFjQ",
+      "educational": true,
+      "score": 55,
+      "topic": "ai",
+      "reason": "Two Minute Papers summary of a curiosity-driven robot learning paper; it explains a research concept at a high level but is mostly a paper-news overview with limited depth."
     }
   },
   {
@@ -8347,6 +8864,64 @@
       "score": 65,
       "topic": "maths",
       "reason": "Description indicates it shows how visual proofs can mislead, teaching reasoning pitfalls in mathematics."
+    }
+  },
+  {
+    "id": "SmyPTnlqhlk",
+    "url": "https://www.youtube.com/watch?v=SmyPTnlqhlk",
+    "title": "10 weird algorithms every developer should know",
+    "description": "Top 10 most interesting algorithms ever created in computer science. Learn how software engineers have innovative techniques to solve real world problems. \n\n#science #programming #top10 \n\n💬 Chat with",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-12-21T20:09:01Z",
+    "durationSeconds": 546,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/SmyPTnlqhlk/hqdefault.jpg",
+    "viewCount": 1720142,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "SmyPTnlqhlk",
+      "educational": true,
+      "score": 75,
+      "topic": "science",
+      "reason": "A deep-enough overview of several real algorithms with explanations of how techniques like wave function collapse work."
+    }
+  },
+  {
+    "id": "GyllRd2E6fg",
+    "url": "https://www.youtube.com/watch?v=GyllRd2E6fg",
+    "title": "This new AI is powerful and uncensored… Let’s run it",
+    "description": "Learn how to run Mistral's 8x7B model and its uncensored varieties using open-source tools. Let's find out if Mixtral is a good alternative to GPT-4, and learn how to fine tune it with your own data.\n",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-12-18T20:24:08Z",
+    "durationSeconds": 277,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/GyllRd2E6fg/hqdefault.jpg",
+    "viewCount": 2975196,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "GyllRd2E6fg",
+      "educational": true,
+      "score": 75,
+      "topic": "ai",
+      "reason": "Explains the Mixtral mixture-of-experts model and walks through running and fine-tuning models locally with open-source tools."
     }
   },
   {
@@ -8926,6 +9501,64 @@
     }
   },
   {
+    "id": "ky5ZB-mqZKM",
+    "url": "https://www.youtube.com/watch?v=ky5ZB-mqZKM",
+    "title": "AI influencers are getting filthy rich... let's build one",
+    "description": "AI influencers are making real money selling content on websites like OnlyFans. Learn about the latest generative AI tech, like Stable Diffusion XL, and how to run it locally on your PC for free.\n\n#ai",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-11-29T20:06:34Z",
+    "durationSeconds": 265,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ky5ZB-mqZKM/hqdefault.jpg",
+    "viewCount": 5640351,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "ky5ZB-mqZKM",
+      "educational": true,
+      "score": 60,
+      "topic": "ai",
+      "reason": "Includes a practical tutorial on running Stable Diffusion XL and Fooocus locally, though the title leans toward business hype."
+    }
+  },
+  {
+    "id": "ANCm3oG7htM",
+    "url": "https://www.youtube.com/watch?v=ANCm3oG7htM",
+    "title": "10 JavaScript changes you missed in 2023",
+    "description": "How has JavaScript and web development changed in 2023? Learn about the top 10 updates to Next.js, React, Angular, Vue, and Node.js. \n\n#webdevelopment #programming #top10 \n\n💬 Chat with Me on Discord\n",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-11-27T21:05:40Z",
+    "durationSeconds": 356,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ANCm3oG7htM/hqdefault.jpg",
+    "viewCount": 731056,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "ANCm3oG7htM",
+      "educational": true,
+      "score": 75,
+      "topic": "tech",
+      "reason": "Walks through concrete new JavaScript language features and framework changes, teaching specific updates a developer can use."
+    }
+  },
+  {
     "id": "zjkBMFhNj_g",
     "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
     "title": "[1hr Talk] Intro to Large Language Models",
@@ -8947,6 +9580,32 @@
       "score": 93,
       "topic": "ai",
       "reason": "A general-audience technical introduction to how LLMs work, their analogies to operating systems, and security challenges."
+    }
+  },
+  {
+    "id": "wKgMxrWcW1s",
+    "url": "https://www.youtube.com/watch?v=wKgMxrWcW1s",
+    "title": "Creating Virtual Worlds 20x Faster!",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.me/papers\n\n📝 The paper \"3D Gaussian Splatting for Real-Time Radiance Field Rendering\" is available here:\nhttps://repo-sam",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2023-11-05T16:00:35Z",
+    "durationSeconds": 368,
+    "isShort": false,
+    "tags": [
+      "ai"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/wKgMxrWcW1s/hqdefault.jpg",
+    "viewCount": 97661,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "wKgMxrWcW1s",
+      "educational": true,
+      "score": 55,
+      "topic": "ai",
+      "reason": "Explains the 3D Gaussian Splatting technique for faster virtual world creation, which conveys a real concept though in a short, hype-leaning format."
     }
   },
   {
@@ -8998,6 +9657,123 @@
     }
   },
   {
+    "id": "BRWquZdEigw",
+    "url": "https://www.youtube.com/watch?v=BRWquZdEigw",
+    "title": "New AI Listened To 20,000 Hours Of Music. What Did It Learn?",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.me/2mp\n❤️ Their mentioned post is available here: https://wandb.me/audiocraft_2mp\n\n📝 The paper \"MusicGen: Simple and Cont",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2023-09-25T15:13:10Z",
+    "durationSeconds": 453,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "musicgen",
+      "text to music"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/BRWquZdEigw/hqdefault.jpg",
+    "viewCount": 107589,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "BRWquZdEigw",
+      "educational": true,
+      "score": 55,
+      "topic": "ai",
+      "reason": "Explains how the MusicGen model learns and generates music from training audio, though the title is hype-driven and the video is a brief paper summary."
+    }
+  },
+  {
+    "id": "hr85Lc_WT38",
+    "url": "https://www.youtube.com/watch?v=hr85Lc_WT38",
+    "title": "NVIDIA’s DLSS 3.5: This Should Be Impossible!",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.me/2mp\n\n📝 My paper on neural rendering:\nhttps://users.cg.tuwien.ac.at/zsolnai/gfx/gaussian-material-synthesis/\n\nMy latest",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2023-09-19T16:51:21Z",
+    "durationSeconds": 509,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "nvidia",
+      "nvidia dlss",
+      "nvidia rtx",
+      "dlss 3",
+      "dlss 3.5"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/hr85Lc_WT38/hqdefault.jpg",
+    "viewCount": 389515,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "hr85Lc_WT38",
+      "educational": true,
+      "score": 60,
+      "topic": "gaming",
+      "reason": "Chaptered breakdown of how DLSS upscaling, optical flow, and ray reconstruction work, giving real technical concepts despite a sensational title."
+    }
+  },
+  {
+    "id": "mVKAyw0xqxw",
+    "url": "https://www.youtube.com/shorts/mVKAyw0xqxw",
+    "title": "Tails OS in 100 Seconds",
+    "description": "Learn how to turn your computer into a private and secure machine with Tails OS. It is a USB-based operating system based on Debian Linux that only allows traffic via the Tor network. \n\n#linux #hacker",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-09-14T12:30:23Z",
+    "durationSeconds": 162,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/mVKAyw0xqxw/hqdefault.jpg",
+    "viewCount": 1078320,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "mVKAyw0xqxw",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A short explainer of what Tails OS is, how Tor routing and privacy work, though brief and somewhat surface-level."
+    }
+  },
+  {
+    "id": "dWqNgzZwVJQ",
+    "url": "https://www.youtube.com/watch?v=dWqNgzZwVJQ",
+    "title": "Bun is disrupting JavaScript land",
+    "description": "Let's take a first look at Bun 1.0 - the worlds fastest JavaScript runtime. Find out how Bun compares to Node.js and Deno. \n\n#webdevelopment #javascript #thecodereport \n\n🔥 Level up AI code generation",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-09-08T19:12:14Z",
+    "durationSeconds": 270,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/dWqNgzZwVJQ/hqdefault.jpg",
+    "viewCount": 1038285,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "dWqNgzZwVJQ",
+      "educational": true,
+      "score": 65,
+      "topic": "webdev",
+      "reason": "Explains what Bun is and how it compares to Node.js and Deno, giving a useful overview of JavaScript runtimes."
+    }
+  },
+  {
     "id": "2bn3S4vOVN4",
     "url": "https://www.youtube.com/watch?v=2bn3S4vOVN4",
     "title": "AGI Will Not Be A Chatbot - Autonomy, Acceleration, and Arguments Behind the Scenes",
@@ -9019,6 +9795,62 @@
       "score": 55,
       "topic": "ai",
       "reason": "Analyzes AGI capabilities and timelines using sourced expert statements, offering some explanatory substance beyond headlines."
+    }
+  },
+  {
+    "id": "5ChkQKUzDCs",
+    "url": "https://www.youtube.com/watch?v=5ChkQKUzDCs",
+    "title": "Big projects are ditching TypeScript… why?",
+    "description": "Why are some big open-source projects like Turbo and Svelte dropping TypeScript in favor of vanilla JavaScript? Learn about the pros and cons of TypeScript\n\n#programming #javascript #thecodereport \n\n\ud83d",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-09-07T17:47:46Z",
+    "durationSeconds": 218,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/5ChkQKUzDCs/hqdefault.jpg",
+    "viewCount": 1616358,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "5ChkQKUzDCs",
+      "educational": true,
+      "score": 60,
+      "topic": "learning",
+      "reason": "Explains the pros and cons of TypeScript versus plain JavaScript using concrete examples from real projects."
+    }
+  },
+  {
+    "id": "TLK3TDDcJFU",
+    "url": "https://www.youtube.com/watch?v=TLK3TDDcJFU",
+    "title": "Wow, NVIDIA’s Rendering, But 10X Faster! (3D Gaussian Splatting)",
+    "description": "❤️ Check out Fully Connected by Weights & Biases: https://wandb.me/papers \n\n📝 The paper \"3D Gaussian Splatting for Real-Time Radiance Field Rendering\" is available here:\nhttps://repo-sam.inria.fr/fun",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2023-09-02T17:43:51Z",
+    "durationSeconds": 414,
+    "isShort": false,
+    "tags": [
+      "gaussian splatting",
+      "nvidia"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/TLK3TDDcJFU/hqdefault.jpg",
+    "viewCount": 148286,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "TLK3TDDcJFU",
+      "educational": true,
+      "score": 50,
+      "topic": "tech",
+      "reason": "Explains the 3D Gaussian Splatting rendering approach at a high level, though it leans on showcase hype and a short runtime."
     }
   },
   {
@@ -9094,6 +9926,151 @@
     }
   },
   {
+    "id": "HzBA6FIn_Bo",
+    "url": "https://www.youtube.com/watch?v=HzBA6FIn_Bo",
+    "title": "The ruthless forking of Terraform",
+    "description": "Terraform infrastructure-as-code tool recently switched to a BSL license. As a result, it was forked into a new project called OpenTF. Let's look at open-source licensing and find out why this drama o",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-08-28T18:32:30Z",
+    "durationSeconds": 199,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/HzBA6FIn_Bo/hqdefault.jpg",
+    "viewCount": 597208,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "HzBA6FIn_Bo",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "Explains the Terraform BSL license change, the OpenTF fork, and open-source licensing concepts, though framed as drama."
+    }
+  },
+  {
+    "id": "r5NQecwZs1A",
+    "url": "https://www.youtube.com/watch?v=r5NQecwZs1A",
+    "title": "CPU vs GPU vs TPU vs DPU vs QPU",
+    "description": "What's the difference between a CPU and GPU? And what the heck is a TPU, DPU, or QPU? Learn the how computers actually compute things in this quick lesson. \n\n#computerscience #tech #programming \n\n💬 C",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-08-26T18:30:41Z",
+    "durationSeconds": 505,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/r5NQecwZs1A/hqdefault.jpg",
+    "viewCount": 2589744,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "r5NQecwZs1A",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A conceptual explainer of how CPUs, GPUs, TPUs, DPUs and QPUs compute differently, with real substance."
+    }
+  },
+  {
+    "id": "kxT8-C1vmd4",
+    "url": "https://www.youtube.com/shorts/kxT8-C1vmd4",
+    "title": "Zig in 100 Seconds",
+    "description": "Zig is general-purpose systems programming language often used as an alternative to C, C++, and Rust. Learn the basics of Zig in this quick tutorial. \n\n#programming #code #100secondsofcode \n \n💬 Chat ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-08-03T14:42:10Z",
+    "durationSeconds": 159,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/kxT8-C1vmd4/hqdefault.jpg",
+    "viewCount": 871391,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "kxT8-C1vmd4",
+      "educational": true,
+      "score": 70,
+      "topic": "learning",
+      "reason": "A quick tutorial introducing the Zig language basics, allocators, and how it compares to C and Rust."
+    }
+  },
+  {
+    "id": "BPadRwJbylY",
+    "url": "https://www.youtube.com/watch?v=BPadRwJbylY",
+    "title": "\"World-changing\" LK-99 Superconductor explained quickly",
+    "description": "What is a superconductor? LK-99 claims to be the first room-temperature superconductor, and if true, it could revolutionize the direction of technology for humanity. \n\n#technology #science #thecoderep",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-07-29T18:49:22Z",
+    "durationSeconds": 202,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/BPadRwJbylY/hqdefault.jpg",
+    "viewCount": 1126990,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "BPadRwJbylY",
+      "educational": true,
+      "score": 55,
+      "topic": "science",
+      "reason": "Gives a quick explanation of what superconductors are and the claims and skepticism around LK-99, with some useful science context."
+    }
+  },
+  {
+    "id": "n2Fluyr3lbc",
+    "url": "https://www.youtube.com/shorts/n2Fluyr3lbc",
+    "title": "PostgreSQL in 100 Seconds",
+    "description": "Try Postgres with Neon https://bit.ly/neon-fireship right now. Postgres is one of the most popular open-source SQL databases. It is an object-relational database that supports a wide range of datatype",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-07-27T15:47:35Z",
+    "durationSeconds": 157,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/n2Fluyr3lbc/hqdefault.jpg",
+    "viewCount": 1360101,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "n2Fluyr3lbc",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A short tutorial explaining what PostgreSQL is and how it compares to other databases."
+    }
+  },
+  {
     "id": "W06g7gIfwRE",
     "url": "https://www.youtube.com/watch?v=W06g7gIfwRE",
     "title": "Oppenheimer's Gamble - The Plutonium Crisis",
@@ -9118,6 +10095,35 @@
     }
   },
   {
+    "id": "H1eEFfAkIik",
+    "url": "https://www.youtube.com/shorts/H1eEFfAkIik",
+    "title": "SvelteKit in 100 seconds",
+    "description": "Learn the basics of the SvelteKit - a metaframework that can fetch data and render Svelte web applications on the server. Find out how it compares to other fullstack tools like Next.js for React and N",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-07-19T17:31:38Z",
+    "durationSeconds": 166,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/H1eEFfAkIik/hqdefault.jpg",
+    "viewCount": 524448,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "H1eEFfAkIik",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A short explainer covering what SvelteKit is, how it works, and how it compares to Next.js and Nuxt."
+    }
+  },
+  {
     "id": "zJBpRn2zTco",
     "url": "https://www.youtube.com/watch?v=zJBpRn2zTco",
     "title": "Llama 2: Full Breakdown",
@@ -9139,6 +10145,35 @@
       "score": 75,
       "topic": "ai",
       "reason": "A full breakdown of the Llama 2 technical paper, benchmarks, and licensing that explains how the model compares and why it matters."
+    }
+  },
+  {
+    "id": "-Bdb2KOb_zI",
+    "url": "https://www.youtube.com/watch?v=-Bdb2KOb_zI",
+    "title": "The future of \"truth\" on the Internet",
+    "description": "Let's take a look at the Coalition for Content Provenance and Authenticity or C2PA and its mission to curb disinformation. Learn how future platforms may use cryptography to validate the origin of med",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-07-17T18:36:46Z",
+    "durationSeconds": 213,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-Bdb2KOb_zI/hqdefault.jpg",
+    "viewCount": 775931,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "-Bdb2KOb_zI",
+      "educational": true,
+      "score": 50,
+      "topic": "tech",
+      "reason": "Explains how C2PA content provenance and cryptographic validation work, a substantive topic though framed around disinformation policy."
     }
   },
   {
@@ -9235,6 +10270,64 @@
       "score": 72,
       "topic": "science",
       "reason": "A 3-minute video about plutonium's natural occurrence and nuclear history likely explains a real scientific concept."
+    }
+  },
+  {
+    "id": "p6Yw0Bx5dbw",
+    "url": "https://www.youtube.com/watch?v=p6Yw0Bx5dbw",
+    "title": "ChatGPT just leveled up big time...",
+    "description": "ChatGPT released the Code Interpreter plugin, making it possible for the LLM to run and test its own Python code. Learn how programmers and data scientists can use this new AI feature to solve coding ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-07-08T18:58:53Z",
+    "durationSeconds": 208,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/p6Yw0Bx5dbw/hqdefault.jpg",
+    "viewCount": 1048792,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "p6Yw0Bx5dbw",
+      "educational": true,
+      "score": 70,
+      "topic": "ai",
+      "reason": "Shows what the ChatGPT Code Interpreter plugin does and how to use it to run Python, a practical AI tool explanation."
+    }
+  },
+  {
+    "id": "r-GSGH2RxJs",
+    "url": "https://www.youtube.com/shorts/r-GSGH2RxJs",
+    "title": "htmx in 100 seconds",
+    "description": "Learn the basics of htmx - an HTML-focused UI library that can handle data fetching and rendering in web applications without complex JavaScript code or frameworks. \n\n#webdevelopment #javascript #100S",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-07-07T15:18:55Z",
+    "durationSeconds": 147,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/r-GSGH2RxJs/hqdefault.jpg",
+    "viewCount": 1379450,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "r-GSGH2RxJs",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A short tutorial introducing htmx and how it handles data fetching without heavy JavaScript."
     }
   },
   {
@@ -9430,6 +10523,122 @@
     }
   },
   {
+    "id": "3Ay6qZ88boI",
+    "url": "https://www.youtube.com/watch?v=3Ay6qZ88boI",
+    "title": "PHP will make you poor? StackOverflow 2023 Results",
+    "description": "Let's breakdown the StackOverflow survey results to determine the best and worst programming languages of 2023. Find out which technologies have the highest salaries and how AI tools like ChatGPT are ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-06-21T20:11:06Z",
+    "durationSeconds": 242,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/3Ay6qZ88boI/hqdefault.jpg",
+    "viewCount": 679912,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "3Ay6qZ88boI",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "Breaks down StackOverflow 2023 survey data on languages, salaries and AI tool usage, giving some useful career and industry context though more news-like than instructional."
+    }
+  },
+  {
+    "id": "JY_d0vf-rfw",
+    "url": "https://www.youtube.com/shorts/JY_d0vf-rfw",
+    "title": "SST in 100 seconds",
+    "description": "SST serverless stack is an open-source infrastructure-as-code tool for building on AWS with TypeScript. Learn how to easily manage resources on AWS and handle deployments for JS frameworks like Next.j",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-06-20T18:19:43Z",
+    "durationSeconds": 145,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/JY_d0vf-rfw/hqdefault.jpg",
+    "viewCount": 487524,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "JY_d0vf-rfw",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A concise explainer of SST, an infrastructure-as-code tool for deploying apps to AWS, with a quickstart-style overview."
+    }
+  },
+  {
+    "id": "dCxSsr5xuL8",
+    "url": "https://www.youtube.com/shorts/dCxSsr5xuL8",
+    "title": "Nuxt in 100 Seconds",
+    "description": "Nuxt is a full-stack JavaScript framework based on Vue.js that provides server-side rendering, data fetching, state management, and many other features. Learn how to build web applications with Nuxt i",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-06-13T14:16:21Z",
+    "durationSeconds": 170,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/dCxSsr5xuL8/hqdefault.jpg",
+    "viewCount": 696746,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "dCxSsr5xuL8",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A quickstart explainer covering what Nuxt is, its features, and how it compares to Next.js and React."
+    }
+  },
+  {
+    "id": "VkezQMb1DHw",
+    "url": "https://www.youtube.com/shorts/VkezQMb1DHw",
+    "title": "High-school student makes React a million times faster",
+    "description": "Million.js is a React library that can improve rendering performance by bypassing the virtual DOM. It is inspired by blockdom and other popular JavaScript frameworks like Solid and Svelte\n\n#javascript",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-06-10T19:11:57Z",
+    "durationSeconds": 167,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/VkezQMb1DHw/hqdefault.jpg",
+    "viewCount": 1221701,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "VkezQMb1DHw",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "Explains how Million.js speeds up React by bypassing the virtual DOM, teaching some rendering performance concepts in a short format."
+    }
+  },
+  {
     "id": "Dt_UNg7Mchg",
     "url": "https://www.youtube.com/watch?v=Dt_UNg7Mchg",
     "title": "Orca: The Model Few Saw Coming",
@@ -9451,6 +10660,35 @@
       "score": 80,
       "topic": "ai",
       "reason": "Explains how the Orca model is trained by imitating GPT-4 explanations and what that teaches about small model training."
+    }
+  },
+  {
+    "id": "Ibjm2KHfymo",
+    "url": "https://www.youtube.com/watch?v=Ibjm2KHfymo",
+    "title": "Java is mounting a huge comeback",
+    "description": "Java 21 will bring major improvements to the world's most popular enterprise programming language. Learn about unnamed classes, string templates, and other new features expected in the future. \n\n#prog",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-06-05T17:54:25Z",
+    "durationSeconds": 220,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Ibjm2KHfymo/hqdefault.jpg",
+    "viewCount": 1338700,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "Ibjm2KHfymo",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "Covers new Java 21 features like unnamed classes and string templates, which teaches concrete language concepts."
     }
   },
   {
@@ -9478,6 +10716,64 @@
     }
   },
   {
+    "id": "q1fsBWLpYW4",
+    "url": "https://www.youtube.com/watch?v=q1fsBWLpYW4",
+    "title": "21 Awesome Web Features you’re not using yet",
+    "description": "A breakdown of the most useful new features for web developers using HTML, CSS, and JavaScript. Learn about native dialog windows, WebGPU, CSS container queries, and more. \n\nCheck out https://clerk.co",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-05-30T17:13:09Z",
+    "durationSeconds": 511,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/q1fsBWLpYW4/hqdefault.jpg",
+    "viewCount": 1031001,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "q1fsBWLpYW4",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A practical breakdown of modern web platform features in HTML, CSS and JavaScript that developers can apply directly."
+    }
+  },
+  {
+    "id": "0xnuhmqRvVQ",
+    "url": "https://www.youtube.com/shorts/0xnuhmqRvVQ",
+    "title": "Yo mama so FAT32...",
+    "description": "Learn about the major files systems used on computers like Windows, Mac, and Linux. FAT32 vs exFAT vs NTFS vs APFS vs EXT4.\n\n#tech #computerscience #humor",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-05-26T16:20:42Z",
+    "durationSeconds": 43,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/0xnuhmqRvVQ/hqdefault.jpg",
+    "viewCount": 1547752,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "0xnuhmqRvVQ",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "A very short explainer comparing FAT32, exFAT, NTFS, APFS and EXT4 file systems, though the title is misleading and the content is brief."
+    }
+  },
+  {
     "id": "_njf22xx8BQ",
     "url": "https://www.youtube.com/watch?v=_njf22xx8BQ",
     "title": "12 New Code Interpreter Uses (Image to 3D, Book Scans, Multiple Datasets, Error Analysis ... )",
@@ -9499,6 +10795,34 @@
       "score": 65,
       "topic": "ai",
       "reason": "A set of practical demonstrations of Code Interpreter uses that show how to apply the tool to real data tasks."
+    }
+  },
+  {
+    "id": "1RvZWHtFXuY",
+    "url": "https://www.youtube.com/watch?v=1RvZWHtFXuY",
+    "title": "Stable Diffusion Got Supercharged - For Free!",
+    "description": "❤️ Check out Weights & Biases and say hi in their community forum here: https://wandb.me/paperforum\n❤️ Get more than $50 off from an upcoming W&B event in San Francisco! - https://shorturl.at/brtIQ\n\n\ud83d",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2023-05-22T14:58:58Z",
+    "durationSeconds": 385,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "stable diffusion",
+      "controlnet"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1RvZWHtFXuY/hqdefault.jpg",
+    "viewCount": 136577,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "1RvZWHtFXuY",
+      "educational": true,
+      "score": 55,
+      "topic": "ai",
+      "reason": "Explains ControlNet's control mechanism for Stable Diffusion and links a practical install-and-use guide, so viewers may pick up a usable technique."
     }
   },
   {
@@ -9550,6 +10874,35 @@
     }
   },
   {
+    "id": "0rIvB3LZiKA",
+    "url": "https://www.youtube.com/watch?v=0rIvB3LZiKA",
+    "title": "I built a smarter smart home",
+    "description": "Learn how to setup a private smart home from scratch with Home Assistant and a Raspberry Pi. Add the OpenAI integration to give GPT-4 and ChatGPT access to your home's data. \n\nGet a Free ESP32 microco",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-05-10T17:53:59Z",
+    "durationSeconds": 416,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/0rIvB3LZiKA/hqdefault.jpg",
+    "viewCount": 568449,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "0rIvB3LZiKA",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "A tutorial-style walkthrough of setting up Home Assistant on a Raspberry Pi and connecting an OpenAI integration, which teaches a practical skill."
+    }
+  },
+  {
     "id": "wVzuvf9D9BU",
     "url": "https://www.youtube.com/watch?v=wVzuvf9D9BU",
     "title": "GPT 4 is Smarter than You Think: Introducing SmartGPT",
@@ -9574,6 +10927,180 @@
     }
   },
   {
+    "id": "qQk94CjRvIs",
+    "url": "https://www.youtube.com/watch?v=qQk94CjRvIs",
+    "title": "Serverless was a big mistake... says Amazon",
+    "description": "Amazon Prime Video released an article explaining how they saved 90% on cloud computing costs by switching from microservices to a monolith. Let's examine the details of their software architecture an",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-05-06T20:03:36Z",
+    "durationSeconds": 228,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/qQk94CjRvIs/hqdefault.jpg",
+    "viewCount": 1756366,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "qQk94CjRvIs",
+      "educational": true,
+      "score": 50,
+      "topic": "tech",
+      "reason": "Examines Amazon's monolith-versus-microservices cost decision and explains architecture tradeoffs, offering some real explanation of software design."
+    }
+  },
+  {
+    "id": "V4gGJ7XXlC0",
+    "url": "https://www.youtube.com/watch?v=V4gGJ7XXlC0",
+    "title": "Mojo Lang… a fast futuristic Python alternative",
+    "description": "Mojo is a new LLVM programming language designed as a superset of Python with the low-level performance of C. It is optimized to run on GPUs with CUDA and other exotic hardware for deep learning and A",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-05-04T19:57:07Z",
+    "durationSeconds": 254,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/V4gGJ7XXlC0/hqdefault.jpg",
+    "viewCount": 937493,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "V4gGJ7XXlC0",
+      "educational": true,
+      "score": 50,
+      "topic": "tech",
+      "reason": "Introduces the Mojo language and compares it with Python, Rust and C++, which gives a moderate overview of the language's design."
+    }
+  },
+  {
+    "id": "bOCHTHkBoAs",
+    "url": "https://www.youtube.com/watch?v=bOCHTHkBoAs",
+    "title": "10 Math Concepts for Programmers",
+    "description": "Learn 10 essential math concepts for software engineering and technical interviews. Understand how programmers use mathematics in fields like AI, game dev, crypto, machine learning, and more.\n\n#math #",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-04-21T18:33:00Z",
+    "durationSeconds": 572,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/bOCHTHkBoAs/hqdefault.jpg",
+    "viewCount": 2304919,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "bOCHTHkBoAs",
+      "educational": true,
+      "score": 80,
+      "topic": "maths",
+      "reason": "Covers ten math concepts for programmers with a topic list including linear algebra, Boolean algebra, and Big-O notation, which should teach real concepts."
+    }
+  },
+  {
+    "id": "nQ2A30cD3Q8",
+    "url": "https://www.youtube.com/watch?v=nQ2A30cD3Q8",
+    "title": "Angular is back with a vengeance",
+    "description": "Angular is adding a new feature called signals that will give it a reactive primitive similar to Vue.js and Solid. Learn how it compares to other popular JavaScript frameworks like React.js and Svelte",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-04-12T17:18:25Z",
+    "durationSeconds": 228,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/nQ2A30cD3Q8/hqdefault.jpg",
+    "viewCount": 533202,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "nQ2A30cD3Q8",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "Explains Angular signals and how reactive primitives compare to Vue, Solid, React, and Svelte, which teaches a concept despite its news framing."
+    }
+  },
+  {
+    "id": "klTvEwg3oJ4",
+    "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4",
+    "title": "Vector databases are so hot right now. WTF are they?",
+    "description": "Vector databases are rapidly growing in popularity as a way to add long-term memory to LLMs like GPT-4, LLaMDA, and LLaMA. Learn how popular vector databases like Pinecone and Weaviate can store ML em",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-04-07T17:34:13Z",
+    "durationSeconds": 202,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/klTvEwg3oJ4/hqdefault.jpg",
+    "viewCount": 1140835,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "klTvEwg3oJ4",
+      "educational": true,
+      "score": 70,
+      "topic": "ai",
+      "reason": "Explains what vector databases and ML embeddings are and how they add memory to LLMs, which is a useful concept explainer."
+    }
+  },
+  {
+    "id": "iO1mwxPNP5A",
+    "url": "https://www.youtube.com/watch?v=iO1mwxPNP5A",
+    "title": "Masterclass: AI-driven Development for Programmers",
+    "description": "AI tools like ChatGPT and GPT-4 are changing the way programmers write code. Learn how build a React app with Typescript using with AI prompting and other tricks to speed up development. \n\n#ai #progra",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-04-05T19:14:18Z",
+    "durationSeconds": 529,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/iO1mwxPNP5A/hqdefault.jpg",
+    "viewCount": 1294314,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "iO1mwxPNP5A",
+      "educational": true,
+      "score": 72,
+      "topic": "ai",
+      "reason": "A tutorial showing how to build a React app with TypeScript using AI prompting and coding techniques, so it teaches practical skills."
+    }
+  },
+  {
     "id": "cy8r7WSuT1I",
     "url": "https://www.youtube.com/watch?v=cy8r7WSuT1I",
     "title": "Why π is in the normal distribution (beyond integral tricks)",
@@ -9595,6 +11122,35 @@
       "score": 96,
       "topic": "maths",
       "reason": "Explains intuitively why pi appears in the normal distribution through several proofs, teaching real mathematical reasoning."
+    }
+  },
+  {
+    "id": "xRMPKQweySE",
+    "url": "https://www.youtube.com/shorts/xRMPKQweySE",
+    "title": "Ansible in 100 Seconds",
+    "description": "Ansible is an Infrastructure-as-Code tool that can automate almost any task on a Linux server. Learn how to use it manage your cloud computing resources like a pro. \n\n#linux #programming #100secondsof",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-03-28T16:57:10Z",
+    "durationSeconds": 154,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/xRMPKQweySE/hqdefault.jpg",
+    "viewCount": 840696,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "xRMPKQweySE",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "A 100-second explainer covering what Ansible is, how it automates servers, and how it compares to Terraform."
     }
   },
   {
@@ -9670,6 +11226,35 @@
     }
   },
   {
+    "id": "ORMx45xqWkA",
+    "url": "https://www.youtube.com/shorts/ORMx45xqWkA",
+    "title": "PyTorch in 100 Seconds",
+    "description": "PyTorch is a deep learning framework for used to build artificial intelligence software with Python. Learn how to build a basic neural network from scratch with PyTorch 2. \n\n#ai #python #100SecondsOfC",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-03-20T15:11:37Z",
+    "durationSeconds": 163,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ORMx45xqWkA/hqdefault.jpg",
+    "viewCount": 1457575,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "ORMx45xqWkA",
+      "educational": true,
+      "score": 85,
+      "topic": "ai",
+      "reason": "A short tutorial on what PyTorch is and how to build a basic neural network with it."
+    }
+  },
+  {
     "id": "ufQmq6X22rM",
     "url": "https://www.youtube.com/watch?v=ufQmq6X22rM",
     "title": "GPT 4: 9 Revelations (not covered elsewhere)",
@@ -9742,6 +11327,64 @@
     }
   },
   {
+    "id": "-J7EWBYipqI",
+    "url": "https://www.youtube.com/shorts/-J7EWBYipqI",
+    "title": "the PATH var of righteousness",
+    "description": "The PATH environment variable is like a map for navigating the maze that is your file system\n\nWhat is PATH in linux? How do I update my PATH?\n\n#shorts #linux #computerscience",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-03-10T15:39:54Z",
+    "durationSeconds": 33,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-J7EWBYipqI/hqdefault.jpg",
+    "viewCount": 654838,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "-J7EWBYipqI",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A very short explanation of the Linux PATH environment variable and how to update it."
+    }
+  },
+  {
+    "id": "26Mayv5JPz0",
+    "url": "https://www.youtube.com/shorts/26Mayv5JPz0",
+    "title": "FFmpeg in 100 Seconds",
+    "description": "FFmpeg is a legendary multimedia processing tool used to edit audio and video files programmatically. It can covert and transform over 100 different codecs and is integrated into many applications und",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-03-09T15:23:18Z",
+    "durationSeconds": 140,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/26Mayv5JPz0/hqdefault.jpg",
+    "viewCount": 865578,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "26Mayv5JPz0",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "A quick 100-seconds explainer of what FFmpeg is and how it is used for media processing with a quick start."
+    }
+  },
+  {
     "id": "c4aR_smQgxY",
     "url": "https://www.youtube.com/watch?v=c4aR_smQgxY",
     "title": "GPT 5 is All About Data",
@@ -9766,6 +11409,93 @@
     }
   },
   {
+    "id": "c4OyfL5o7DU",
+    "url": "https://www.youtube.com/shorts/c4OyfL5o7DU",
+    "title": "Neovim in 100 Seconds",
+    "description": "Neovim is a fork of the keyboard-based text editor Vim. It is focused on extensibility and integrates the Lua programming language for easier scripting. \n\n#programming #vim #100SecondsOfCode\n\n💬 Chat ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-02-15T18:15:32Z",
+    "durationSeconds": 131,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/c4OyfL5o7DU/hqdefault.jpg",
+    "viewCount": 1248037,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "c4OyfL5o7DU",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "A short explainer of what Neovim is and how it differs from Vim, though it is brief and comparative rather than instructional."
+    }
+  },
+  {
+    "id": "6V-eRPPLSy0",
+    "url": "https://www.youtube.com/shorts/6V-eRPPLSy0",
+    "title": "how big is a yottabyte?",
+    "description": "How big is a Yottabyte? Let's compare the size difference of Megabytes, Gigabytes, Terabytes, Petabytes, Exabytes, Zettabytes, and Yottabytes\n\n#shorts  #tech #datascience",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-02-10T17:00:04Z",
+    "durationSeconds": 33,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/6V-eRPPLSy0/hqdefault.jpg",
+    "viewCount": 2597970,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "6V-eRPPLSy0",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "A short comparison explaining the relative sizes of data units from megabytes to yottabytes."
+    }
+  },
+  {
+    "id": "jb2AvF8XzII",
+    "url": "https://www.youtube.com/watch?v=jb2AvF8XzII",
+    "title": "15 futuristic databases you’ve never heard of",
+    "description": "Let's take a look at the top 15 new databases that could disrupt software development in the future. Many new serverless databases leverage tools like Postgres and MySQL, while others attempt build en",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-02-08T16:25:49Z",
+    "durationSeconds": 522,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/jb2AvF8XzII/hqdefault.jpg",
+    "viewCount": 761067,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "jb2AvF8XzII",
+      "educational": true,
+      "score": 72,
+      "topic": "tech",
+      "reason": "Overview of 15 newer database systems with brief explanations of what each does, giving a conceptual survey of database options."
+    }
+  },
+  {
     "id": "cgihbdO6bvw",
     "url": "https://www.youtube.com/watch?v=cgihbdO6bvw",
     "title": "8 Ways ChatGPT 4 [Is] Better Than ChatGPT",
@@ -9787,6 +11517,93 @@
       "score": 50,
       "topic": "ai",
       "reason": "Reviews benchmark evidence and research papers to explain expected model reasoning and coding improvements, offering some substantive explanation despite speculative framing."
+    }
+  },
+  {
+    "id": "2OTq15A5s0Y",
+    "url": "https://www.youtube.com/watch?v=2OTq15A5s0Y",
+    "title": "7 better ways to create a React app",
+    "description": "What is the best tool for starting a new React project in 2023? Let's look at 7 good alternatives to create-react-app for starting a new ReactJS web development project. \n\nSubscribe to @nxdevtools for",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-02-03T16:34:18Z",
+    "durationSeconds": 428,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/2OTq15A5s0Y/hqdefault.jpg",
+    "viewCount": 625655,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "2OTq15A5s0Y",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "Compares alternatives to create-react-app and explains how to start React projects with Vite, Nx, Next.js, and others."
+    }
+  },
+  {
+    "id": "DXDe-2BC4cE",
+    "url": "https://www.youtube.com/shorts/DXDe-2BC4cE",
+    "title": "Unreal in 100 Seconds",
+    "description": "Unreal engine is a collection of developer tools for building interactive 3D games, simulations, and visualizations. It provides a powerful visual editor and scripting language called blueprint to sim",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-30T17:00:44Z",
+    "durationSeconds": 172,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/DXDe-2BC4cE/hqdefault.jpg",
+    "viewCount": 1181503,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "DXDe-2BC4cE",
+      "educational": true,
+      "score": 70,
+      "topic": "gaming",
+      "reason": "A short explainer of what Unreal Engine is and how Blueprints and C++ fit into game development."
+    }
+  },
+  {
+    "id": "T6L9EoBy8Zk",
+    "url": "https://www.youtube.com/shorts/T6L9EoBy8Zk",
+    "title": "Neo4j in 100 Seconds",
+    "description": "Neo4j is a native graph database designed to handle highly complex relational data. Learn the basics of graph data modeling and the Cypher Query Language https://bit.ly/3Jcl6bO\n\n#programming #database",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-24T15:13:16Z",
+    "durationSeconds": 157,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/T6L9EoBy8Zk/hqdefault.jpg",
+    "viewCount": 732579,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "T6L9EoBy8Zk",
+      "educational": true,
+      "score": 75,
+      "topic": "tech",
+      "reason": "Short explainer covering graph database concepts and basic Cypher queries, though it is sponsored by Neo4j."
     }
   },
   {
@@ -9852,6 +11669,509 @@
     }
   },
   {
+    "id": "lHZwlzOUOZ4",
+    "url": "https://www.youtube.com/watch?v=lHZwlzOUOZ4",
+    "title": "Tailwind CSS is the worst…",
+    "description": "People have been debating the merits of Tailwind on twitter recently, so let's look at the pros and cons of this popular CSS library. \n\n#css #webdevelopment #TheCodeReport\n\n💬 Chat with Me on Discord\n",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-16T18:34:07Z",
+    "durationSeconds": 235,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/lHZwlzOUOZ4/hqdefault.jpg",
+    "viewCount": 1827974,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "lHZwlzOUOZ4",
+      "educational": true,
+      "score": 50,
+      "topic": "tech",
+      "reason": "Discusses pros and cons of Tailwind CSS, though framed partly around Twitter drama, with some practical tips."
+    }
+  },
+  {
+    "id": "uvb00oaa3k8",
+    "url": "https://www.youtube.com/shorts/uvb00oaa3k8",
+    "title": "Kafka in 100 Seconds",
+    "description": "Apache Kafka is a distributed event streaming platform used to handle large amounts of realtime data. Learn the basics of Kafka in this quickstart tutorial. \n\n#programming #datascience #100SecondsOfCo",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-10T18:37:37Z",
+    "durationSeconds": 155,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault.jpg",
+    "viewCount": 1255771,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "uvb00oaa3k8",
+      "educational": true,
+      "score": 78,
+      "topic": "tech",
+      "reason": "Concise explainer of what Apache Kafka is and how it handles streaming data, with basic examples."
+    }
+  },
+  {
+    "id": "NGXW4xhlYa4",
+    "url": "https://www.youtube.com/watch?v=NGXW4xhlYa4",
+    "title": "Reverse Engineering Logan Paul's Scam",
+    "description": "Learn how Logan Paul's alleged scam, CryptoZoo, works under the hood on the Ethereum blockchain. Let's break down the Solidity smart contracts, fungible tokens, NFTs, IPFS, and other import web3 techn",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-06T17:02:34Z",
+    "durationSeconds": 215,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NGXW4xhlYa4/hqdefault.jpg",
+    "viewCount": 471585,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "NGXW4xhlYa4",
+      "educational": true,
+      "score": 72,
+      "topic": "tech",
+      "reason": "Breaks down how the CryptoZoo smart contracts, tokens, and NFTs work under the hood, which explains real blockchain concepts."
+    }
+  },
+  {
+    "id": "5_t_I_4OuwQ",
+    "url": "https://www.youtube.com/shorts/5_t_I_4OuwQ",
+    "title": "get a grip on grep",
+    "description": "grep is a fundamental on GNU Linux tool finding files that contain a string or regex pattern. Learn the basics of grep in this quick tutorial. \n\nLinux in 100 Seconds https://youtu.be/rrB13utjYV4\nGrep ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-05T19:34:24Z",
+    "durationSeconds": 44,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/5_t_I_4OuwQ/hqdefault.jpg",
+    "viewCount": 508153,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "5_t_I_4OuwQ",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A quick tutorial teaching the basics of the grep command-line tool for finding strings and patterns in files."
+    }
+  },
+  {
+    "id": "66tfvFeALBQ",
+    "url": "https://www.youtube.com/watch?v=66tfvFeALBQ",
+    "title": "How to ACTUALLY learn to code... 7 Roadmaps for 2023",
+    "description": "Explore 7 roadmaps or learning paths for beginner developers. The goal of this video is to provide a starting point for aspiring software engineers looking to learn web development, mobile, desktop, I",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2023-01-04T16:41:22Z",
+    "durationSeconds": 542,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/66tfvFeALBQ/hqdefault.jpg",
+    "viewCount": 2495113,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "66tfvFeALBQ",
+      "educational": true,
+      "score": 65,
+      "topic": "learning",
+      "reason": "Walks through seven learning roadmaps for beginner developers, giving practical guidance on how to start programming."
+    }
+  },
+  {
+    "id": "U_QNznf2FZA",
+    "url": "https://www.youtube.com/shorts/U_QNznf2FZA",
+    "title": "JPG vs PNG vs WEBP vs GIF vs SVG",
+    "description": "Now watch SVG in 100 Seconds https://youtu.be/emFMHH2Bfvo \n\nWhat is the difference between popular image formats like JPEG, PNG, WEBP, GIF, and SVG?\n\n#programming #webdevelopment #shorts",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-12-30T20:53:05Z",
+    "durationSeconds": 52,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/U_QNznf2FZA/hqdefault.jpg",
+    "viewCount": 1397584,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "U_QNznf2FZA",
+      "educational": true,
+      "score": 68,
+      "topic": "tech",
+      "reason": "Explains the practical differences between JPG, PNG, WEBP, GIF, and SVG image formats."
+    }
+  },
+  {
+    "id": "VCLW_nZWyQY",
+    "url": "https://www.youtube.com/watch?v=VCLW_nZWyQY",
+    "title": "NVIDIA’s New AI: Paint Like Bob Ross!",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The paper \"eDiff-I: Text-to-Image Diffusion Models with Ensemble of Expert Denoisers\" is available here:\nhtt",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-12-30T17:03:18Z",
+    "durationSeconds": 368,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "nvidia",
+      "nvidia rtx",
+      "nvidia ediffi",
+      "e-diff-i",
+      "nvidia rtx on"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/VCLW_nZWyQY/hqdefault.jpg",
+    "viewCount": 85445,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "VCLW_nZWyQY",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Explains how the eDiff-I text-to-image diffusion approach with expert denoisers works, though briefly and with a hype-driven framing."
+    }
+  },
+  {
+    "id": "V2RoqUr0qDU",
+    "url": "https://www.youtube.com/watch?v=V2RoqUr0qDU",
+    "title": "OpenAI ChatGPT: The Future Is Here!",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.com/papers \n❤️ Their mentioned post is available here: http://wandb.me/RLHF-OpenAI\n\nTry #ChatGPT!\nhttps://chat.openai.com/",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-12-22T18:23:05Z",
+    "durationSeconds": 842,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "openai",
+      "chatgpt",
+      "openai gpt3",
+      "gpt-3",
+      "gpt-2"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/V2RoqUr0qDU/hqdefault.jpg",
+    "viewCount": 334271,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "V2RoqUr0qDU",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Covers how ChatGPT was trained with reinforcement learning from human feedback and shows example behaviors, but it stays a surface-level overview."
+    }
+  },
+  {
+    "id": "M93w3TjzVUE",
+    "url": "https://www.youtube.com/watch?v=M93w3TjzVUE",
+    "title": "Why my chat app broke… a cautionary tale",
+    "description": "My chat app became overwhelmed with profanity and spam, but all this could have been avoided with better security practices. Let's take a look at essential app security libraries and techniques. \n\n#pr",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-12-22T15:38:23Z",
+    "durationSeconds": 333,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/M93w3TjzVUE/hqdefault.jpg",
+    "viewCount": 483588,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "M93w3TjzVUE",
+      "educational": true,
+      "score": 62,
+      "topic": "tech",
+      "reason": "Covers web app security practices such as spam prevention, captchas, and DDoS protection with real technical detail."
+    }
+  },
+  {
+    "id": "K7iRfOs-aUw",
+    "url": "https://www.youtube.com/shorts/K7iRfOs-aUw",
+    "title": "Database Sharting Explained",
+    "description": "How do large apps grow their databases to millions of users? In this quick video we explain the difference between horizontal and vertical database scaling techniques. \n\n#programming #database #shorts",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-12-20T17:17:15Z",
+    "durationSeconds": 32,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/K7iRfOs-aUw/hqdefault.jpg",
+    "viewCount": 927574,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "K7iRfOs-aUw",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A short explainer on horizontal versus vertical database scaling, though brief and light on depth."
+    }
+  },
+  {
+    "id": "gUYBFDPZ5qk",
+    "url": "https://www.youtube.com/watch?v=gUYBFDPZ5qk",
+    "title": "I built a $5 chat app with Pocketbase & Svelte. Will it scale?",
+    "description": "Learn how build a fullstack realtime chat app with Svelte and Pocketbase, then deploy it to a Linux server for just $5. Let's find out if the Spock stack can scale...\n\n💵 Get started with Linode at ht",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-12-19T15:54:43Z",
+    "durationSeconds": 814,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/gUYBFDPZ5qk/hqdefault.jpg",
+    "viewCount": 460732,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "gUYBFDPZ5qk",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A full build-along of a realtime chat app with Svelte and PocketBase, including deployment and scalability analysis."
+    }
+  },
+  {
+    "id": "uEJ-Rnm2yOE",
+    "url": "https://www.youtube.com/watch?v=uEJ-Rnm2yOE",
+    "title": "SvelteKit is my mistress",
+    "description": "SvelteKit just hit version 1.0 and provides an awesome set of tools for building fullstack web applications. Let's take a first look at its features and compare it to other frameworks like Next.js and",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-12-15T16:21:38Z",
+    "durationSeconds": 259,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/uEJ-Rnm2yOE/hqdefault.jpg",
+    "viewCount": 440970,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "uEJ-Rnm2yOE",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A first look at SvelteKit's features with comparisons to Next.js and Nuxt, giving useful framework context."
+    }
+  },
+  {
+    "id": "aQctoORQwLE",
+    "url": "https://www.youtube.com/watch?v=aQctoORQwLE",
+    "title": "NVIDIA’s New AI: Video Game Graphics, Now 60x Smaller!",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.com/papers \n❤️ Their mentioned post is available here: http://wandb.me/variable-bitrate\n\n📝 The paper \"Variable Bitrate Ne",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-12-15T15:41:30Z",
+    "durationSeconds": 409,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "nvidia",
+      "nvidia rtx",
+      "nvidia 4080",
+      "nvidia 4090",
+      "gaming"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/aQctoORQwLE/hqdefault.jpg",
+    "viewCount": 282729,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "aQctoORQwLE",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Briefly explains the variable bitrate neural fields technique for compressing graphics data, which offers some real conceptual content despite a short runtime."
+    }
+  },
+  {
+    "id": "1ENiVwk8idM",
+    "url": "https://www.youtube.com/shorts/1ENiVwk8idM",
+    "title": "Arduino in 100 Seconds",
+    "description": "Arduino is a programmable circuit board that makes it possible for the average developer to build custom hardware products. Learn about Arduino's architecture, microcontroller, programming language, a",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-12-12T14:45:50Z",
+    "durationSeconds": 142,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1ENiVwk8idM/hqdefault.jpg",
+    "viewCount": 1112388,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "1ENiVwk8idM",
+      "educational": true,
+      "score": 85,
+      "topic": "tech",
+      "reason": "A concise explainer covering Arduino architecture, microcontrollers, and programming basics, teaching real concepts despite its short length."
+    }
+  },
+  {
+    "id": "263vx1g52eM",
+    "url": "https://www.youtube.com/watch?v=263vx1g52eM",
+    "title": "OpenAI’s New AI: Video Game Addict No More! 🤖",
+    "description": "❤️ Check out Fully Connected by Weights & Biases: https://wandb.me/papers \n\n📝 The paper \"Efficient Training of Language Models to Fill in the Middle\" is available here:\nhttps://arxiv.org/abs/2207.142",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-11-30T17:48:54Z",
+    "durationSeconds": 382,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "openai",
+      "gpt-3",
+      "openai dalle",
+      "dall-e",
+      "language models",
+      "ai language models",
+      "gpt3"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/263vx1g52eM/hqdefault.jpg",
+    "viewCount": 285427,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "263vx1g52eM",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Explains the fill-in-the-middle training technique for language models, a concrete and understandable idea, though covered briefly."
+    }
+  },
+  {
+    "id": "zBZgdTb-dns",
+    "url": "https://www.youtube.com/shorts/zBZgdTb-dns",
+    "title": "Supabase in 100 Seconds",
+    "description": "Supabase is the open-source Firebase alternative that features an impressive collection of tools like PostgreSQL, user authentication, serverless edge functions, and more. \n\n#programming #sql #100seco",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-11-25T17:14:32Z",
+    "durationSeconds": 157,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/zBZgdTb-dns/hqdefault.jpg",
+    "viewCount": 1033762,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "zBZgdTb-dns",
+      "educational": true,
+      "score": 82,
+      "topic": "tech",
+      "reason": "A short explainer on what Supabase is and how it compares to Firebase, conveying a useful concept."
+    }
+  },
+  {
+    "id": "lkIFF4maKMU",
+    "url": "https://www.youtube.com/watch?v=lkIFF4maKMU",
+    "title": "100+ JavaScript Concepts you Need to Know",
+    "description": "The ultimate 10 minute JavaScript course that quickly breaks down over 100 key concepts every web developer should know. Learn the basics of JS and start building apps on the web, mobile, desktop, and",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-11-22T15:04:57Z",
+    "durationSeconds": 744,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/lkIFF4maKMU/hqdefault.jpg",
+    "viewCount": 3167690,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "lkIFF4maKMU",
+      "educational": true,
+      "score": 88,
+      "topic": "tech",
+      "reason": "A rapid survey of over 100 core JavaScript concepts such as closures and prototypal inheritance, directly teaching programming knowledge."
+    }
+  },
+  {
     "id": "t3YJ5hKiMQ0",
     "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
     "title": "Building makemore Part 5: Building a WaveNet",
@@ -9907,6 +12227,35 @@
     }
   },
   {
+    "id": "DVWu2b7mvFg",
+    "url": "https://www.youtube.com/watch?v=DVWu2b7mvFg",
+    "title": "a solid start",
+    "description": "Here's your first look at Solid Start, a meta-framework for Solid.js that supports server-side rendering and advanced data fetching. Learn how to build a full stack web application with a hot new tool",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-11-11T16:56:04Z",
+    "durationSeconds": 252,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/DVWu2b7mvFg/hqdefault.jpg",
+    "viewCount": 321471,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "DVWu2b7mvFg",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A first look at building full-stack apps with SolidStart that explains SSR and framework concepts, though it leans toward an announcement overview."
+    }
+  },
+  {
     "id": "851U557j6HE",
     "url": "https://www.youtube.com/watch?v=851U557j6HE",
     "title": "Researchers thought this was a bug (Borwein integrals)",
@@ -9928,6 +12277,184 @@
       "score": 92,
       "topic": "maths",
       "reason": "Explains the Borwein integral pattern and the moving average connection that causes it to eventually fail."
+    }
+  },
+  {
+    "id": "WHyOHQ_GkNo",
+    "url": "https://www.youtube.com/shorts/WHyOHQ_GkNo",
+    "title": "Nim in 100 Seconds",
+    "description": "Nim is a general-purpose programming language known for its python-like syntax and ability to compile to multiple languages like C, C++, and JavaScript. Learn the fundamentals of Nim in this quick tut",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-11-03T14:44:07Z",
+    "durationSeconds": 155,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/WHyOHQ_GkNo/hqdefault.jpg",
+    "viewCount": 545911,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "WHyOHQ_GkNo",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "A quick tutorial introducing Nim's fundamentals and how it compares to C and Rust."
+    }
+  },
+  {
+    "id": "_w0Ikk4JY7U",
+    "url": "https://www.youtube.com/watch?v=_w0Ikk4JY7U",
+    "title": "Next.js 13… this changes everything",
+    "description": "Next.js version 13 was announced yesterday and it brings huge changes to the framework. They collaborated directly with the React team to create the ultimate web framework and a new webpack replacemen",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-10-26T17:01:30Z",
+    "durationSeconds": 376,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/_w0Ikk4JY7U/hqdefault.jpg",
+    "viewCount": 788889,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "_w0Ikk4JY7U",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "A quick first look at Next.js 13 changes and Turbopack gives some useful orientation, though it is mostly news-style overview with limited depth."
+    }
+  },
+  {
+    "id": "QKgTZWbwD1U",
+    "url": "https://www.youtube.com/shorts/QKgTZWbwD1U",
+    "title": "Godot in 100 Seconds",
+    "description": "Godot is a popular open source engine for building 2D and 3D games. It is similar to Unity in many ways, but is lightweight (35Mb) and provides it's own custom scripting language called GDScript.\n\n#ga",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-10-24T16:30:58Z",
+    "durationSeconds": 160,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/QKgTZWbwD1U/hqdefault.jpg",
+    "viewCount": 1940663,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "QKgTZWbwD1U",
+      "educational": true,
+      "score": 60,
+      "topic": "gaming",
+      "reason": "A short explainer covering what the Godot engine is, its scripting language, and how it compares to Unity, though very brief."
+    }
+  },
+  {
+    "id": "X3jw1JVNdPE",
+    "url": "https://www.youtube.com/watch?v=X3jw1JVNdPE",
+    "title": "how to never write bug",
+    "description": "Debugging is one of the most important skills of a software engineer. Learn 7 techniques, strategies, and tools for debugging as a modern web developer. \n\n#programming #learntocode #software \n\n💬 Chat",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-10-18T17:08:52Z",
+    "durationSeconds": 440,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/X3jw1JVNdPE/hqdefault.jpg",
+    "viewCount": 1047390,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "X3jw1JVNdPE",
+      "educational": true,
+      "score": 75,
+      "topic": "learning",
+      "reason": "The description promises concrete debugging techniques, tools, and VS Code debugger usage that a developer could apply."
+    }
+  },
+  {
+    "id": "NRmkr50mkEE",
+    "url": "https://www.youtube.com/watch?v=NRmkr50mkEE",
+    "title": "Ray Tracing: How NVIDIA Solved the Impossible!",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The showcased papers are available here:\nhttps://research.nvidia.com/publication/2021-07_rearchitecting-spat",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-10-15T16:31:35Z",
+    "durationSeconds": 971,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "nvidia ai",
+      "nvidia rtx",
+      "nvidia ray tracing",
+      "ray tracing",
+      "rtx",
+      "rtx gaming",
+      "nvidia gtc"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NRmkr50mkEE/hqdefault.jpg",
+    "viewCount": 817109,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "NRmkr50mkEE",
+      "educational": true,
+      "score": 55,
+      "topic": "science",
+      "reason": "Two Minute Papers explainer on how NVIDIA's ray tracing research works, which conveys real concepts about light transport though framed as a hype-style showcase."
+    }
+  },
+  {
+    "id": "INUHCQST7CU",
+    "url": "https://www.youtube.com/shorts/INUHCQST7CU",
+    "title": "Lisp in 100 Seconds",
+    "description": "Lisp is world’s second high-level programming language and is still used to build software today. It was the first to implement many popular programming techniques like higher-order functions, recursi",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-10-14T15:19:39Z",
+    "durationSeconds": 159,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/INUHCQST7CU/hqdefault.jpg",
+    "viewCount": 595016,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "INUHCQST7CU",
+      "educational": true,
+      "score": 50,
+      "topic": "learning",
+      "reason": "A 100-second overview of Lisp's history and key ideas that teaches some concepts, though only at a surface level."
     }
   },
   {
@@ -9959,6 +12486,36 @@
       "score": 94,
       "topic": "ai",
       "reason": "Manually backpropagates through a neural network to build deep intuition for gradient flow and tensor operations."
+    }
+  },
+  {
+    "id": "8NAi30ZBpJU",
+    "url": "https://www.youtube.com/watch?v=8NAi30ZBpJU",
+    "title": "Wow, A Simulation That Looks Like Reality! 🤯",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 My paper \"The flow from simulation to reality\" with clickable citations is available here:\nhttps://www.natur",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-10-09T14:45:03Z",
+    "durationSeconds": 661,
+    "isShort": false,
+    "tags": [
+      "nature physics",
+      "fluid simulation",
+      "gamedev",
+      "simulation hypothesis",
+      "simulation real"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/8NAi30ZBpJU/hqdefault.jpg",
+    "viewCount": 273178,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "8NAi30ZBpJU",
+      "educational": true,
+      "score": 50,
+      "topic": "science",
+      "reason": "Covers the physics of realistic fluid simulation from the creator's own paper, which likely explains concepts at a high level."
     }
   },
   {
@@ -10017,6 +12574,67 @@
     }
   },
   {
+    "id": "rIfdg_Ot-LI",
+    "url": "https://www.youtube.com/shorts/rIfdg_Ot-LI",
+    "title": "Laravel in 100 Seconds",
+    "description": "Laravel is a popular fullstack MVC framework for building web apps with PHP. Learn the fundamentals of Laravel and find out why web developers love it. \n\n#webdevelopment #php #100secondsofcode \n\n🔗 Re",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-09-23T15:30:08Z",
+    "durationSeconds": 142,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/rIfdg_Ot-LI/hqdefault.jpg",
+    "viewCount": 985124,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "rIfdg_Ot-LI",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "A short fundamentals overview of Laravel and the MVC pattern that conveys real concepts despite its brevity."
+    }
+  },
+  {
+    "id": "G7gdOPEd6mU",
+    "url": "https://www.youtube.com/watch?v=G7gdOPEd6mU",
+    "title": "AlphaFold Just Won The Nobel Prize! 🧬",
+    "description": "❤️ Check out Cohere and sign up for free today: https://cohere.ai/papers\n\n📝 The paper \"Highly accurate protein structure prediction with #AlphaFold\" is available here:\nhttps://www.deepmind.com/blog/a",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-09-13T17:18:51Z",
+    "durationSeconds": 407,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "deepmind",
+      "alphafold",
+      "alphafold 2",
+      "protein folding",
+      "google deepmind",
+      "google alphafold"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/G7gdOPEd6mU/hqdefault.jpg",
+    "viewCount": 137409,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "G7gdOPEd6mU",
+      "educational": true,
+      "score": 50,
+      "topic": "science",
+      "reason": "Explains what AlphaFold does and why protein structure prediction matters, giving a genuinely useful conceptual overview despite the hype title."
+    }
+  },
+  {
     "id": "TCH_1BHY58I",
     "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
     "title": "Building makemore Part 2: MLP",
@@ -10044,6 +12662,35 @@
       "score": 96,
       "topic": "ai",
       "reason": "A full lecture implementing an MLP language model and explaining training, learning rate, splits, and overfitting."
+    }
+  },
+  {
+    "id": "SXmYUalHyYk",
+    "url": "https://www.youtube.com/watch?v=SXmYUalHyYk",
+    "title": "I tried 5 Firebase alternatives",
+    "description": "Firebase leads the backend-as-a-service space, but there are many popular alternatives like AWS amplify, Supabase, Nhost, MongoDB Realm, Appwrite, and Parse. Let's compare the pros and cons of fully-m",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-09-09T16:46:34Z",
+    "durationSeconds": 631,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/SXmYUalHyYk/hqdefault.jpg",
+    "viewCount": 894883,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "SXmYUalHyYk",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "Compares Firebase alternatives and their pros and cons, offering useful decision-making explanation for backend choice."
     }
   },
   {
@@ -10080,6 +12727,98 @@
     }
   },
   {
+    "id": "nVhmFski3vg",
+    "url": "https://www.youtube.com/watch?v=nVhmFski3vg",
+    "title": "Stable Diffusion: DALL-E 2 For Free, For Everyone!",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The paper \"High-Resolution Image Synthesis with Latent Diffusion Models\" is available here:\nhttps://ommer-la",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-09-06T16:23:47Z",
+    "durationSeconds": 659,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "stable diffusion",
+      "dall-e",
+      "openai dall-e",
+      "openai dalle",
+      "dalle 2",
+      "google imagen",
+      "dall-e free",
+      "open source dall-e"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/nVhmFski3vg/hqdefault.jpg",
+    "viewCount": 630659,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "nVhmFski3vg",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Explains how latent diffusion image models work at a high level and points to tools to run them, though it is largely a showcase with links."
+    }
+  },
+  {
+    "id": "NQ3fZtyXji0",
+    "url": "https://www.youtube.com/shorts/NQ3fZtyXji0",
+    "title": "RabbitMQ in 100 Seconds",
+    "description": "RabbitMQ is an open-source message broker often used for communication between microservices in the cloud. Learn how to build your own message queue with RabbitMQ in docker. \n\n#programming #cloudcompu",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-09-06T14:54:37Z",
+    "durationSeconds": 151,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NQ3fZtyXji0/hqdefault.jpg",
+    "viewCount": 819369,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "NQ3fZtyXji0",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A 100-second explainer of RabbitMQ concepts and how message queues work, with a basic tutorial reference."
+    }
+  },
+  {
+    "id": "QXxNlpjnulI",
+    "url": "https://www.youtube.com/shorts/QXxNlpjnulI",
+    "title": "Blazor in 100 Seconds",
+    "description": "Blazor is a framework that can build frontend web applications with HTML, CSS, and C#. It leverages web assembly to eliminate JavaScript from the usual client-side tech stack.\n\n#webdevelopment #csharp",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-09-01T15:05:40Z",
+    "durationSeconds": 153,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/QXxNlpjnulI/hqdefault.jpg",
+    "viewCount": 740390,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "QXxNlpjnulI",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "A short explainer of how Blazor uses WebAssembly to build web frontends with C# instead of JavaScript."
+    }
+  },
+  {
     "id": "VMj-3S1tku0",
     "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
     "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
@@ -10109,6 +12848,296 @@
     }
   },
   {
+    "id": "SJeBRW1QQMA",
+    "url": "https://www.youtube.com/watch?v=SJeBRW1QQMA",
+    "title": "I built a JavaScript framework",
+    "description": "Learn how to choose a fullstack JavaScript framework by asking questions about your web app in a flow chart. If you're crazy enough, you can even build your own JS framework from scratch like me. \n\n#j",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-08-16T18:30:24Z",
+    "durationSeconds": 611,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/SJeBRW1QQMA/hqdefault.jpg",
+    "viewCount": 528339,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "SJeBRW1QQMA",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "Walks through how to choose a JavaScript framework using a flow chart and explains building a framework from scratch, which teaches real concepts."
+    }
+  },
+  {
+    "id": "0RKpf3rK57I",
+    "url": "https://www.youtube.com/shorts/0RKpf3rK57I",
+    "title": "Hugo in 100 Seconds",
+    "description": "Hugo is an extremely fast static site generator for building websites with markdown. It is written in the Go programming language and provides a large collection of content management tools for develo",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-08-12T15:55:32Z",
+    "durationSeconds": 153,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/0RKpf3rK57I/hqdefault.jpg",
+    "viewCount": 641000,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "0RKpf3rK57I",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A concise explainer of Hugo, how static site generators work, and why it is fast, with a basic getting-started overview."
+    }
+  },
+  {
+    "id": "i8NETqtGHms",
+    "url": "https://www.youtube.com/shorts/i8NETqtGHms",
+    "title": "TensorFlow in 100 Seconds",
+    "description": "TensorFlow is a tool for machine learning capable of building deep neural networks with high-level Python code. It provides developer-friendly APIs that help software engineers train, analyze, and dep",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-08-03T15:23:57Z",
+    "durationSeconds": 159,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/i8NETqtGHms/hqdefault.jpg",
+    "viewCount": 1290287,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "i8NETqtGHms",
+      "educational": true,
+      "score": 70,
+      "topic": "ai",
+      "reason": "A short explainer of TensorFlow, neural networks, and how ML models are built and deployed."
+    }
+  },
+  {
+    "id": "1t1_a1BZ04o",
+    "url": "https://www.youtube.com/watch?v=1t1_a1BZ04o",
+    "title": "How to NOT Fail a Technical Interview",
+    "description": "Welcome to the software engineer's technical interview survival guide. Using a mock interview with the classic FizzBuzz question, we cover various tips and strategies for high-pressure problem solving",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-08-01T16:48:01Z",
+    "durationSeconds": 506,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1t1_a1BZ04o/hqdefault.jpg",
+    "viewCount": 2129917,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "1t1_a1BZ04o",
+      "educational": true,
+      "score": 85,
+      "topic": "learning",
+      "reason": "A mock technical interview walkthrough with concrete problem-solving tips teaches practical interview skills."
+    }
+  },
+  {
+    "id": "h7gf5M04hdg",
+    "url": "https://www.youtube.com/shorts/h7gf5M04hdg",
+    "title": "TempleOS in 100 Seconds",
+    "description": "TempleOS is an open-source 64-bit operating system created by Terry Davis and designed to be the Third Temple prophesied by the Bible. It is one of the most complex software engineering projects ever ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-07-24T16:53:34Z",
+    "durationSeconds": 153,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/h7gf5M04hdg/hqdefault.jpg",
+    "viewCount": 2743309,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "h7gf5M04hdg",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "A short explainer on TempleOS teaches what the OS is and its history, though it is brief and mostly overview."
+    }
+  },
+  {
+    "id": "-bHK0qmp06c",
+    "url": "https://www.youtube.com/watch?v=-bHK0qmp06c",
+    "title": "Carbon Lang… The C++ killer?",
+    "description": "Carbon is a new early-stage programming language from Google designed as a successor to C++ for low level systems development. It has full interoperability with Cpp, along with improved memory safety,",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-07-22T17:28:58Z",
+    "durationSeconds": 207,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-bHK0qmp06c/hqdefault.jpg",
+    "viewCount": 898599,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "-bHK0qmp06c",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "Explains the Carbon language's goals and how it compares to C++ and Rust, giving real conceptual information in a short format."
+    }
+  },
+  {
+    "id": "NLtt4S9ErIA",
+    "url": "https://www.youtube.com/shorts/NLtt4S9ErIA",
+    "title": "gzip file compression in 100 Seconds",
+    "description": "Gzip is a file compression tool and popular Linux utility used to make files smaller. Learn how file compression works in 100 seconds. \n\n#linux #compsci #100SecondsOfCode\n\n🔗 Resources\n\nGzip Docshttps",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-07-15T15:15:01Z",
+    "durationSeconds": 138,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NLtt4S9ErIA/hqdefault.jpg",
+    "viewCount": 644409,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "NLtt4S9ErIA",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A concise explainer of how gzip compression works teaches a clear computing concept."
+    }
+  },
+  {
+    "id": "ziq7FUKpCS8",
+    "url": "https://www.youtube.com/shorts/ziq7FUKpCS8",
+    "title": "Cassandra in 100 Seconds",
+    "description": "Apache Cassandra is a wide-column store NoSQL database designed to scale globally with extreme speed and reliability. Try it out for free with the serverless AstraDB http://astra.dev/cass100sec\n\n#prog",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-07-13T14:57:24Z",
+    "durationSeconds": 146,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ziq7FUKpCS8/hqdefault.jpg",
+    "viewCount": 1055059,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "ziq7FUKpCS8",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A short overview of Cassandra's design and when to use it teaches a database concept, though it is high-level."
+    }
+  },
+  {
+    "id": "yOP5-3_WFus",
+    "url": "https://www.youtube.com/watch?v=yOP5-3_WFus",
+    "title": "Is \"edge\" computing really faster?",
+    "description": "Edge computing is becoming a popular way to deliver modern web applications. Let’s find out if the Edge is really faster by comparing Firebase to Vercel Edge Functions with Next.js. \n\n#webdevelopment ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-07-11T14:42:37Z",
+    "durationSeconds": 494,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/yOP5-3_WFus/hqdefault.jpg",
+    "viewCount": 620069,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "yOP5-3_WFus",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "Benchmarks edge computing against serverless alternatives and covers cold starts and drawbacks, teaching real tradeoffs."
+    }
+  },
+  {
+    "id": "FMhScnY0dME",
+    "url": "https://www.youtube.com/watch?v=FMhScnY0dME",
+    "title": "JavaScript just got way faster",
+    "description": "First look at Bun - a fast new JavaScript runtime like Node.js or Deno. Explore the core features of Bun.js and how they might affect fullstack web developers in the future. \n\n#javascript #firstlook #",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-07-06T18:22:28Z",
+    "durationSeconds": 195,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/FMhScnY0dME/hqdefault.jpg",
+    "viewCount": 739375,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "FMhScnY0dME",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "A first look at Bun explains JavaScript runtimes and why Bun is fast, though it leans toward announcement coverage."
+    }
+  },
+  {
     "id": "VYQVlVoWoPY",
     "url": "https://www.youtube.com/watch?v=VYQVlVoWoPY",
     "title": "How to lie using visual proofs",
@@ -10133,6 +13162,440 @@
     }
   },
   {
+    "id": "gdlTFPebzAU",
+    "url": "https://www.youtube.com/shorts/gdlTFPebzAU",
+    "title": "Storybook in 100 Seconds",
+    "description": "Storybook is a tool used for testing UI components in isolation that works with JS frameworks like React, Angular, Vue,  and Svelte. It is especially useful for web developers building design systems ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-06-27T16:56:44Z",
+    "durationSeconds": 139,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/gdlTFPebzAU/hqdefault.jpg",
+    "viewCount": 581008,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "gdlTFPebzAU",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A short explainer of Storybook's purpose and use for isolated UI component testing teaches a practical developer tool concept."
+    }
+  },
+  {
+    "id": "a0ubtHxj1UA",
+    "url": "https://www.youtube.com/watch?v=a0ubtHxj1UA",
+    "title": "Google AI Simulates Evolution On A Computer! 🦖",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.com/papers \n❤️ Their mentioned post is available here (Thank you Soumik Rakshit!): https://wandb.me/modern-evolution\n\n📝 T",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-25T13:32:53Z",
+    "durationSeconds": 520,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "google",
+      "evolution ai"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/a0ubtHxj1UA/hqdefault.jpg",
+    "viewCount": 216715,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "a0ubtHxj1UA",
+      "educational": true,
+      "score": 62,
+      "topic": "ai",
+      "reason": "A Two Minute Papers explainer on evolution strategies for image generation that likely conveys how the technique works, though it is short and papers-summary style."
+    }
+  },
+  {
+    "id": "rFP7rUYtOOg",
+    "url": "https://www.youtube.com/watch?v=rFP7rUYtOOg",
+    "title": "My Bleeding Edge Tech Stack for 2025",
+    "description": "Choosing a modern tech stack is difficult because of the sheer number of tools available. Let's look at 8 important decisions you'll need to make when building a web or mobile app today https://firesh",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-06-23T17:15:37Z",
+    "durationSeconds": 523,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/rFP7rUYtOOg/hqdefault.jpg",
+    "viewCount": 1000865,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "rFP7rUYtOOg",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "A structured walkthrough of eight key decisions for choosing a modern web and mobile tech stack, which teaches useful architectural concepts."
+    }
+  },
+  {
+    "id": "imuarn1A6p8",
+    "url": "https://www.youtube.com/watch?v=imuarn1A6p8",
+    "title": "NVIDIA’s Ray Tracer: Wow, They Nailed It Again! 🤯",
+    "description": "❤️ Train a neural network and track your experiments with Weights & Biases here: http://wandb.me/paperintro\n\n📝 NVIDIA's paper \"Fast Volume Rendering with Spatiotemporal Reservoir Resampling\" is avail",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-21T15:03:51Z",
+    "durationSeconds": 492,
+    "isShort": false,
+    "tags": [
+      "nvidia",
+      "nvidia rtx",
+      "nvidia ray tracing",
+      "nvidia gpu",
+      "gpus",
+      "graphics cards",
+      "nvidia gaming",
+      "nvidia rtx on",
+      "ai",
+      "rtx",
+      "rtx on",
+      "graphics card nvidia"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/imuarn1A6p8/hqdefault.jpg",
+    "viewCount": 413165,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "imuarn1A6p8",
+      "educational": true,
+      "score": 55,
+      "topic": "tech",
+      "reason": "Explains a volume rendering research technique from NVIDIA with some concept-level detail, but the short format and hype title limit how much is taught."
+    }
+  },
+  {
+    "id": "8hXsUNr3TXs",
+    "url": "https://www.youtube.com/watch?v=8hXsUNr3TXs",
+    "title": "DeepMind Takes A Step Towards General AI! 🤖",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.com/papers \n\n📝 The paper \"A Generalist Agent (DeepMind Gato)\" is available here:\nhttps://www.deepmind.com/publications/a-",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-18T16:31:46Z",
+    "durationSeconds": 446,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "google",
+      "deepmind",
+      "google deepmind",
+      "deepmind gato",
+      "google gato",
+      "gato ai"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/8hXsUNr3TXs/hqdefault.jpg",
+    "viewCount": 259114,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "8hXsUNr3TXs",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Summarizes DeepMind's Gato generalist agent paper, giving a conceptual overview of what the model is, though it stays high-level."
+    }
+  },
+  {
+    "id": "mtkBIOK_28A",
+    "url": "https://www.youtube.com/watch?v=mtkBIOK_28A",
+    "title": "OpenAI DALL-E 2 - AI or Artist? Which is Better? 🧑‍🎨",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The paper \"Hierarchical Text-Conditional Image Generation with CLIP Latents\" is available here:\nhttps://open",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-15T15:06:56Z",
+    "durationSeconds": 651,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "openai",
+      "openai dalle",
+      "openai dall-e",
+      "openai dall-e 2",
+      "google imagen",
+      "dall e 2",
+      "dalle 2"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/mtkBIOK_28A/hqdefault.jpg",
+    "viewCount": 174710,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "mtkBIOK_28A",
+      "educational": true,
+      "score": 55,
+      "topic": "ai",
+      "reason": "Covers how DALL-E 2 generates images from text via CLIP latents, but much of the video is artistic comparison rather than deep technical explanation."
+    }
+  },
+  {
+    "id": "erEgovG9WBs",
+    "url": "https://www.youtube.com/watch?v=erEgovG9WBs",
+    "title": "100+ Web Development Things you Should Know",
+    "description": "WebDev 101 is a complete introduction into the world of web development. Learn the basic concepts and skills required to build fullstack web apps with HTML, CSS, and JavaScript. \n\n#webdevelopment #lea",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-06-14T16:39:51Z",
+    "durationSeconds": 798,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/erEgovG9WBs/hqdefault.jpg",
+    "viewCount": 1999991,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "erEgovG9WBs",
+      "educational": true,
+      "score": 85,
+      "topic": "learning",
+      "reason": "A 13-minute introduction to core web development concepts covering HTML, CSS, and JavaScript basics for beginners."
+    }
+  },
+  {
+    "id": "HyOW6fmkgrc",
+    "url": "https://www.youtube.com/watch?v=HyOW6fmkgrc",
+    "title": "Google’s Imagen AI: Outrageously Good! 🤖",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The paper \"Imagen: Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding\" is availa",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-11T16:11:17Z",
+    "durationSeconds": 452,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "google",
+      "google ai",
+      "google imagen",
+      "openai dalle",
+      "dalle2",
+      "openai",
+      "openai dall-e",
+      "dall-e 2"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/HyOW6fmkgrc/hqdefault.jpg",
+    "viewCount": 546503,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "HyOW6fmkgrc",
+      "educational": true,
+      "score": 58,
+      "topic": "ai",
+      "reason": "Chapters indicate an explanation of what DALL-E 2 is and how Google's Imagen differs, which gives some conceptual learning about text-to-image diffusion."
+    }
+  },
+  {
+    "id": "NMWzgy8FsKs",
+    "url": "https://www.youtube.com/shorts/NMWzgy8FsKs",
+    "title": "FORTRAN in 100 Seconds",
+    "description": "Fortran is the world's first high-level procedural programming language developed at IBM in the 1950's. It made programming accessible to the average human and is still used today for scientific compu",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-06-10T14:47:51Z",
+    "durationSeconds": 159,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NMWzgy8FsKs/hqdefault.jpg",
+    "viewCount": 1497437,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "NMWzgy8FsKs",
+      "educational": true,
+      "score": 70,
+      "topic": "tech",
+      "reason": "A 100-second explainer covering Fortran's history, purpose, and basic usage in scientific computing."
+    }
+  },
+  {
+    "id": "D0vpgZKNEy0",
+    "url": "https://www.youtube.com/watch?v=D0vpgZKNEy0",
+    "title": "Google’s New Robot: Your Personal Butler! 🤖",
+    "description": "❤️ Check out Cohere and sign up for free today: https://cohere.ai/papers\n\n📝 The paper \"Do As I Can, Not As I Say: Grounding Language in Robotic Affordances\" is available here:\nhttps://say-can.github.",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-08T15:19:04Z",
+    "durationSeconds": 371,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "google ai",
+      "google robot",
+      "robot butler"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/D0vpgZKNEy0/hqdefault.jpg",
+    "viewCount": 147094,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "D0vpgZKNEy0",
+      "educational": true,
+      "score": 55,
+      "topic": "ai",
+      "reason": "Explains the SayCan approach to grounding language in robot affordances, a real concept, though presented as a brief showcase."
+    }
+  },
+  {
+    "id": "o5Mwa_TJ3HM",
+    "url": "https://www.youtube.com/shorts/o5Mwa_TJ3HM",
+    "title": "Redwood in 100 Seconds",
+    "description": "RedwoodJS is a fullstack JavaScript framework that combines the power of React, GraphQL, and Prisma into a single package. It is used to build serverless web applications with a relational SQL databas",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-06-06T16:07:38Z",
+    "durationSeconds": 152,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/o5Mwa_TJ3HM/hqdefault.jpg",
+    "viewCount": 386651,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "o5Mwa_TJ3HM",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "A short explainer of RedwoodJS's architecture combining React, GraphQL, and Prisma, giving a conceptual overview."
+    }
+  },
+  {
+    "id": "MUDveGZIRaM",
+    "url": "https://www.youtube.com/watch?v=MUDveGZIRaM",
+    "title": "NVIDIA Renders Millions of Light Sources! 🔅",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambdalabs.com/papers\n\n📝 The paper \"Spatiotemporal reservoir resampling for real-time ray tracing with dynamic direct lighting\" is av",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-06-01T18:15:22Z",
+    "durationSeconds": 540,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "nvidia ai",
+      "nvidia gpu",
+      "gaming",
+      "nvidia gaming",
+      "nvidia rtx",
+      "nvidia gi",
+      "nvidia restir",
+      "nvidia rtx gi",
+      "restir",
+      "nvidia",
+      "nvidia rtx on",
+      "nvidia ray tracing",
+      "rtx",
+      "rtx on",
+      "graphics card nvidia"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/MUDveGZIRaM/hqdefault.jpg",
+    "viewCount": 167456,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "MUDveGZIRaM",
+      "educational": true,
+      "score": 55,
+      "topic": "gaming",
+      "reason": "Explains ReSTIR-based real-time ray tracing for many lights, a genuine graphics concept, though the summary format keeps depth limited."
+    }
+  },
+  {
+    "id": "N-Pf9lCFi4E",
+    "url": "https://www.youtube.com/watch?v=N-Pf9lCFi4E",
+    "title": "Google’s New AI: Flying Through Virtual Worlds! 🕊️",
+    "description": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.com/papers \n❤️ Their mentioned post is available here (thank you Soumik!): http://wandb.me/Mip-NeRF\n\n📝 The paper \"Mip-NeR",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-05-29T16:03:06Z",
+    "durationSeconds": 331,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "google ai",
+      "nerf"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/N-Pf9lCFi4E/hqdefault.jpg",
+    "viewCount": 124931,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "N-Pf9lCFi4E",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Summarizes Mip-NeRF 360 and how neural radiance fields handle unbounded scenes, conveying a real technical idea briefly."
+    }
+  },
+  {
+    "id": "ayuEnJmwocE",
+    "url": "https://www.youtube.com/watch?v=ayuEnJmwocE",
+    "title": "This AI Makes You A Virtual Stuntman! 💪",
+    "description": "❤️ Check out Fully Connected by Weights & Biases: https://wandb.me/papers \nA report of theirs is available here: http://wandb.me/human-pose-estimation\n\n📝 The paper \"Human Dynamics from Monocular Vide",
+    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channelTitle": "Two Minute Papers",
+    "publishedAt": "2022-05-26T15:01:52Z",
+    "durationSeconds": 358,
+    "isShort": false,
+    "tags": [
+      "ai",
+      "ai stuntman"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ayuEnJmwocE/hqdefault.jpg",
+    "viewCount": 73857,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "ayuEnJmwocE",
+      "educational": true,
+      "score": 50,
+      "topic": "ai",
+      "reason": "Describes a method for recovering human motion from monocular video with moving cameras, a conceptual computer vision explanation delivered briefly."
+    }
+  },
+  {
     "id": "bOXCLR3Wric",
     "url": "https://www.youtube.com/watch?v=bOXCLR3Wric",
     "title": "Olympiad level counting  (Generating functions)",
@@ -10154,6 +13617,412 @@
       "score": 95,
       "topic": "maths",
       "reason": "A lesson on generating functions and complex-number counting techniques for olympiad problems, with takeaways."
+    }
+  },
+  {
+    "id": "BT2Cv-Tjq7Q",
+    "url": "https://www.youtube.com/shorts/BT2Cv-Tjq7Q",
+    "title": "LLVM in 100 Seconds",
+    "description": "Want to build your own programming language? LLVM is a tool for building and optimizing compilers and forms the backbone of many languages like Rust, Swift, CUDA, C, and C++. \n\n#compsci #programming #",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-05-23T15:24:23Z",
+    "durationSeconds": 156,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/BT2Cv-Tjq7Q/hqdefault.jpg",
+    "viewCount": 1089439,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "BT2Cv-Tjq7Q",
+      "educational": true,
+      "score": 75,
+      "topic": "tech",
+      "reason": "Explains what LLVM is and how compilers are structured, including lexer and parser concepts, which is genuinely instructive."
+    }
+  },
+  {
+    "id": "JYs_94znYy0",
+    "url": "https://www.youtube.com/shorts/JYs_94znYy0",
+    "title": "Julia in 100 Seconds",
+    "description": "Julia is a dynamic general purpose programming language popular for scientific computing and big data analytics. It is extremely fast thanks to its use of a JIT compiler and allows developers to write",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-05-19T16:40:55Z",
+    "durationSeconds": 160,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/JYs_94znYy0/hqdefault.jpg",
+    "viewCount": 839741,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "JYs_94znYy0",
+      "educational": true,
+      "score": 65,
+      "topic": "tech",
+      "reason": "A short overview of the Julia language, its JIT compilation, and its type system, giving a concise conceptual introduction."
+    }
+  },
+  {
+    "id": "hw3Bx5vxKl0",
+    "url": "https://www.youtube.com/shorts/hw3Bx5vxKl0",
+    "title": "Solid in 100 Seconds",
+    "description": "SolidJS is a JavaScript framework for building fast, declarative UIs on the web. It shares many ideas with React, but does not use the virtual DOM to deliver a more performant and pragmatic developer ",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-05-16T14:28:46Z",
+    "durationSeconds": 152,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/hw3Bx5vxKl0/hqdefault.jpg",
+    "viewCount": 810654,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "hw3Bx5vxKl0",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A short explainer of SolidJS and how it differs from React's virtual DOM approach."
+    }
+  },
+  {
+    "id": "-X8evddpu7M",
+    "url": "https://www.youtube.com/shorts/-X8evddpu7M",
+    "title": "Tauri in 100 Seconds",
+    "description": "Tauri is a tool for building cross-platform desktop apps on Windows, MacOS, and Linux with JavaScript & Rust. It is very lightweight and fast compared to similar tools like Electron.  \n\n#dev #programm",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-05-06T13:32:56Z",
+    "durationSeconds": 160,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-X8evddpu7M/hqdefault.jpg",
+    "viewCount": 889640,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "-X8evddpu7M",
+      "educational": true,
+      "score": 72,
+      "topic": "tech",
+      "reason": "A short explainer on what Tauri is and how it compares to Electron for building desktop apps, though it is brief."
+    }
+  },
+  {
+    "id": "-uleG_Vecis",
+    "url": "https://www.youtube.com/watch?v=-uleG_Vecis",
+    "title": "100+ Computer Science Concepts Explained",
+    "description": "Learn the fundamentals of Computer Science with a quick breakdown of jargon that every software engineer should know. Over 100 technical concepts from the CS curriculum are explained to provide a foun",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-05-04T16:07:06Z",
+    "durationSeconds": 788,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-uleG_Vecis/hqdefault.jpg",
+    "viewCount": 3344761,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "-uleG_Vecis",
+      "educational": true,
+      "score": 82,
+      "topic": "learning",
+      "reason": "Rapid breakdown of over 100 core computer science concepts, a broad foundational lesson."
+    }
+  },
+  {
+    "id": "74_7LrRe5DI",
+    "url": "https://www.youtube.com/shorts/74_7LrRe5DI",
+    "title": "Perl in 100 Seconds",
+    "description": "Perl is a dynamic scripting language popular among system administrators and web developers. It is syntactically similar to the C Programming Language, but designed for efficient text processing tasks",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-29T15:34:43Z",
+    "durationSeconds": 146,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/74_7LrRe5DI/hqdefault.jpg",
+    "viewCount": 491656,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "74_7LrRe5DI",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "Short overview of what Perl is, its history, and how it compares to Python, with some basic tutorial content."
+    }
+  },
+  {
+    "id": "noq-ZHTD2Cg",
+    "url": "https://www.youtube.com/watch?v=noq-ZHTD2Cg",
+    "title": "The Nuxt big thing in web development?",
+    "description": "Nuxt3, an SSR framework for Vue, just hit release candidate last week. Let's take a first look at its most powerful features and compare it to other fullstack JavaScript frameworks like Next.js and Re",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-25T16:02:29Z",
+    "durationSeconds": 295,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/noq-ZHTD2Cg/hqdefault.jpg",
+    "viewCount": 675998,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "noq-ZHTD2Cg",
+      "educational": true,
+      "score": 62,
+      "topic": "tech",
+      "reason": "A first look at Nuxt 3's features and how it compares to Next.js and Remix, with some substance."
+    }
+  },
+  {
+    "id": "_shA5Xwe8_4",
+    "url": "https://www.youtube.com/shorts/_shA5Xwe8_4",
+    "title": "Redux in 100 Seconds",
+    "description": "Redux is a popular state management pattern for large-scale web applications. Learn the basics of the Redux with React https://fireship.io/courses/react/\n\n#js #webdev #100SecondsOfCode\n\n🔗 Resources\n\n",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-21T15:56:41Z",
+    "durationSeconds": 153,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/_shA5Xwe8_4/hqdefault.jpg",
+    "viewCount": 999673,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "_shA5Xwe8_4",
+      "educational": true,
+      "score": 68,
+      "topic": "tech",
+      "reason": "Explains what Redux is, when to use it, and gives a quickstart overview of the pattern."
+    }
+  },
+  {
+    "id": "4gwYkEK0gOk",
+    "url": "https://www.youtube.com/shorts/4gwYkEK0gOk",
+    "title": "Assembly Language in 100 Seconds",
+    "description": "Assembly is the lowest level human-readable programming language. Today, it is used for precise control over the CPU and memory on the bare metal hardware of a computer. Learn the basics Assembly with",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-14T17:32:09Z",
+    "durationSeconds": 164,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4gwYkEK0gOk/hqdefault.jpg",
+    "viewCount": 2454602,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "4gwYkEK0gOk",
+      "educational": true,
+      "score": 78,
+      "topic": "science",
+      "reason": "Teaches the basics of assembly language, registers, and hello world in NASM, a concrete low-level skill."
+    }
+  },
+  {
+    "id": "UgIwjLg4ONk",
+    "url": "https://www.youtube.com/watch?v=UgIwjLg4ONk",
+    "title": "The Parallax Effect // 5 Minute WebDev Project",
+    "description": "The Parallax Effect is an optical illusion that can give a website the appearance of 3D depth. Learn how to design a parallax website with React Spring in this 5 minute tutorial. https://fireship.io/p",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-13T16:23:31Z",
+    "durationSeconds": 301,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/UgIwjLg4ONk/hqdefault.jpg",
+    "viewCount": 779860,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "UgIwjLg4ONk",
+      "educational": true,
+      "score": 77,
+      "topic": "tech",
+      "reason": "A tutorial showing how to build a parallax scrolling effect with React Spring, with source code provided."
+    }
+  },
+  {
+    "id": "R7t7zca8SyM",
+    "url": "https://www.youtube.com/shorts/R7t7zca8SyM",
+    "title": "Elixir in 100 Seconds",
+    "description": "Elixir is a dynamic functional programming language built on top of the Erlang BEAM virtual machine. It is excels at building concurrent fault-tolerant applications at scale. \n\n#programming #compsci #",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-08T17:42:35Z",
+    "durationSeconds": 155,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/R7t7zca8SyM/hqdefault.jpg",
+    "viewCount": 747786,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "R7t7zca8SyM",
+      "educational": true,
+      "score": 64,
+      "topic": "tech",
+      "reason": "Introduces Elixir, its concurrency model, and how it compares to Ruby and Haskell, at a high level."
+    }
+  },
+  {
+    "id": "FQPlEnKav48",
+    "url": "https://www.youtube.com/watch?v=FQPlEnKav48",
+    "title": "I built 10 web apps... with 10 different languages",
+    "description": "Which serverside web framework is the best? To find out, I built the same app 10 times with 10 different programming languages.. Learn the fundamentals of fullstack web development by comparing MVC fr",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-04-06T16:10:07Z",
+    "durationSeconds": 863,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/FQPlEnKav48/hqdefault.jpg",
+    "viewCount": 2002700,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "FQPlEnKav48",
+      "educational": true,
+      "score": 90,
+      "topic": "tech",
+      "reason": "A 14-minute comparison that explains MVC architecture and fullstack web fundamentals through building the same app in ten frameworks."
+    }
+  },
+  {
+    "id": "BQqzfHQkREo",
+    "url": "https://www.youtube.com/shorts/BQqzfHQkREo",
+    "title": "Cypress in 100 Seconds",
+    "description": "Cypress is a complete testing solution for web developers. It uses a browser-based test-runner to visually validate your JavaScript code and makes test-driven development fun. \n\n#webdev #js #100Second",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-03-29T15:44:30Z",
+    "durationSeconds": 151,
+    "isShort": true,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/BQqzfHQkREo/hqdefault.jpg",
+    "viewCount": 475038,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "BQqzfHQkREo",
+      "educational": true,
+      "score": 80,
+      "topic": "tech",
+      "reason": "A short explainer covering what Cypress is and how it compares to Jest and Jasmine for JavaScript testing."
+    }
+  },
+  {
+    "id": "j_I9nkpovCQ",
+    "url": "https://www.youtube.com/watch?v=j_I9nkpovCQ",
+    "title": "I use Arch on an M1 MacBook, btw",
+    "description": "Did you know you can run Linux on an M1 Macbook Pro? It’s now possible thanks to a new distro called Asahi Linux. I did some investigative computing and was able to run Arch on a brand new Apple Silic",
+    "channelId": "UCsBjURrPoezykLs9EqgamOA",
+    "channelTitle": "Fireship",
+    "publishedAt": "2022-03-26T18:31:48Z",
+    "durationSeconds": 185,
+    "isShort": false,
+    "tags": [
+      "webdev",
+      "app development",
+      "lesson",
+      "tutorial"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/j_I9nkpovCQ/hqdefault.jpg",
+    "viewCount": 1101043,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "j_I9nkpovCQ",
+      "educational": true,
+      "score": 60,
+      "topic": "tech",
+      "reason": "A 3-minute walkthrough of running Arch Linux on an M1 Mac with setup caveats, which teaches a concrete process though it leans toward a showcase."
     }
   },
   {
@@ -13663,6 +17532,30 @@
     }
   },
   {
+    "id": "1SMmc9gQmHQ",
+    "url": "https://www.youtube.com/shorts/1SMmc9gQmHQ",
+    "title": "How to count to 1000 on two hands",
+    "description": "Typically when we think of counting on two hands, we count up to 10, but fingers can contain much more information than that!  This video shows how to think about counting in binary.",
+    "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+    "channelTitle": "3Blue1Brown",
+    "publishedAt": "2015-09-18T21:53:13Z",
+    "durationSeconds": 154,
+    "isShort": true,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/1SMmc9gQmHQ/hqdefault.jpg",
+    "viewCount": 457718,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "1SMmc9gQmHQ",
+      "educational": true,
+      "score": 92,
+      "topic": "maths",
+      "reason": "Explains how to count to 1000 on two hands using binary, teaching a concrete concept."
+    }
+  },
+  {
     "id": "DThAoT3q2V4",
     "url": "https://www.youtube.com/shorts/DThAoT3q2V4",
     "title": "Imaginary Numbers Are Real [Part 4: Bombelli's Solution]",
@@ -13783,6 +17676,54 @@
     }
   },
   {
+    "id": "XFDM1ip5HdU",
+    "url": "https://www.youtube.com/watch?v=XFDM1ip5HdU",
+    "title": "What does it feel like to invent math?",
+    "description": "An exploration of infinite sums, from convergent to divergent, including a brief introduction to the 2-adic metric, all themed on that cycle between discovery and invention in math.\nHome page: https:/",
+    "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+    "channelTitle": "3Blue1Brown",
+    "publishedAt": "2015-08-14T01:20:50Z",
+    "durationSeconds": 908,
+    "isShort": false,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/XFDM1ip5HdU/hqdefault.jpg",
+    "viewCount": 4663585,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "XFDM1ip5HdU",
+      "educational": true,
+      "score": 85,
+      "topic": "maths",
+      "reason": "A 3Blue1Brown exploration of infinite sums and metrics, offering real mathematical concepts despite a philosophical framing."
+    }
+  },
+  {
+    "id": "-9OUyo8NFZg",
+    "url": "https://www.youtube.com/watch?v=-9OUyo8NFZg",
+    "title": "Euler's Formula and Graph Duality",
+    "description": "A description of planar graph duality, and how it can be applied in a particularly elegant proof of Euler's Characteristic Formula.\n\nMusic: Wyoming 307 by Time For Three\n\nThanks to these viewers for t",
+    "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+    "channelTitle": "3Blue1Brown",
+    "publishedAt": "2015-06-21T06:05:43Z",
+    "durationSeconds": 447,
+    "isShort": false,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/-9OUyo8NFZg/hqdefault.jpg",
+    "viewCount": 536775,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "-9OUyo8NFZg",
+      "educational": true,
+      "score": 95,
+      "topic": "maths",
+      "reason": "Explains planar graph duality and an elegant proof of Euler's characteristic formula."
+    }
+  },
+  {
     "id": "ZzVpT8w8ILU",
     "url": "https://www.youtube.com/watch?v=ZzVpT8w8ILU",
     "title": "Waffles And Harmonic Motion [Part II]",
@@ -13867,6 +17808,30 @@
       "score": 62,
       "topic": "science",
       "reason": "A short Welch Labs acoustics experiment with supporting code likely demonstrates how sound and signal processing work, though the 2-minute short gives limited depth."
+    }
+  },
+  {
+    "id": "F_0yfvm0UoU",
+    "url": "https://www.youtube.com/watch?v=F_0yfvm0UoU",
+    "title": "e to the pi i, a nontraditional take (old version)",
+    "description": "Wait!  There's an improved version: https://youtu.be/mvmuCPvRoWQ\nAlso, for the calculus-savvy, you'll prefer this one: https://youtu.be/v0YEaeIClKY\nHome page: https://www.3blue1brown.com/\n\nThe enigmat",
+    "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+    "channelTitle": "3Blue1Brown",
+    "publishedAt": "2015-03-05T06:15:22Z",
+    "durationSeconds": 374,
+    "isShort": false,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/F_0yfvm0UoU/hqdefault.jpg",
+    "viewCount": 2777043,
+    "source": "channel",
+    "topicHint": "ai",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "F_0yfvm0UoU",
+      "educational": true,
+      "score": 93,
+      "topic": "maths",
+      "reason": "Offers a conceptual explanation of why e^(pi i) = -1 by treating numbers as actions."
     }
   },
   {
@@ -14111,6 +18076,42 @@
       "score": 85,
       "topic": "ai",
       "reason": "Part 1 covers data preparation and network architecture for a neural network built from scratch in Python."
+    }
+  },
+  {
+    "id": "pX49tDLiUlQ",
+    "url": "https://www.youtube.com/shorts/pX49tDLiUlQ",
+    "title": "1-Minute Home Footstrike Check! Master Midfoot Running Before Your 5K 🦶 | Running Tips | PacePal Run",
+    "description": "▶ Watch the whole playlist (🏃Footstrike): https://www.youtube.com/playlist?list=PLYfEQ4mvBB7A\n👟 Ready to run pain-free? '1-Minute Home Footstrike Check! Master Midfoot Running Before Your 5K' gives ",
+    "channelId": "UC5KX2u4NysUzdpiTsQKePHw",
+    "channelTitle": "Runo Run Lab",
+    "publishedAt": "2026-12-20T09:00:15Z",
+    "durationSeconds": 45,
+    "isShort": true,
+    "tags": [
+      "1-Minute Home Footstrike Check! Master Midfoot Running Before Your 5K",
+      "PacePal Running",
+      "Runo",
+      "couch to 5k tips",
+      "how to breathe while running",
+      "how to run faster without getting tired",
+      "knee pain after running",
+      "prevent shin splints running",
+      "proper running form",
+      "running cadence tips",
+      "running tips for beginners"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/pX49tDLiUlQ/hqdefault.jpg",
+    "viewCount": 1,
+    "source": "search",
+    "topicHint": "fitness",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "pX49tDLiUlQ",
+      "educational": true,
+      "score": 70,
+      "topic": "fitness",
+      "reason": "A short running form drill that teaches a specific midfoot striking check and cadence tip."
     }
   },
   {
@@ -14418,6 +18419,30 @@
     }
   },
   {
+    "id": "0nq2QpcCRQ4",
+    "url": "https://www.youtube.com/shorts/0nq2QpcCRQ4",
+    "title": "3 Steps to Learn Faster (Backed by Science) 🧠",
+    "description": "3 steps to learn faster: use the 80/20 idea, try and fail before checking the answer, and test yourself instead of rereading. Research on the testing effect shows self-testing builds stronger long-ter",
+    "channelId": "UCHAAJbBzUZpFOpUeq_Upomg",
+    "channelTitle": "5am.secrets",
+    "publishedAt": "2026-12-19T13:33:14Z",
+    "durationSeconds": 86,
+    "isShort": true,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/0nq2QpcCRQ4/hqdefault.jpg",
+    "viewCount": 2908,
+    "source": "search",
+    "topicHint": "learning",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "0nq2QpcCRQ4",
+      "educational": true,
+      "score": 70,
+      "topic": "learning",
+      "reason": "Presents concrete, research-backed study techniques like active recall and the testing effect that the viewer can apply."
+    }
+  },
+  {
     "id": "yfHMs5fNAYE",
     "url": "https://www.youtube.com/watch?v=yfHMs5fNAYE",
     "title": "Bad Moon Rising Guitar Lesson for Beginner - Simple 3 Chord Song!",
@@ -14567,6 +18592,36 @@
       "score": 72,
       "topic": "tech",
       "reason": "Short explainer on how a self-climbing tower crane raises its own structure with hydraulics, teaching a real mechanism in brief form."
+    }
+  },
+  {
+    "id": "rc055ZS9V6o",
+    "url": "https://www.youtube.com/shorts/rc055ZS9V6o",
+    "title": "How Do Fireworks Get Their Colors? #scienceexplained #science #chemistry #newyearseve #fireworks",
+    "description": "",
+    "channelId": "UCzmbvoXnHvI3nqRSlD7ZIHQ",
+    "channelTitle": "The Science of Ordinary Things",
+    "publishedAt": "2026-12-18T21:45:21Z",
+    "durationSeconds": 49,
+    "isShort": true,
+    "tags": [
+      "science explained",
+      "science",
+      "chemistry",
+      "new years eve",
+      "fireworks"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/rc055ZS9V6o/hqdefault.jpg",
+    "viewCount": 90,
+    "source": "search",
+    "topicHint": "science",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "rc055ZS9V6o",
+      "educational": true,
+      "score": 85,
+      "topic": "science",
+      "reason": "A short explainer on the chemistry behind firework colors, which teaches the underlying science of metal ion emission."
     }
   },
   {
@@ -15098,6 +19153,30 @@
     }
   },
   {
+    "id": "6rr3bwAP_Eg",
+    "url": "https://www.youtube.com/shorts/6rr3bwAP_Eg",
+    "title": "How Do Muscles Actually Grow? The Science Explained 🦵 #shorts",
+    "description": "Your muscles change in ways you can't see. Here's how!\n\n🧠 HOW MUSCLES GROW\nMuscle growth (called hypertrophy) happens when your muscles are challenged and then given what they need to adapt.\n\n🔬 THE ",
+    "channelId": "UCzcL5CA2yeKRlhtPBGF83Xw",
+    "channelTitle": "Vital Edge Daily",
+    "publishedAt": "2026-12-17T19:22:34Z",
+    "durationSeconds": 21,
+    "isShort": true,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/6rr3bwAP_Eg/hqdefault.jpg",
+    "viewCount": 1053,
+    "source": "search",
+    "topicHint": "fitness",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "6rr3bwAP_Eg",
+      "educational": true,
+      "score": 75,
+      "topic": "fitnesss",
+      "reason": "A short explainer of the mechanisms of muscle hypertrophy and the factors that support growth, grounded in training science."
+    }
+  },
+  {
     "id": "ZahBcuXX190",
     "url": "https://www.youtube.com/shorts/ZahBcuXX190",
     "title": "4 Running Form Fixes Every Beginner Needs | Week 4 Day 4",
@@ -15622,6 +19701,51 @@
       "score": 85,
       "topic": "science",
       "reason": "A short engineering explainer with sourced details on why the Alaska pipeline zigzags, teaching thermal expansion and earthquake design concepts."
+    }
+  },
+  {
+    "id": "0u4fMGadat4",
+    "url": "https://www.youtube.com/shorts/0u4fMGadat4",
+    "title": "Why Onions Make You Cry? 🧅 Science Explained",
+    "description": "This onion hasn't said one mean word. So why are you crying? 😭\n\nDiscover the surprising science behind why cutting onions makes your eyes water. When you slice an onion, you break open its cells, tri",
+    "channelId": "UCsaV3q1q7R1J8d71bhmevGA",
+    "channelTitle": "YumYum Food Network",
+    "publishedAt": "2026-12-16T16:27:30Z",
+    "durationSeconds": 31,
+    "isShort": true,
+    "tags": [
+      "why do onions make you cry",
+      "why do onions make your eyes water",
+      "how to cut onions without crying",
+      "onion science",
+      "cutting onions",
+      "onion tears",
+      "onion chemistry",
+      "why onions make us cry",
+      "how to stop crying when cutting onions",
+      "kitchen tricks",
+      "food science",
+      "science explained",
+      "everyday science",
+      "food facts",
+      "interesting food facts",
+      "kitchen science",
+      "fun facts about food",
+      "animated science",
+      "educational animation",
+      "science shorts"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/0u4fMGadat4/hqdefault.jpg",
+    "viewCount": 1322,
+    "source": "search",
+    "topicHint": "science",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "0u4fMGadat4",
+      "educational": true,
+      "score": 85,
+      "topic": "science",
+      "reason": "Explains the chemistry of why onions cause tears and a practical tip to reduce irritation, with cited sources in the description."
     }
   },
   {
@@ -16370,6 +20494,30 @@
       "score": 85,
       "topic": "music",
       "reason": "A 9-minute beginner guitar lesson teaching concrete techniques for embellishing and improvising with open chords."
+    }
+  },
+  {
+    "id": "WbX772D3HsQ",
+    "url": "https://www.youtube.com/shorts/WbX772D3HsQ",
+    "title": "Hotel California Eagles Easy Beginner Guitar Lesson! #guitar #tutorial #guitarcover #acoustic",
+    "description": "",
+    "channelId": "UCPLI2hiDkJOjb1KAPIUey5g",
+    "channelTitle": "Jack Roberts Guitar",
+    "publishedAt": "2026-12-15T16:28:52Z",
+    "durationSeconds": 33,
+    "isShort": true,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/WbX772D3HsQ/hqdefault.jpg",
+    "viewCount": 10078,
+    "source": "search",
+    "topicHint": "music",
+    "fetchedAt": "2026-12-20T09:47:59.886Z",
+    "verdict": {
+      "id": "WbX772D3HsQ",
+      "educational": true,
+      "score": 70,
+      "topic": "gaming",
+      "reason": "A beginner guitar lesson teaching how to play Hotel California, which is a concrete skill, though the topic label is best fit as music and the description is empty."
     }
   },
   {
