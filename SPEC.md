@@ -87,7 +87,9 @@ trusted-channel videos never expire.
 - Mode switch between Scroll and Watch. Defaults to Scroll on narrow screens and Watch on wide ones.
 - Embedded YouTube player.
 - 👍 / 👎 on every video, saved in the browser (localStorage). 👎'd videos are hidden; watched ones move to the end.
-- **Send votes** button opens a prefilled GitHub issue (label `feedback`). The nightly job imports it into
+- Votes send themselves a few seconds after you tap (and when the app is closed) as a GitHub issue,
+  using a fine-grained GitHub key (Issues: read/write on edu-feed only) saved once on the device. Without
+  a key, the header button offers that setup or a prefilled issue to send by hand. The nightly job imports it into
   `data/feedback.json`, removes 👎'd videos from the feed for every device, closes the issue, and gives Claude
   the latest 👍/👎 as examples so the feed learns your taste.
 

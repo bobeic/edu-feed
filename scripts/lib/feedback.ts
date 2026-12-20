@@ -13,6 +13,11 @@ export interface Vote {
 
 const MARKER = "edu-feed-votes";
 
+/** Is this issue a batch of votes from the app? */
+export function isVotesIssue(body: string): boolean {
+  return body.includes(`<!-- ${MARKER} -->`);
+}
+
 /** Pull the votes out of an issue body. Expects a ```json block after the marker; ignores anything malformed. */
 export function parseVotes(body: string): Vote[] {
   if (!body.includes(MARKER)) return [];

@@ -43,19 +43,42 @@ export function unsynced(state: State): Vote[] {
   return Object.values(state.votes).filter((v) => !v.synced);
 }
 
-/** A prefilled "new issue" link carrying the votes. The nightly job imports and closes it. */
-export function issueUrl(votes: Vote[], now = new Date()): string {
+function issueTitle(votes: Vote[], now: Date) {
+  return `Feedback ${now.toISOString().slice(0, 10)} (${votes.length} vote${votes.length === 1 ? "" : "s"})`;
+}
+
+function issueBody(votes: Vote[]) {
   const payload = votes.map(({ id, vote, title, channelTitle, at }) => ({ id, vote, title, channelTitle, at }));
-  const body = [
+  return [
     "<!-- edu-feed-votes -->",
-    "Votes from the edu-feed app. Just press **Create**: the nightly job imports these and closes this issue.",
+    "Votes from the edu-feed app. The nightly job imports these and closes this issue.",
     "",
     "```json",
     JSON.stringify(payload),
     "```",
   ].join("\n");
-  const q = new URLSearchParams({ title: `Feedback ${now.toISOString().slice(0, 10)} (${votes.length} votes)`, labels: "feedback", body });
+}
+
+/** A prefilled "new issue" link carrying the votes (fallback when no GitHub key is set). */
+export function issueUrl(votes: Vote[], now = new Date()): string {
+  const q = new URLSearchParams({ title: issueTitle(votes, now), labels: "feedback", body: issueBody(votes) });
   return `https://github.com/${REPO}/issues/new?${q}`;
+}
+
+type FetchLike = (url: string, init: RequestInit) => Promise<{ ok: boolean; status: number }>;
+
+/**
+ * Send votes straight to GitHub as an issue, using the key saved on this device.
+ * The nightly job imports and closes it, same as the manual way. Returns true on success.
+ */
+export async function sendVotes(token: string, votes: Vote[], fetchFn: FetchLike = fetch, now = new Date()): Promise<boolean> {
+  const res = await fetchFn(`https://api.github.com/repos/${REPO}/issues`, {
+    method: "POST",
+    keepalive: true, // lets the request finish even if the app is being closed
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    body: JSON.stringify({ title: issueTitle(votes, now), body: issueBody(votes), labels: ["feedback"] }),
+  });
+  return res.ok;
 }
 
 export function markSynced(state: State, ids: string[]): State {

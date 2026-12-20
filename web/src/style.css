@@ -116,3 +116,15 @@ body[data-mode="scroll"] .chips { position: fixed; top: var(--bar); inset-inline
   position: fixed; z-index: 5; inset: 0; margin: auto; width: 88px; height: 88px; border-radius: 999px;
   background: rgb(0 0 0 / 0.6); color: #fff; font-size: 36px; border: 1px solid rgb(255 255 255 / 0.25);
 }
+
+/* "Send votes automatically" setup */
+.key-dialog { max-width: 420px; width: calc(100% - 32px); border: 1px solid rgb(255 255 255 / 0.15); border-radius: 16px; background: var(--panel); color: inherit; padding: 18px; }
+.key-dialog::backdrop { background: rgb(0 0 0 / 0.6); }
+.key-dialog h2 { margin: 0 0 8px; font-size: 18px; }
+.key-dialog p, .key-dialog li { font-size: 14px; line-height: 1.45; opacity: 0.9; }
+.key-dialog ol { padding-left: 20px; }
+.key-dialog a { color: var(--accent); }
+.key-dialog input { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid rgb(255 255 255 / 0.2); background: var(--bg); color: inherit; font-size: 16px; }
+.key-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.key-actions button { padding: 8px 14px; border-radius: 999px; background: rgb(255 255 255 / 0.1); font-size: 14px; }
+.key-actions .save { background: var(--accent); color: var(--bg); font-weight: 600; }

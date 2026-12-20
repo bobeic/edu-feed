@@ -20,17 +20,63 @@ function setState(next: votes.State) {
   updateSync();
 }
 
+// Votes send themselves to GitHub using a key saved on this device (set up once via the dialog).
+// Without a key, the header button opens that setup instead.
+const KEY_STORE = "github-key";
+const keyDialog = document.getElementById("key-dialog") as HTMLDialogElement;
+const keyInput = keyDialog.querySelector("input")!;
+let sendFailed = false;
+let sendTimer: number | undefined;
+
 function updateSync() {
   const n = votes.unsynced(state).length;
-  syncButton.hidden = n === 0;
-  syncButton.textContent = `Send ${n} vote${n === 1 ? "" : "s"}`;
+  const hasKey = !!localStorage.getItem(KEY_STORE);
+  syncButton.hidden = n === 0 || (hasKey && !sendFailed);
+  syncButton.textContent = hasKey ? "⚠ Votes not sent, retry" : `Auto-send votes (${n})`;
 }
 
+/** Send all unsent votes now (if a key is saved). */
+async function sendNow() {
+  clearTimeout(sendTimer);
+  const key = localStorage.getItem(KEY_STORE);
+  const pending = votes.unsynced(state);
+  if (!key || pending.length === 0) return;
+  try {
+    sendFailed = !(await votes.sendVotes(key, pending));
+  } catch {
+    sendFailed = true; // offline: retried on the next vote or when the app is closed
+  }
+  if (!sendFailed) setState(votes.markSynced(state, pending.map((v) => v.id)));
+  else updateSync();
+}
+
+/** Batch votes made close together into one issue: send a few seconds after the last tap. */
+function scheduleSend() {
+  clearTimeout(sendTimer);
+  sendTimer = window.setTimeout(sendNow, 5000);
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") sendNow(); });
+
 syncButton.onclick = () => {
+  if (localStorage.getItem(KEY_STORE)) { sendFailed = false; sendNow(); return; }
+  keyInput.value = "";
+  keyDialog.showModal();
+};
+keyDialog.querySelector<HTMLButtonElement>(".save")!.onclick = async () => {
+  const key = keyInput.value.trim();
+  if (!key) return;
+  localStorage.setItem(KEY_STORE, key);
+  keyDialog.close();
+  sendFailed = false;
+  await sendNow();
+};
+keyDialog.querySelector<HTMLButtonElement>(".manual")!.onclick = () => {
   const pending = votes.unsynced(state);
   window.open(votes.issueUrl(pending), "_blank", "noopener");
   setState(votes.markSynced(state, pending.map((v) => v.id)));
+  keyDialog.close();
 };
+keyDialog.querySelector<HTMLButtonElement>(".cancel")!.onclick = () => keyDialog.close();
 
 /** Tiny element helper. Text always goes through textContent, so titles can't inject HTML. */
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
@@ -84,6 +130,7 @@ function thumbs(item: FeedItem): HTMLElement {
     b.onclick = (e) => {
       e.stopPropagation(); // don't open the player in Watch mode
       setState(votes.toggleVote(state, item, vote));
+      scheduleSend();
       if (state.votes[item.id]?.vote === "down") render(); // 👎 hides it
       // Match by data-vote, not position: in Scroll mode the sound button shares this column.
       else box.querySelectorAll<HTMLElement>(".thumb-btn").forEach((x) => x.setAttribute("aria-pressed", String(state.votes[item.id]?.vote === x.dataset.vote)));
