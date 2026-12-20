@@ -4,7 +4,10 @@
 //                                            ├─▶ new video ids ─▶ full details ─▶ data/candidates.json
 //   topic searches  (config/topics.yaml)  ───┘
 //
-// Videos already seen (data/seen.json) are skipped, so nothing is fetched or classified twice.
+// Trusted channels: every run checks the newest uploads, and also walks a few pages further back
+// through the channel's history (data/backfill.json remembers where it got to), so their whole
+// back catalogue ends up in the feed, not just recent videos.
+// Videos already classified are skipped, so nothing is classified twice.
 // Run with: npm run fetch   (needs YOUTUBE_API_KEY in .env or the environment)
 
 import { readFile } from "node:fs/promises";
@@ -19,34 +22,46 @@ export interface FetchOptions {
   root: string; // repo root (config/ and data/ live here)
   yt: YouTube;
   now?: Date;
-  uploadsPerChannel?: number;
   resultsPerSearch?: number;
   maxAgeDays?: number;
   log?: (msg: string) => void;
 }
 
-interface ChannelsConfig { channels: { handle: string; topic: string }[] }
+interface ChannelsConfig { channels: { handle: string; topic: string }[]; backfillPagesPerRun?: number }
+/** Per channel handle: the playlist page token to continue the backfill from, or "done". */
+type BackfillState = Record<string, string>;
 interface TopicsConfig { maxSearchesPerRun: number; topics: Record<string, string[]> }
 
 export async function runFetch(opts: FetchOptions) {
-  const { root, yt, now = new Date(), uploadsPerChannel = 10, resultsPerSearch = 10, maxAgeDays = 60, log = console.log } = opts;
+  const { root, yt, now = new Date(), resultsPerSearch = 10, maxAgeDays = 60, log = console.log } = opts;
   const channelsCfg = parse(await readFile(join(root, "config/channels.yaml"), "utf8")) as ChannelsConfig;
   const topicsCfg = parse(await readFile(join(root, "config/topics.yaml"), "utf8")) as TopicsConfig;
 
   const cachePath = join(root, "data/channels-cache.json");
   const seenPath = join(root, "data/seen.json");
   const candidatesPath = join(root, "data/candidates.json");
+  const backfillPath = join(root, "data/backfill.json");
   const channelCache = await readJson<Record<string, ChannelInfo>>(cachePath, {});
   const seen = new Set(await readJson<string[]>(seenPath, []));
   const candidates = await readJson<Candidate[]>(candidatesPath, []);
+  const backfill = await readJson<BackfillState>(backfillPath, {});
+  // Trusted-channel videos are skipped only once they're classified (or waiting to be), not merely
+  // "seen": earlier runs saw older channel videos but threw them away for being too old.
+  const classified = new Set([
+    ...Object.keys(await readJson<Record<string, unknown>>(join(root, "data/verdicts.json"), {})),
+    ...candidates.map((c) => c.id),
+  ]);
 
   // Video id -> where it came from. First source wins (trusted channel beats search).
   const found = new Map<string, { source: Candidate["source"]; topic: string }>();
   const add = (id: string, source: Candidate["source"], topic: string) => {
-    if (!seen.has(id) && !found.has(id)) found.set(id, { source, topic });
+    const skip = source === "channel" ? classified.has(id) : seen.has(id);
+    if (!skip && !found.has(id)) found.set(id, { source, topic });
   };
 
   // 1. Trusted channels. Handle -> uploads playlist is cached forever, so it's only looked up once.
+  //    Each page of 50 uploads costs 1 quota unit, so even a 1,000-video channel is cheap.
+  const backfillPages = channelsCfg.backfillPagesPerRun ?? 4;
   for (const { handle, topic } of channelsCfg.channels ?? []) {
     let info: ChannelInfo | null = channelCache[handle] ?? null;
     if (!info) {
@@ -54,7 +69,17 @@ export async function runFetch(opts: FetchOptions) {
       if (!info) { log(`⚠ channel not found: ${handle}`); continue; }
       channelCache[handle] = info;
     }
-    for (const id of await yt.latestUploads(info.uploadsPlaylistId, uploadsPerChannel)) add(id, "channel", topic);
+    const latest = await yt.uploadsPage(info.uploadsPlaylistId);
+    for (const id of latest.ids) add(id, "channel", topic);
+
+    // Backfill: continue from where the last run stopped (or from page 2 on the first run).
+    let token: string | undefined = backfill[handle] ?? latest.nextPageToken;
+    for (let page = 0; page < backfillPages && token && token !== "done"; page++) {
+      const older = await yt.uploadsPage(info.uploadsPlaylistId, token);
+      for (const id of older.ids) add(id, "channel", topic);
+      token = older.nextPageToken;
+    }
+    backfill[handle] = token ?? "done";
   }
 
   // 2. Topic searches, capped to protect the quota.
@@ -71,11 +96,13 @@ export async function runFetch(opts: FetchOptions) {
     seen.add(v.id); // mark seen even if filtered out, so we never pay for it again
     const meta = found.get(v.id)!;
     const c = toCandidate(v, meta.source, meta.topic, now);
-    if (c && Date.parse(c.publishedAt) >= cutoff) fresh.push(c);
+    // Age limit only for search results; a trusted channel's old videos are still worth watching.
+    if (c && (c.source === "channel" || Date.parse(c.publishedAt) >= cutoff)) fresh.push(c);
   }
   for (const id of found.keys()) seen.add(id); // deleted/private videos too
 
   await writeJson(cachePath, channelCache);
+  await writeJson(backfillPath, backfill);
   await writeJson(seenPath, [...seen].sort());
   await writeJson(candidatesPath, [...candidates, ...fresh]);
 

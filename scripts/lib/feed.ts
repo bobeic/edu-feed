@@ -21,12 +21,20 @@ export function passes(c: Candidate, v: Verdict, cfg: ClassifierConfig): boolean
   return v.score >= bar;
 }
 
-/** Merge new items into the feed: dedupe by id, drop old ones, newest first. */
+const FEED_DESCRIPTION_LIMIT = 200; // the app doesn't show descriptions; keeps feed.json small
+
+/**
+ * Merge new items into the feed: dedupe by id, drop old search results (trusted-channel videos
+ * never expire), then trusted channels first and newest first within each group.
+ */
 export function mergeFeed(existing: FeedItem[], added: FeedItem[], maxAgeDays: number, now: Date): FeedItem[] {
   const byId = new Map<string, FeedItem>();
-  for (const item of [...existing, ...added]) byId.set(item.id, item);
+  for (const item of [...existing, ...added]) {
+    byId.set(item.id, { ...item, description: item.description.slice(0, FEED_DESCRIPTION_LIMIT) });
+  }
   const cutoff = now.getTime() - maxAgeDays * 86_400_000;
+  const trustedFirst = (i: FeedItem) => (i.source === "channel" ? 0 : 1);
   return [...byId.values()]
-    .filter((i) => Date.parse(i.publishedAt) >= cutoff)
-    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+    .filter((i) => i.source === "channel" || Date.parse(i.publishedAt) >= cutoff)
+    .sort((a, b) => trustedFirst(a) - trustedFirst(b) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 }

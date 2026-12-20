@@ -54,10 +54,13 @@ export class YouTube {
     };
   }
 
-  /** Latest video ids from a channel's uploads playlist. Cost: 1 unit. */
-  async latestUploads(playlistId: string, max = 10): Promise<string[]> {
-    const data = await this.get("playlistItems", { part: "contentDetails", playlistId, maxResults: String(max) }, 1);
-    return (data.items ?? []).map((i: any) => i.contentDetails.videoId);
+  /** One page (up to 50) of a channel's uploads playlist, newest first. Cost: 1 unit.
+   *  Pass the returned `nextPageToken` to walk further back through the channel's history. */
+  async uploadsPage(playlistId: string, pageToken?: string): Promise<{ ids: string[]; nextPageToken?: string }> {
+    const params: Record<string, string> = { part: "contentDetails", playlistId, maxResults: "50" };
+    if (pageToken) params.pageToken = pageToken;
+    const data = await this.get("playlistItems", params, 1);
+    return { ids: (data.items ?? []).map((i: any) => i.contentDetails.videoId), nextPageToken: data.nextPageToken };
   }
 
   /** search.list for videos. Cost: 100 units, so use sparingly. */

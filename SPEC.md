@@ -57,6 +57,8 @@ YouTube's API has no "is this a Short?" flag, so we treat **duration ≤ 180 s**
 
 - **Sources**
   - `config/channels.yaml`: trusted channels. Cheap to read (via each channel's uploads playlist).
+    Each run reads the newest uploads and also walks a few pages further back (`data/backfill.json`
+    remembers where), so a channel's whole back catalogue is fetched, not just new videos.
   - `config/topics.yaml`: search queries per topic (e.g. "how transformers work", "hypertrophy science").
 - Gets title, description, channel, duration, publish date, thumbnail, view count.
 - Skips videos already seen (tracked in `data/seen.json`).
@@ -75,8 +77,9 @@ YouTube's API has no "is this a Short?" flag, so we treat **duration ≤ 180 s**
 
 ### 3. Feed file
 
-`data/feed.json`: a list of approved videos with the fields above and the classifier result. Newest first,
-capped (e.g. last 30 days).
+`data/feed.json`: a list of approved videos with the fields above and the classifier result. Trusted
+channels first, newest first within each group. Search results expire after `feedMaxAgeDays`;
+trusted-channel videos never expire.
 
 ### 4. Web app
 

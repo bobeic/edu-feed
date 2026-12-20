@@ -32,4 +32,16 @@ describe("mergeFeed", () => {
     );
     expect(out.map((i) => i.id)).toEqual(["b", "a"]);
   });
+
+  it("keeps old trusted-channel videos and puts trusted channels first", () => {
+    const item = (id: string, publishedAt: string, source: "channel" | "search") =>
+      ({ ...candidate(id, { publishedAt, source, description: "x".repeat(1000) }), verdict: verdict(id) });
+    const out = mergeFeed(
+      [item("oldTrusted", "2019-01-01T00:00:00Z", "channel"), item("newSearch", "2026-12-16T00:00:00Z", "search")],
+      [item("newTrusted", "2026-12-10T00:00:00Z", "channel")],
+      30, now,
+    );
+    expect(out.map((i) => i.id)).toEqual(["newTrusted", "oldTrusted", "newSearch"]);
+    expect(out[0].description.length).toBe(200); // trimmed: the app doesn't show it
+  });
 });
