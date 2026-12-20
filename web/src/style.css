@@ -90,6 +90,15 @@ body[data-mode="scroll"] .chips { position: fixed; top: var(--bar); inset-inline
 .slide .sound-btn, .slide .thumb-btn { width: 50px; height: 50px; background: rgb(0 0 0 / 0.55); border: 1px solid rgb(255 255 255 / 0.18); font-size: 21px; }
 .sound-btn { border-radius: 999px; }
 
+/* A pressed thumb must stand out in both modes (one vote per video: tapping again clears it,
+   tapping the other thumb switches it). Placed after the Scroll-mode rule so it wins there too. */
+.thumb-btn[aria-pressed="true"] { filter: none; opacity: 1; animation: vote-pop 0.25s ease-out; }
+.thumb-btn[data-vote="up"][aria-pressed="true"],
+.slide .thumb-btn[data-vote="up"][aria-pressed="true"] { background: #1f9d55; border-color: #7cf0b4; }
+.thumb-btn[data-vote="down"][aria-pressed="true"],
+.slide .thumb-btn[data-vote="down"][aria-pressed="true"] { background: #c53030; border-color: #feb2b2; }
+@keyframes vote-pop { 50% { transform: scale(1.2); } }
+
 /* The shared Shorts player: fixed behind the slides, centred where each slide's video area is.
    pointer-events: none so swipes scroll the feed; taps are handled by the slide. */
 #shorts-layer {

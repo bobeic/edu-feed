@@ -78,13 +78,15 @@ function thumbs(item: FeedItem): HTMLElement {
   const box = el("div", "thumbs");
   const make = (vote: "up" | "down", icon: string, label: string) => {
     const b = el("button", "thumb-btn", icon);
+    b.dataset.vote = vote; // lets the CSS colour 👍 green and 👎 red when pressed
     b.setAttribute("aria-label", label);
     b.setAttribute("aria-pressed", String(state.votes[item.id]?.vote === vote));
     b.onclick = (e) => {
       e.stopPropagation(); // don't open the player in Watch mode
       setState(votes.toggleVote(state, item, vote));
       if (state.votes[item.id]?.vote === "down") render(); // 👎 hides it
-      else box.querySelectorAll("button").forEach((x, i) => x.setAttribute("aria-pressed", String(state.votes[item.id]?.vote === (i ? "down" : "up"))));
+      // Match by data-vote, not position: in Scroll mode the sound button shares this column.
+      else box.querySelectorAll<HTMLElement>(".thumb-btn").forEach((x) => x.setAttribute("aria-pressed", String(state.votes[item.id]?.vote === x.dataset.vote)));
     };
     return b;
   };
