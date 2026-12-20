@@ -11,3 +11,5 @@ channels:
   - { handle: "@aiexplained-official", topic: ai }
   - { handle: "@TwoMinutePapers", topic: ai }
   - { handle: "@Fireship", topic: ai }
+  # Mental health
+  - { handle: "@HealthyGamerGG", topic: mental-health }
