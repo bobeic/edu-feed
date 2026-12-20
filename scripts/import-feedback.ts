@@ -1,13 +1,13 @@
 // Step 0 of the nightly pipeline: import 👍/👎 votes sent from the app as GitHub issues.
 //
-//   open issues labelled "feedback" ─▶ data/feedback.json ─▶ issues closed
+//   open issues carrying the edu-feed-votes marker ─▶ data/feedback.json ─▶ issues closed
 //
 // 👎'd videos are also removed from data/feed.json straight away, so they vanish on every device.
 // Runs in GitHub Actions with GITHUB_TOKEN + GITHUB_REPOSITORY (both provided automatically).
 
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { mergeVotes, parseVotes, type Vote } from "./lib/feedback.js";
+import { isVotesIssue, mergeVotes, parseVotes, type Vote } from "./lib/feedback.js";
 import type { FeedItem } from "./lib/feed.js";
 import { readJson, writeJson } from "./lib/store.js";
 
@@ -22,9 +22,11 @@ export function githubIssues(repo: string, token: string, fetchFn = fetch): Issu
   const api = `https://api.github.com/repos/${repo}/issues`;
   return {
     async listFeedbackIssues() {
-      const res = await fetchFn(`${api}?state=open&labels=feedback&per_page=100`, { headers });
+      // Match on the marker in the body, not only the label: the app's auto-send uses a key that
+      // may not be allowed to set labels. Issues without the marker are left alone.
+      const res = await fetchFn(`${api}?state=open&per_page=100`, { headers });
       if (!res.ok) throw new Error(`Listing issues failed (${res.status}): ${await res.text()}`);
-      return res.json();
+      return ((await res.json()) as Issue[]).filter((i) => isVotesIssue(i.body ?? ""));
     },
     async close(number) {
       const res = await fetchFn(`${api}/${number}`, { method: "PATCH", headers, body: JSON.stringify({ state: "closed", state_reason: "completed" }) });

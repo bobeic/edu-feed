@@ -39,3 +39,23 @@ describe("votes", () => {
     expect(load(store)).toEqual(empty());
   });
 });
+
+import { sendVotes } from "../web/src/votes.js";
+import { isVotesIssue, parseVotes } from "../scripts/lib/feedback.js";
+
+describe("sendVotes", () => {
+  const v = { id: "a", vote: "up" as const, title: "T", channelTitle: "C", at: "2026-12-20T00:00:00Z" };
+  it("files one issue the nightly importer understands", async () => {
+    const calls: { url: string; init: RequestInit }[] = [];
+    const ok = await sendVotes("k", [v], async (url, init) => { calls.push({ url, init }); return { ok: true, status: 201 }; });
+    expect(ok).toBe(true);
+    expect(calls[0].url).toBe("https://api.github.com/repos/bobeic/edu-feed/issues");
+    expect((calls[0].init.headers as Record<string, string>).Authorization).toBe("Bearer k");
+    const body = JSON.parse(calls[0].init.body as string);
+    expect(isVotesIssue(body.body)).toBe(true);
+    expect(parseVotes(body.body)).toEqual([v]);
+  });
+  it("reports failure", async () => {
+    expect(await sendVotes("bad", [v], async () => ({ ok: false, status: 401 }))).toBe(false);
+  });
+});

@@ -14,7 +14,7 @@
     <header class="bar">
       <span class="logo">edu<b>feed</b></span>
       <button id="update" class="sync" hidden title="A newer version or new videos are ready">↻ Update</button>
-      <button id="sync" class="sync" hidden title="Sends your votes to the nightly job via a GitHub issue">Send votes</button>
+      <button id="sync" class="sync" hidden title="Sends your votes to the nightly job">Send votes</button>
       <nav class="modes" role="tablist">
         <button data-mode="scroll" role="tab">Scroll</button>
         <button data-mode="watch" role="tab">Watch</button>
@@ -22,6 +22,23 @@
     </header>
     <div id="shorts-layer" hidden></div>
     <main id="app"></main>
+    <dialog id="key-dialog" class="key-dialog">
+      <h2>Send votes automatically</h2>
+      <p>Paste a GitHub key once and your 👍/👎 will send themselves. It's saved only on this device and can only file issues on edu-feed.</p>
+      <ol>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: new fine-grained token</a>.</li>
+        <li>Name it "edu-feed votes" and pick the longest expiry.</li>
+        <li>Repository access: <b>Only select repositories</b>, then <b>edu-feed</b>.</li>
+        <li>Permissions: <b>Issues</b>, set to <b>Read and write</b>.</li>
+        <li>Generate, copy it, and paste it here.</li>
+      </ol>
+      <input type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+      <div class="key-actions">
+        <button class="save">Save</button>
+        <button class="manual">Send once by hand</button>
+        <button class="cancel">Cancel</button>
+      </div>
+    </dialog>
     <dialog id="player"><div class="player-frame"></div><button class="close" aria-label="Close">✕</button></dialog>
     <script type="module" src="./src/main.ts"></script>
   </body>
