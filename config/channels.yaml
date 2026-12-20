@@ -1,5 +1,8 @@
 # Trusted channels. Cheap to fetch (about 1 quota unit each), so prefer adding a channel here
 # over adding a search query. `handle` is the @name from the channel's URL.
+# Besides each channel's newest uploads, every run also reads this many older pages (50 videos each)
+# until the whole back catalogue has been fetched once. Costs 1 quota unit per page.
+backfillPagesPerRun: 4
 channels:
   # AI
   - { handle: "@3blue1brown", topic: ai }
