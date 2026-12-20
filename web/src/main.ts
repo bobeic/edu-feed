@@ -217,20 +217,39 @@ modeButtons.forEach((b) => {
   };
 });
 
-async function load() {
-  let next: FeedItem[] = [];
+let pendingFeed: FeedItem[] | null = null;
+const updateButton = document.getElementById("update") as HTMLButtonElement;
+
+/** Fetch the feed. If it differs from what's shown, keep it in pendingFeed and return true. */
+async function checkFeed(): Promise<boolean> {
   try {
     const res = await fetch("./feed.json", { cache: "no-cache" });
-    next = res.ok ? await res.json() : [];
+    if (!res.ok) return false;
+    const next: FeedItem[] = await res.json();
+    if (JSON.stringify(next.map((i) => i.id)) === JSON.stringify(feed.map((i) => i.id))) return false;
+    pendingFeed = next;
+    return true;
   } catch {
-    next = feed; // offline: keep what we have
+    return false; // offline: keep what we have
   }
-  // Re-render only if the feed changed, so reopening the app doesn't jump you back to the top.
-  if (feed.length && JSON.stringify(next.map((i) => i.id)) === JSON.stringify(feed.map((i) => i.id))) return;
-  feed = next;
+}
+
+function applyFeed() {
+  if (!pendingFeed) return;
+  feed = pendingFeed;
+  pendingFeed = null;
   render();
 }
+
 updateSync();
-load();
-// Home-screen web apps have no reload button: check for a new version (and fresh videos) whenever the app is reopened.
-startUpdateChecks(load);
+checkFeed().then(() => (pendingFeed ? applyFeed() : render())); // render even if empty/offline
+// Home-screen web apps have no reload button: check for a new version (and fresh videos) whenever the
+// app is reopened. Brief trips away (e.g. mid-video) only show an "update" pill, so nothing jumps.
+startUpdateChecks({
+  checkFeed,
+  applyFeed,
+  offer: (apply) => {
+    updateButton.hidden = !apply;
+    updateButton.onclick = apply;
+  },
+});

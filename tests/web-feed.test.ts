@@ -53,11 +53,26 @@ describe("web feed helpers", () => {
   });
 });
 
-import { isNewer } from "../web/src/update.js";
+import { AWAY_LIMIT_MS, isNewer, resumeAction } from "../web/src/update.js";
 describe("update check", () => {
   it("only reloads for a different deployed build", () => {
     expect(isNewer("b2", "b1")).toBe(true);
     expect(isNewer("b1", "b1")).toBe(false);
     expect(isNewer(undefined, "b1")).toBe(false);
+  });
+});
+
+describe("resumeAction", () => {
+  const brief = 5 * 60 * 1000;
+  it("does nothing when nothing changed", () => {
+    expect(resumeAction(AWAY_LIMIT_MS * 3, false, false)).toBe("none");
+  });
+  it("only offers the update after a brief trip away, so a video isn't interrupted", () => {
+    expect(resumeAction(brief, true, false)).toBe("offer");
+    expect(resumeAction(brief, false, true)).toBe("offer");
+  });
+  it("updates by itself after a long time away", () => {
+    expect(resumeAction(AWAY_LIMIT_MS, true, true)).toBe("reload");
+    expect(resumeAction(AWAY_LIMIT_MS, false, true)).toBe("refresh-feed");
   });
 });
