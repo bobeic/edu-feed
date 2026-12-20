@@ -1,7 +1,7 @@
 import "./style.css";
 import { defaultMode, embedUrl, formatDuration, itemsFor, topicLabel, topicsIn, type FeedItem, type Mode } from "./feed.js";
 import * as votes from "./votes.js";
-import { ShortPlayer } from "./shorts-player.js";
+import { ShortsPlayer } from "./shorts-player.js";
 import { startUpdateChecks } from "./update.js";
 
 const app = document.getElementById("app")!;
@@ -43,6 +43,11 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: 
 // Shorts start muted (the only way phones allow autoplay); the remembered 🔊 button unmutes them.
 let soundOn = localStorage.getItem("sound") === "on";
 
+// The single shared Shorts player, created the first time Scroll mode is shown.
+const shortsLayer = document.getElementById("shorts-layer")!;
+let shortsPlayer: ShortsPlayer | null = null;
+const shorts = () => (shortsPlayer ??= new ShortsPlayer(shortsLayer, () => soundOn));
+
 function soundButton(): HTMLButtonElement {
   const b = el("button", "sound-btn");
   const paint = () => {
@@ -53,7 +58,7 @@ function soundButton(): HTMLButtonElement {
   b.onclick = () => {
     soundOn = !soundOn;
     localStorage.setItem("sound", soundOn ? "on" : "off");
-    ShortPlayer.setSoundAll(soundOn);
+    shorts().applySound();
     paint();
     document.querySelectorAll(".sound-btn").forEach((x) => { x.textContent = b.textContent; });
   };
@@ -121,38 +126,42 @@ function empty(): HTMLElement {
 // ── Scroll mode: one Short per screen, swipe up for the next. Only the visible one has a player.
 function renderScroll(items: FeedItem[]) {
   const list = el("div", "scroll");
-  const timers = new Map<string, number>();
-  const live = new Map<string, ShortPlayer>();
+  const player = shorts();
+  let watchTimer = 0;
+  // Whichever slide is mostly on screen is "current": load it into the shared player.
   const observer = new IntersectionObserver((entries) => {
     for (const { target, isIntersecting } of entries) {
-      const slide = target as HTMLElement;
-      const frame = slide.querySelector(".frame")!;
-      const id = slide.dataset.id!;
-      if (isIntersecting && !live.has(id)) {
-        live.set(id, new ShortPlayer(frame as HTMLElement, id, () => soundOn));
-        timers.set(id, window.setTimeout(() => setState(votes.markWatched(state, id)), 3000));
-      }
-      if (!isIntersecting) {
-        live.get(id)?.destroy(); // stop playback + free memory
-        live.delete(id);
-        clearTimeout(timers.get(id));
-      }
+      if (!isIntersecting) continue;
+      const id = (target as HTMLElement).dataset.id!;
+      player.show(id);
+      clearTimeout(watchTimer);
+      watchTimer = window.setTimeout(() => setState(votes.markWatched(state, id)), 3000);
     }
   }, { threshold: 0.6 });
 
   for (const item of items) {
     const slide = el("section", "slide");
     slide.dataset.id = item.id;
+    const poster = el("div", "frame poster");
+    poster.style.backgroundImage = `url("${item.thumbnail}")`;
     const side = thumbs(item);
     side.prepend(soundButton());
-    slide.append(el("div", "frame"), meta(item, false), side);
+    slide.append(poster, meta(item, false), side);
+    // Tap anywhere on the video (not on a button) to pause/play.
+    slide.onclick = (e) => { if (!(e.target as HTMLElement).closest("button")) player.toggle(); };
     list.append(slide);
     observer.observe(slide);
   }
+  // While swiping, show each slide's thumbnail over the (fixed) player so the motion looks right.
+  let settle = 0;
+  list.addEventListener("scroll", () => {
+    list.classList.add("moving");
+    clearTimeout(settle);
+    settle = window.setTimeout(() => list.classList.remove("moving"), 120);
+  }, { passive: true });
   app.append(list);
 }
 
-// ── Watch mode: grid of thumbnails, click to open a player.
 function renderWatch(items: FeedItem[]) {
   const grid = el("div", "grid");
   for (const item of items) {
@@ -190,6 +199,9 @@ function render() {
   const items = votes.visible(itemsFor(mode, feed, topic), state);
   app.replaceChildren();
   if (all.length) app.append(topicChips(all));
+  const scrolling = mode === "scroll" && items.length > 0;
+  if (!scrolling) shortsPlayer?.stop();
+  shortsLayer.hidden = !scrolling;
   if (!items.length) app.append(empty());
   else if (mode === "scroll") renderScroll(items);
   else renderWatch(items);
@@ -204,12 +216,16 @@ modeButtons.forEach((b) => {
 });
 
 async function load() {
+  let next: FeedItem[] = [];
   try {
     const res = await fetch("./feed.json", { cache: "no-cache" });
-    feed = res.ok ? await res.json() : [];
+    next = res.ok ? await res.json() : [];
   } catch {
-    feed = [];
+    next = feed; // offline: keep what we have
   }
+  // Re-render only if the feed changed, so reopening the app doesn't jump you back to the top.
+  if (feed.length && JSON.stringify(next.map((i) => i.id)) === JSON.stringify(feed.map((i) => i.id))) return;
+  feed = next;
   render();
 }
 updateSync();
