@@ -74107,5 +74107,4380 @@
     "score": 30,
     "topic": "music",
     "reason": "The title suggests a beginner tutorial for a Coldplay song, but with a 24-second runtime and no description it likely gives only a brief cover or hook with little real instruction."
+  },
+  "BHy0QHAbViQ": {
+    "id": "BHy0QHAbViQ",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 49-second short with a vague title and promotional description; no clear concept is apparent from the metadata."
+  },
+  "yWH5o9XOZvA": {
+    "id": "yWH5o9XOZvA",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "The title suggests an explanation distinguishing opening up from trauma dumping, which could offer useful social-emotional concepts, though a short gives limited depth."
+  },
+  "QJmCumUG4G8": {
+    "id": "QJmCumUG4G8",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "A 13-minute psychiatrist-led explainer that examines research on gut microbiota, diet, and depression with a stated structure of evidence and mechanisms."
+  },
+  "OLSl6Y9uJto": {
+    "id": "OLSl6Y9uJto",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A two-hour reaction video to hot takes, which is reaction content with no clear instructional payoff."
+  },
+  "Zrm63LwN03w": {
+    "id": "Zrm63LwN03w",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short motivational title with no described concept, leaning toward advice-style content with little substance."
+  },
+  "taTuohSr9iw": {
+    "id": "taTuohSr9iw",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "An expert explaining why a certain addiction is hardest to treat could teach a real concept, though a 50-second short limits depth."
+  },
+  "OAMcu_5SSpE": {
+    "id": "OAMcu_5SSpE",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "The title promises a science-based explanation of emotions, which is a genuine concept explainer despite its short length."
+  },
+  "bXgB6-AxSZ0": {
+    "id": "bXgB6-AxSZ0",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "The title is a figurative saying about perspective with no concrete concept or payoff indicated."
+  },
+  "PKYCnnNnB5o": {
+    "id": "PKYCnnNnB5o",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A provocative question title with no explanatory content indicated, reading as opinion or hype."
+  },
+  "AbwRty416Q8": {
+    "id": "AbwRty416Q8",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "A psychiatrist explaining the free will illusion touches on a real philosophical and neuroscience concept, though the short format may oversimplify it."
+  },
+  "OIgfQ3nBP7A": {
+    "id": "OIgfQ3nBP7A",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "A 33-minute explainer with timestamped sections on how psychiatric medication works and what meditation does to the brain, offering real informational content."
+  },
+  "wyiTc_3F6-A": {
+    "id": "wyiTc_3F6-A",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A 60-second short with a provocative title and no description of the actual argument, so it's unlikely to teach a clear concept."
+  },
+  "qzONjjc4wQ8": {
+    "id": "qzONjjc4wQ8",
+    "educational": false,
+    "score": 30,
+    "topic": "other",
+    "reason": "A 47-second short giving a habit tip without explanation or evidence, offering little real learning."
+  },
+  "YwM3brudU6w": {
+    "id": "YwM3brudU6w",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A 27-second short with a vague title and no substantive content indicated."
+  },
+  "Bnh3b9xj8ik": {
+    "id": "Bnh3b9xj8ik",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A 98-second short with an emotive title and no description detail, likely opinion or hype rather than a teaching explanation."
+  },
+  "Njwx3vneOOw": {
+    "id": "Njwx3vneOOw",
+    "educational": false,
+    "score": 5,
+    "topic": "other",
+    "reason": "A 24-second short with a drama-style title about the channel itself, which is not educational."
+  },
+  "jSvj70M-IpM": {
+    "id": "jSvj70M-IpM",
+    "educational": false,
+    "score": 35,
+    "topic": "other",
+    "reason": "A short on ADHD and social interaction that is mostly promotional for a workshop, with little explanatory payoff shown in the description."
+  },
+  "-B6TXF_UJ9M": {
+    "id": "-B6TXF_UJ9M",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A 147-minute conversation with a guest, more personal discussion and experience sharing than a structured lesson."
+  },
+  "_3KvgT4z6y0": {
+    "id": "_3KvgT4z6y0",
+    "educational": false,
+    "score": 30,
+    "topic": "other",
+    "reason": "A short with a clickbait-style title on gamer depression and no description detail to show a real explanation."
+  },
+  "5rEYnz7wIOs": {
+    "id": "5rEYnz7wIOs",
+    "educational": false,
+    "score": 40,
+    "topic": "learning",
+    "reason": "A 150-minute livestream discussion of self-improvement pitfalls, which may offer some insight but is a loosely structured conversation rather than a clear explainer."
+  },
+  "3EVUSRTlHEE": {
+    "id": "3EVUSRTlHEE",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short on childhood conditioning from a psychiatrist may offer a useful concept, though the title and description give little detail on the actual explanation."
+  },
+  "MoMDv-hf7bs": {
+    "id": "MoMDv-hf7bs",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "The title 'How Hopelessness Makes Your Life Better' is a hooky short with no visible explanation, so it likely offers little concrete learning."
+  },
+  "3W5yfis3KTY": {
+    "id": "3W5yfis3KTY",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short explaining victim blaming could teach a concept, but the vague title and generic description give little assurance of substance."
+  },
+  "dwQ_mHnd7Zg": {
+    "id": "dwQ_mHnd7Zg",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A long conversation on cultural conflict and mental health with a guest expert may offer genuine insight, though it is a discussion rather than a structured explainer."
+  },
+  "5P3zVXWT1W8": {
+    "id": "5P3zVXWT1W8",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "A 48-minute deep dive with a timestamped outline covering CBT, depressive realism, and philosophy offers substantive explanation of existential depression."
+  },
+  "qF3Hf-rUIiw": {
+    "id": "qF3Hf-rUIiw",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short on how mixed signals cause relationship problems could explain a useful communication concept, though the detail is thin."
+  },
+  "PPVxFeMufOs": {
+    "id": "PPVxFeMufOs",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "'The Simple Trick That Transformed My Marriage' is clickbait-style personal anecdote with no clear payoff in the title or description."
+  },
+  "t0kXgWxT-tY": {
+    "id": "t0kXgWxT-tY",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short on why people stay in bad relationships may explain a psychological concept, but the description offers no detail on the explanation."
+  },
+  "N50oUcXZ2YM": {
+    "id": "N50oUcXZ2YM",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "A 27-minute video with a timestamped breakdown of communication problems offers structured, practical explanation of why people feel unheard."
+  },
+  "RbMRUattUB0": {
+    "id": "RbMRUattUB0",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "A short on the biggest problem with addiction may give a useful explanatory point, but the title is vague and the description provides no detail."
+  },
+  "D262aNu813Y": {
+    "id": "D262aNu813Y",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A vague short titled 'Why you keep wasting time' with only promotional description, giving little concrete explanation."
+  },
+  "ef_JenyvDHw": {
+    "id": "ef_JenyvDHw",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Title suggests practical advice on procrastination for ADHD, though a 60-second short offers limited depth."
+  },
+  "1onkZGsknsk": {
+    "id": "1onkZGsknsk",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "A 40-minute timestamped explainer on ADHD time blindness with concrete fixes like timers and breaking tasks into increments."
+  },
+  "3-LRU-lsayw": {
+    "id": "3-LRU-lsayw",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short with a question-style title and no real explanatory detail in the description."
+  },
+  "6L4-BWP2f-s": {
+    "id": "6L4-BWP2f-s",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "A short discussion clip on young men's struggles with a guest, more opinion and commentary than a concept taught, and touches on social politics."
+  },
+  "wE6lZUwjtHg": {
+    "id": "wE6lZUwjtHg",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short guest clip with a provocative title and no concrete teaching content, though it may touch on addiction."
+  },
+  "moZ_UUC8MsY": {
+    "id": "moZ_UUC8MsY",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short with a general opinion title and no described substance about how or why diagnosing is harmful."
+  },
+  "0GykDf4Ztvs": {
+    "id": "0GykDf4Ztvs",
+    "educational": false,
+    "score": 20,
+    "topic": "news",
+    "reason": "A three-hour conversation about internet racism and cultural narratives, primarily discussion and opinion rather than a taught concept."
+  },
+  "wMPTyjl-jvc": {
+    "id": "wMPTyjl-jvc",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "A 56-minute structured talk with timestamps covering inaction, dopamine, and steps to change, offering psychological concepts and practical steps."
+  },
+  "yWd96fro31M": {
+    "id": "yWd96fro31M",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short with a provocative title and no described explanation of the social psychology involved."
+  },
+  "B7GOmgRXJOM": {
+    "id": "B7GOmgRXJOM",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A 59-second short on small talk may offer a few practical tips, though the title alone gives little detail on the actual method."
+  },
+  "0N7xUuS0zTU": {
+    "id": "0N7xUuS0zTU",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "The provocative title about introverts being uncharismatic is a short opinion piece with little indication of a concrete, teachable explanation."
+  },
+  "euXrlVW_V1k": {
+    "id": "euXrlVW_V1k",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short tips-style video on being a good speaker may teach a few practical communication points, though the detail is limited."
+  },
+  "xV4rI8bo018": {
+    "id": "xV4rI8bo018",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 168-minute Reddit review stream with chapter list suggests discussion and commentary on personal relationship stories rather than a structured lesson."
+  },
+  "YRwb-eUrso4": {
+    "id": "YRwb-eUrso4",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "A 56-minute deep dive with a structured timestamped outline explains what limerence is, where it comes from, and how to approach it."
+  },
+  "3hZjy_6qCbA": {
+    "id": "3hZjy_6qCbA",
+    "educational": false,
+    "score": 20,
+    "topic": "fitness",
+    "reason": "The short's claim about gym-going combating porn addiction is a hook-style take with no clear explanation in the title or description."
+  },
+  "xWxXyoOil1E": {
+    "id": "xWxXyoOil1E",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "A one-minute short explaining when anxiety becomes a disorder likely gives a concise, genuinely informative definition."
+  },
+  "DQ_q60z09TQ": {
+    "id": "DQ_q60z09TQ",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "A 28-minute timestamped explainer on shadow psychology concepts like projection and walling off emotion teaches named psychological ideas."
+  },
+  "Jq74p0Z2o5A": {
+    "id": "Jq74p0Z2o5A",
+    "educational": false,
+    "score": 35,
+    "topic": "fitness",
+    "reason": "The short's claim about diet and porn addiction is a hook with little visible substance, so it likely offers only a vague claim."
+  },
+  "iAHrpFfsxUI": {
+    "id": "iAHrpFfsxUI",
+    "educational": true,
+    "score": 50,
+    "topic": "gaming",
+    "reason": "A short on using the /mute all command to win more games may give a practical gaming tip, though the payoff is brief and uncertain."
+  },
+  "Q9ih9fL8gxc": {
+    "id": "Q9ih9fL8gxc",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 55-second short with a vague 'how to stop feeling overwhelmed' title and only promotional description, giving little concrete guidance to learn from."
+  },
+  "otKfeRzwMe0": {
+    "id": "otKfeRzwMe0",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A one-minute short titled 'How Empathy Can Backfire' may offer a brief insight, but the description is purely promotional and the content is too thin to clearly teach a concept."
+  },
+  "L4qL-hMTj7M": {
+    "id": "L4qL-hMTj7M",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "A 46-minute structured discussion with timestamps on the psychology of situationships and attachment, offering real conceptual explanation (self-expansion model, attachment dynamics)."
+  },
+  "4SJci-UBY9Y": {
+    "id": "4SJci-UBY9Y",
+    "educational": false,
+    "score": 3,
+    "topic": "other",
+    "reason": "A short emotional clip of a child arguing with a parent with no informational content."
+  },
+  "S02IS0eut2w": {
+    "id": "S02IS0eut2w",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A short titled 'The Ultimate Motivation Hack' is likely hype with no concrete, actionable payoff visible in the description."
+  },
+  "cZ2yT8WASwQ": {
+    "id": "cZ2yT8WASwQ",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short podcast clip on photo filters with a vague title and promotional description, offering little verifiable explanation."
+  },
+  "liLSbEqOyd8": {
+    "id": "liLSbEqOyd8",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A one-minute short asking 'What's the point of small talk?' with no description content, likely a brief opinion piece with little depth."
+  },
+  "FAzsArI7QJo": {
+    "id": "FAzsArI7QJo",
+    "educational": true,
+    "score": 88,
+    "topic": "learning",
+    "reason": "A 134-minute members lecture with detailed timestamps covering attachment theory, styles, and steps to healthier relationships, which is substantive educational material."
+  },
+  "HwwfoMPTy38": {
+    "id": "HwwfoMPTy38",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A one-minute short asking why mental illness is rising from a podcast clip, with a vague title and no substantive explanation visible in the description."
+  },
+  "nX9CS_E8UZY": {
+    "id": "nX9CS_E8UZY",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A one-minute short on why silence is uncomfortable with a vague title and promotional-only description, offering little verifiable explanation."
+  },
+  "lUmvoJ8nFq0": {
+    "id": "lUmvoJ8nFq0",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A 142-minute interview with a guest about psychedelics and spirituality; it may contain some information, but the description is mostly disclaimers and coaching ads with no clear teaching payoff."
+  },
+  "iD5UvbX4BGw": {
+    "id": "iD5UvbX4BGw",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A very short clip titled 'Why People Don't Change' with only promotional description, giving little concrete explanation."
+  },
+  "ZIH9sGnY72M": {
+    "id": "ZIH9sGnY72M",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "A short on being present in conversation may offer a brief practical tip, but the title and description give little detail."
+  },
+  "qZl8CPCremk": {
+    "id": "qZl8CPCremk",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A 48-minute video with timestamped sections on communication, eye contact, and micro skills suggests a substantive, skill-focused explanation of charisma."
+  },
+  "JIMgT2WR7aI": {
+    "id": "JIMgT2WR7aI",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A short with a clickbait-style title that mainly promotes a free primer, offering little standalone explanation."
+  },
+  "HqrIWxOkWRQ": {
+    "id": "HqrIWxOkWRQ",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A very short video with a vague title and no real description detail, likely a teaser rather than a substantive explanation."
+  },
+  "KjmsJawGNzY": {
+    "id": "KjmsJawGNzY",
+    "educational": false,
+    "score": 12,
+    "topic": "other",
+    "reason": "A short with a provocative question title and no substantive description, likely engagement bait."
+  },
+  "IYcAbQndG_k": {
+    "id": "IYcAbQndG_k",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short with a hooky title promising a mistake reveal, but there is little indication of real instructional content."
+  },
+  "58kdlgKvEU0": {
+    "id": "58kdlgKvEU0",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "A 34-minute timestamped video covering healthy relationships, baggage, and how to move forward offers structured advice that likely teaches something."
+  },
+  "TZ4QETbc3h8": {
+    "id": "TZ4QETbc3h8",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A very short video with a trend-style title and only promotional description, offering little concrete explanation of doomscrolling."
+  },
+  "hHsYHVnaRNA": {
+    "id": "hHsYHVnaRNA",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 41-second short with a provocative title and no visible substance; it is likely a motivational take with little concrete teaching."
+  },
+  "4rhStjG0XVY": {
+    "id": "4rhStjG0XVY",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short on setting boundaries with parents may offer a brief practical idea, but a 55-second clip gives limited depth."
+  },
+  "OW08NoTQI1c": {
+    "id": "OW08NoTQI1c",
+    "educational": true,
+    "score": 90,
+    "topic": "learning",
+    "reason": "A 132-minute deep dive with timestamped sections explaining avoidant personality disorder, its mechanisms, and therapy concepts is substantive psychological education."
+  },
+  "tqySbPgiFBw": {
+    "id": "tqySbPgiFBw",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "A short on getting the most out of therapy could give a useful tip, but the title alone suggests a brief, general interview clip."
+  },
+  "lGjI5LkBYRA": {
+    "id": "lGjI5LkBYRA",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "Labeled as a members' stream clip with a vague title and no real explanatory detail, so it is unlikely to teach a concrete concept."
+  },
+  "iuzkhXJ_zz0": {
+    "id": "iuzkhXJ_zz0",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short with a catchy claim about addiction and lies that likely offers a slogan rather than an explanation."
+  },
+  "CG_1RR_a8Cs": {
+    "id": "CG_1RR_a8Cs",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "A 32-minute structured talk with timestamped sections on self-help culture, surrender, and taking action offers real conceptual content."
+  },
+  "nd6Uc9lToEw": {
+    "id": "nd6Uc9lToEw",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A short motivational slogan about asking for help, with little concrete information."
+  },
+  "ym9L4uKJ4rk": {
+    "id": "ym9L4uKJ4rk",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Title names a specific therapy technique, behavioral activation, which may be explained in a members' stream clip, but the 53-second length limits depth."
+  },
+  "BqR3YR13fqc": {
+    "id": "BqR3YR13fqc",
+    "educational": false,
+    "score": 15,
+    "topic": "politics",
+    "reason": "A short asking why a controversial public figure is successful, which is opinion-driven commentary rather than a clear lesson."
+  },
+  "70sUgz0IqiY": {
+    "id": "70sUgz0IqiY",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 60-second Short on toxic parents with no visible substance beyond a vague title, so it likely offers little concrete learning."
+  },
+  "SEQnFXc_QQs": {
+    "id": "SEQnFXc_QQs",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "A 30-minute structured explainer with timestamps covering meditation history, side effects, research findings, and safe practice techniques."
+  },
+  "bz7lSpNyyTc": {
+    "id": "bz7lSpNyyTc",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short with a vague title on controlling parents and no description detail, so the payoff is unclear."
+  },
+  "-gKvNIY8etM": {
+    "id": "-gKvNIY8etM",
+    "educational": false,
+    "score": 10,
+    "topic": "politics",
+    "reason": "A short commentary on the political climate with no concrete explanation, and it is political content the app filters out."
+  },
+  "wO2zso1Kfxc": {
+    "id": "wO2zso1Kfxc",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "A 24-minute chaptered video explaining happiness, boredom, and mindfulness with research-based points and practical advice."
+  },
+  "axpYZJJ3MW0": {
+    "id": "axpYZJJ3MW0",
+    "educational": false,
+    "score": 5,
+    "topic": "politics",
+    "reason": "A short political take on an election outcome with no real analytical explanation, and it is political content the app filters out."
+  },
+  "Udo0k_-iC1g": {
+    "id": "Udo0k_-iC1g",
+    "educational": false,
+    "score": 10,
+    "topic": "politics",
+    "reason": "A short political joke-style take on partisan relations with no real explanation, and it is political content the app filters out."
+  },
+  "S1kQUpPtsGk": {
+    "id": "S1kQUpPtsGk",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short claiming charisma can be taught, which may offer a small useful idea but is too brief and tied to a political hashtag to be reliably instructive."
+  },
+  "0cqp7ZuHZ5M": {
+    "id": "0cqp7ZuHZ5M",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "A 19-minute timestamped talk on desire, gratitude, and behavioral strategies for managing urges, drawing on clinical framing."
+  },
+  "lcXHpDixRZ0": {
+    "id": "lcXHpDixRZ0",
+    "educational": false,
+    "score": 10,
+    "topic": "politics",
+    "reason": "A short with a provocative title about the red pill with no substantive explanation, and it is political-adjacent content the app filters out."
+  },
+  "qaLEmSXXvIo": {
+    "id": "qaLEmSXXvIo",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A 60-second short asking a broad question with no visible explanation or substance in the metadata, so it likely offers little concrete learning."
+  },
+  "kSKVIZKcxpw": {
+    "id": "kSKVIZKcxpw",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "An 18-minute chaptered talk on setting boundaries with controlling parents, offering some practical guidance though it is mostly coaching-style advice rather than a rigorous explainer."
+  },
+  "iIDpRC1ThAs": {
+    "id": "iIDpRC1ThAs",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A one-minute short titled 'How To Be Disciplined' with no described steps, so it is likely motivational filler with little concrete teaching."
+  },
+  "Axwggf9mS9o": {
+    "id": "Axwggf9mS9o",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A one-minute short on defending against bullies that is likely generic advice or hype with little depth."
+  },
+  "Pi6HUTcUO7Q": {
+    "id": "Pi6HUTcUO7Q",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A one-minute short with a vague aphoristic title and no substantive explanation in the metadata."
+  },
+  "qZOzHOSTIsc": {
+    "id": "qZOzHOSTIsc",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A 162-minute video with a vague title and no chapters or description of content, so its educational value cannot be confirmed and it is likely a long discussion or stream."
+  },
+  "dqWTprtrHmk": {
+    "id": "dqWTprtrHmk",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "A 25-minute chaptered talk explaining how tech addiction affects the brain and outlining recovery rules, which teaches concepts with a clear structure."
+  },
+  "4LiTscihbuo": {
+    "id": "4LiTscihbuo",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A one-minute short on dating nerves that is likely tips-style content with little depth."
+  },
+  "9mDK9dquUHw": {
+    "id": "9mDK9dquUHw",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A one-minute short featuring a guest with a vague title and no explanatory detail, so it likely offers only a soundbite."
+  },
+  "hh--cWON0MQ": {
+    "id": "hh--cWON0MQ",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A one-minute short with a provocative title about laziness and no visible explanation, likely a soundbite rather than a lesson."
+  },
+  "VBifDZwPiI4": {
+    "id": "VBifDZwPiI4",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "A psychiatrist-led 18-minute talk with timestamped sections on the mechanics of procrastination and practical productivity strategies."
+  },
+  "1QyZc7Rs3c4": {
+    "id": "1QyZc7Rs3c4",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A 60-second short titled 'The Antidote To Anxiety' with a vague description offers little concrete explanation beyond a promo for a course."
+  },
+  "lpsc3vFzJhk": {
+    "id": "lpsc3vFzJhk",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A 60-second short with a catchy title and celebrity collaboration, with only a promo description and little visible instructional content."
+  },
+  "kEsIL0j0BGk": {
+    "id": "kEsIL0j0BGk",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A short titled 'How To Outplay a Female Bully' is a gendered interpersonal anecdote or hype piece with no clear transferable lesson."
+  },
+  "Vn0yE_1ezWQ": {
+    "id": "Vn0yE_1ezWQ",
+    "educational": true,
+    "score": 78,
+    "topic": "learning",
+    "reason": "A 23-minute video with timestamped sections explaining behavioral cycles that trap people in dead-end jobs and how to break out of them."
+  },
+  "sZC8tkYjFxU": {
+    "id": "sZC8tkYjFxU",
+    "educational": true,
+    "score": 50,
+    "topic": "fitness",
+    "reason": "A short titled 'How To Get Better Sleep' likely gives a few practical tips, though a one-minute format limits depth."
+  },
+  "Bus2ay2J3Wg": {
+    "id": "Bus2ay2J3Wg",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A short on why everyone is burnt out, a discussion with a guest with little concrete explanation visible in the description."
+  },
+  "gzSxwbTNLwc": {
+    "id": "gzSxwbTNLwc",
+    "educational": false,
+    "score": 35,
+    "topic": "science",
+    "reason": "A short on the problem with self-diagnosis may offer a brief useful point, but the description shows only a collaboration promo and a link."
+  },
+  "UB51knNPiDk": {
+    "id": "UB51knNPiDk",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A one-minute short with a vague, clickbait-style title and no substantive description detail."
+  },
+  "31lsU24vhE8": {
+    "id": "31lsU24vhE8",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A yearly recap with a sales promotion for a course, containing no instructional content."
+  },
+  "EuiaKYE5ZEI": {
+    "id": "EuiaKYE5ZEI",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 39-second short with a vague title and no real content description, so it is unlikely to teach a concrete concept beyond a teaser."
+  },
+  "hA3HbxYXf1k": {
+    "id": "hA3HbxYXf1k",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short titled as a how-to for catching liars, but the description offers no substance and it reads more like a hook than a real lesson."
+  },
+  "nnpyhuOblkE": {
+    "id": "nnpyhuOblkE",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A short opinion-style take on the manosphere with no visible explanatory depth, more commentary than instruction."
+  },
+  "o14J4h5SWSA": {
+    "id": "o14J4h5SWSA",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "A 50-minute lecture with timestamped sections on models of the mind, ego, and mental habits, offering substantive psychological explanation."
+  },
+  "2pT7cuSpN1g": {
+    "id": "2pT7cuSpN1g",
+    "educational": false,
+    "score": 35,
+    "topic": "learning",
+    "reason": "A short question-style title about why doctors rarely prescribe behavioral change, which could hint at an explanation but gives little detail in a 45-second clip."
+  },
+  "Wwze8kV2JrA": {
+    "id": "Wwze8kV2JrA",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A brief short with a vague title about career-focused people's views on relationships and no informative description."
+  },
+  "AEYSSpEUSjY": {
+    "id": "AEYSSpEUSjY",
+    "educational": false,
+    "score": 30,
+    "topic": "other",
+    "reason": "A short on how people fall into the red pill that is likely observational commentary rather than a clear explanation of a concept."
+  },
+  "l9bB2AoPuUY": {
+    "id": "l9bB2AoPuUY",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A short with a provocative title and no real explanatory payoff, serving mainly as a teaser for a longer video."
+  },
+  "nqTPUA6dHVk": {
+    "id": "nqTPUA6dHVk",
+    "educational": false,
+    "score": 10,
+    "topic": "other",
+    "reason": "A personal, emotional short about dating struggles with no informational content."
+  },
+  "wTW2qwjeD_g": {
+    "id": "wTW2qwjeD_g",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A short, rhetorical question about past dating norms with no clear explanation promised in the title or description."
+  },
+  "5mcOOAkp_x8": {
+    "id": "5mcOOAkp_x8",
+    "educational": true,
+    "score": 78,
+    "topic": "learning",
+    "reason": "A psychiatrist-led talk with timestamped sections on willpower and making self-control effortless gives practical, explainable concepts."
+  },
+  "JYHqWgvtLbk": {
+    "id": "JYHqWgvtLbk",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A 51-second short with a provocative title and no described content offers little concrete explanation."
+  },
+  "r4CRYVbIkTM": {
+    "id": "r4CRYVbIkTM",
+    "educational": false,
+    "score": 18,
+    "topic": "learning",
+    "reason": "A 42-second short titled as a hook with no visible substance appears to be teaser clickbait."
+  },
+  "PZMWdRnm8Wg": {
+    "id": "PZMWdRnm8Wg",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "A long clinical-style explainer on anhedonia covering literature, origins, and dopamine circuitry promises real conceptual learning."
+  },
+  "VO5d5rSVByI": {
+    "id": "VO5d5rSVByI",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "A short with a dramatic title and an empty timestamp section offers no clear lesson."
+  },
+  "r7VkQupOQQQ": {
+    "id": "r7VkQupOQQQ",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A short explains the anxious attachment style concept, which is a genuine but brief definition."
+  },
+  "3Tfs3NLZEa4": {
+    "id": "3Tfs3NLZEa4",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short with a catchy title that only points to a longer video, giving little standalone explanation."
+  },
+  "mVhdgZMLOjg": {
+    "id": "mVhdgZMLOjg",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "A chaptered talk on how time and regret affect the mind, including a journaling exercise, offers practical psychological concepts."
+  },
+  "hac5Zh-Z6bA": {
+    "id": "hac5Zh-Z6bA",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short advice clip with a vague title and only a link to a longer video, so the standalone payoff is limited."
+  },
+  "gI_YXJ-omBU": {
+    "id": "gI_YXJ-omBU",
+    "educational": false,
+    "score": 28,
+    "topic": "learning",
+    "reason": "A short with a vague title that points to a longer video, giving little standalone explanation."
+  },
+  "PlPwoLBKxZQ": {
+    "id": "PlPwoLBKxZQ",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A 60-second short titled 'How Female Bullying Works' with only promotional description text gives little concrete explanation, so it is too vague to reliably teach anything."
+  },
+  "kHtdGIMxD88": {
+    "id": "kHtdGIMxD88",
+    "educational": true,
+    "score": 72,
+    "topic": "other",
+    "reason": "A 23-minute explainer with a detailed timestamped outline on the misogyny pipeline and cognitive biases should convey substantive concepts, though it touches on social/political themes."
+  },
+  "Fm0pEZEo3xk": {
+    "id": "Fm0pEZEo3xk",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short clip titled 'Is Comparison The Thief Of Joy?' is a teaser pointing to a longer video, with no explanatory content in its own description."
+  },
+  "jvkVAWx1ejY": {
+    "id": "jvkVAWx1ejY",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A 56-second short titled 'This Is The Growth Mindset' is a brief teaser clip with no substantive explanation in the description."
+  },
+  "II4bjYOS07U": {
+    "id": "II4bjYOS07U",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A 59-second short titled 'How Having A Pet Affects You' is a teaser with no real explanatory detail provided."
+  },
+  "05tG47pv1vM": {
+    "id": "05tG47pv1vM",
+    "educational": true,
+    "score": 68,
+    "topic": "learning",
+    "reason": "A 33-minute video with a detailed timestamped breakdown of diagnosis, anhedonia, cognitive restructuring, and behavioral activation suggests real psychological concepts are taught."
+  },
+  "EojRIaVZvkE": {
+    "id": "EojRIaVZvkE",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A 54-second short titled 'What Is Post-Nut Clarity?' is a teaser clip whose description offers no explanation of the concept."
+  },
+  "sweiJRe7B08": {
+    "id": "sweiJRe7B08",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A 60-second short titled 'This is Toxic Masculinity' is a teaser with no explanatory content in its description."
+  },
+  "QJvHglNMsqc": {
+    "id": "QJvHglNMsqc",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "A 36-minute video with a detailed timestamped outline covering the neuroscience of addiction, dopamine, and practical recovery techniques should teach concrete concepts and strategies."
+  },
+  "TzCRB0olZdQ": {
+    "id": "TzCRB0olZdQ",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A 60-second short titled 'Why Your Life Feels Unfulfilling' is a teaser with an empty timestamp section and no substantive explanation."
+  },
+  "lEAKDo7REHw": {
+    "id": "lEAKDo7REHw",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A short mental-health explainer on how gaming addiction develops, though it is brief and teaches only a light overview."
+  },
+  "LtkH_KTl3CE": {
+    "id": "LtkH_KTl3CE",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Short explainer defining toxic positivity, a concept the viewer can learn in under a minute."
+  },
+  "Bcy2aA-Opbg": {
+    "id": "Bcy2aA-Opbg",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Short clip on why people devalue hard things, offering a brief psychological idea with limited depth."
+  },
+  "ZvUDY8Sr4ac": {
+    "id": "ZvUDY8Sr4ac",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "A 31-minute evidence-based overview of cannabis studies with timestamped sections on benefits, harms, and safe use."
+  },
+  "Q8VM8m2V-Co": {
+    "id": "Q8VM8m2V-Co",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A 109-minute conversation about relationships with a guest, which is discussion rather than a clear lesson and the description offers no teaching detail."
+  },
+  "cfop1MEt6cg": {
+    "id": "cfop1MEt6cg",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "Short psychology clip on why planning for the future is hard, giving a brief idea with little depth."
+  },
+  "iRxdZCI8gcQ": {
+    "id": "iRxdZCI8gcQ",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "Short question about rewarding yourself for goals, which may offer a quick useful idea but is vague from the title and description."
+  },
+  "rOIkbBhG1dI": {
+    "id": "rOIkbBhG1dI",
+    "educational": true,
+    "score": 40,
+    "topic": "gaming",
+    "reason": "Short explanation of why gaming is addictive, a light psychology overview with little detail."
+  },
+  "w2an158r8zQ": {
+    "id": "w2an158r8zQ",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Short clip on why men avoid sharing feelings, offering a brief explanation of a social dynamic."
+  },
+  "q7c2pVEvBac": {
+    "id": "q7c2pVEvBac",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "Title promises a vague payoff ('How To Actually Be Happy') in a 50-second clip with no concrete method stated, so it is more hype than substance."
+  },
+  "ztoA0NpguT0": {
+    "id": "ztoA0NpguT0",
+    "educational": true,
+    "score": 62,
+    "topic": "learning",
+    "reason": "A 30-minute mental health talk with a timestamped structure explaining why people stall and how to reframe progress, though it is peer-coaching style with a sales link."
+  },
+  "yeStc2ZuuOs": {
+    "id": "yeStc2ZuuOs",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A 175-minute conversation with a veteran about mental health is mostly a personal story and discussion with little description of a concept or skill taught."
+  },
+  "p34SaluKjIg": {
+    "id": "p34SaluKjIg",
+    "educational": false,
+    "score": 18,
+    "topic": "politics",
+    "reason": "A short clip titled about why politics are hard to talk about is a teaser with no clear explanatory payoff on its own."
+  },
+  "fB2OIbIkczk": {
+    "id": "fB2OIbIkczk",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short with a vague emotional title that just points to a longer video, offering no concrete explanation itself."
+  },
+  "vnIt8g9MpOw": {
+    "id": "vnIt8g9MpOw",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short with a vague title that only links to a longer video, giving no substantive explanation within the clip."
+  },
+  "gWgx734KUqQ": {
+    "id": "gWgx734KUqQ",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short asking how to understand ego could hold a useful idea, but the description only links to a longer video so the payoff is unclear."
+  },
+  "OwlXbUYDf0w": {
+    "id": "OwlXbUYDf0w",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "A 46-minute timestamped explainer on how screens hijack reward circuitry and how motivation and executive function work, with substantive conceptual content."
+  },
+  "XD8l8AJzLMQ": {
+    "id": "XD8l8AJzLMQ",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short with a vague motivational title that only links to a longer video, giving little concrete information itself."
+  },
+  "QaBjMHOzXEc": {
+    "id": "QaBjMHOzXEc",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short with a vague self-improvement title that only points to a longer video, offering no real explanation in the clip."
+  },
+  "HAujA1Gox9E": {
+    "id": "HAujA1Gox9E",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short on self-gaslighting may contain a small useful idea, but the title and description provide little concrete payoff."
+  },
+  "6H0OkGbjubo": {
+    "id": "6H0OkGbjubo",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A 153-minute long-form discussion with a clinician on women's cognitive load, likely substantive, though the description is mostly promotional with little concrete detail on content."
+  },
+  "7eMQ1AGlA1E": {
+    "id": "7eMQ1AGlA1E",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A 58-second short teasing a clip from a longer video with a vague title and no concrete explanation of self-esteem."
+  },
+  "6KGYCU_INVI": {
+    "id": "6KGYCU_INVI",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A 43-minute talk with a clear timestamped outline covering fulfilment, generativity, hormones, and perspective, suggesting real explanatory substance."
+  },
+  "S3fPGFG87NA": {
+    "id": "S3fPGFG87NA",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A very short clip with a vague question title and no real explanation in the description."
+  },
+  "xicKh0fPzdE": {
+    "id": "xicKh0fPzdE",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A 147-minute interview with a psychologist about avoidant attachment, likely informative, though the description offers little detail beyond promotion."
+  },
+  "EKUo2C_mnBk": {
+    "id": "EKUo2C_mnBk",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A 52-second clickbait-style short with a hype title and no substantive payoff."
+  },
+  "pB231fwy9dQ": {
+    "id": "pB231fwy9dQ",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A short with a vague, hype-style title and no concrete explanation in the description."
+  },
+  "baUP0m6-pQk": {
+    "id": "baUP0m6-pQk",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A short with a broad question title and no concrete explanatory content described."
+  },
+  "fmMMKSprX98": {
+    "id": "fmMMKSprX98",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A motivational-style short with a vague title and no real explanation."
+  },
+  "FAoJnstMSwM": {
+    "id": "FAoJnstMSwM",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short titled 'Stop Chasing Dopamine' that may have a brief explanation, but the description gives no concrete detail and it is too short to teach much."
+  },
+  "WuKeZKIs9_A": {
+    "id": "WuKeZKIs9_A",
+    "educational": false,
+    "score": 35,
+    "topic": "science",
+    "reason": "A 163-minute deep dive on addiction by Dr. K may contain useful information, but the description is mostly promotional for workshops and memberships with little substantive detail on the content itself."
+  },
+  "BSrVuZ99Tgw": {
+    "id": "BSrVuZ99Tgw",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "A 22-minute psychology explainer with timestamped sections on manipulation tactics and emotional honesty promises concrete concepts and explanation."
+  },
+  "SW-L6wVEHoY": {
+    "id": "SW-L6wVEHoY",
+    "educational": false,
+    "score": 30,
+    "topic": "fitness",
+    "reason": "A 45-second short titled about fixing sleep schedules is a teaser pointing to a longer video, offering too little substance on its own."
+  },
+  "F-RCG93iM-0": {
+    "id": "F-RCG93iM-0",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A 52-second short with a vague title and no real explanatory content is a teaser for a longer video."
+  },
+  "ErfG8bmK_Pk": {
+    "id": "ErfG8bmK_Pk",
+    "educational": false,
+    "score": 40,
+    "topic": "science",
+    "reason": "A 121-minute talk on meditation's downsides could be informative, but the description offers no outline and is mostly membership and coaching promotion."
+  },
+  "Qy0uP2Rx55s": {
+    "id": "Qy0uP2Rx55s",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "A short explaining what anxious attachment style is is a brief concept explainer, though very compressed."
+  },
+  "24fDz5XWvrY": {
+    "id": "24fDz5XWvrY",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A 60-second short asking why people procrastinate is a teaser with little depth, linking to a longer video."
+  },
+  "wXlNZ5AMqLU": {
+    "id": "wXlNZ5AMqLU",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "A 31-minute video with a detailed timestamped outline explains what emotional availability is and how to practice it."
+  },
+  "58DxcOs-A0w": {
+    "id": "58DxcOs-A0w",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A 60-second short about first dates is a clip from a podcast with no clear teaching payoff."
+  },
+  "z2_0JtSfadw": {
+    "id": "z2_0JtSfadw",
+    "educational": false,
+    "score": 35,
+    "topic": "learning",
+    "reason": "A 60-second short asking what charisma is is a clip with a concept question but too little substance to teach much."
+  },
+  "h1v6MoZT5Rs": {
+    "id": "h1v6MoZT5Rs",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A 60-second Short from a psychiatrist's channel asking where emotions are located, which may offer a brief neuroscience explanation, though the description gives little detail."
+  },
+  "ZGLeVSYRL5o": {
+    "id": "ZGLeVSYRL5o",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A short on why sleep is poor that likely gives a brief explanation from a psychiatrist, though the description offers little concrete detail."
+  },
+  "HVvYn9jkZYQ": {
+    "id": "HVvYn9jkZYQ",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "A 26-minute episode with timestamped sections explaining habit-building concepts and how to make lasting change, which teaches a practical framework."
+  },
+  "X6_R5xmq-RE": {
+    "id": "X6_R5xmq-RE",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "A short on the trap of productivity that may offer a brief insight, but the title and description are vague and lack detail."
+  },
+  "v--K1gevJPM": {
+    "id": "v--K1gevJPM",
+    "educational": false,
+    "score": 25,
+    "topic": "science",
+    "reason": "A short asking why everyone feels lonely with a vague hook and no concrete explanation evident from the description."
+  },
+  "DL5qDFDttps": {
+    "id": "DL5qDFDttps",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "A 28-minute episode with timestamped sections covering the playbook, neuroscience, triggers, and prevention of female bullying, offering substantive explanation."
+  },
+  "SuuA3zsjY88": {
+    "id": "SuuA3zsjY88",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A short on rising social anxiety that may offer a brief explanation, but the description gives little substance to confirm it."
+  },
+  "Im3q7nM6Ur4": {
+    "id": "Im3q7nM6Ur4",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A short with a provocative question about narcissism and no visible substance beyond the title, likely more hook than lesson."
+  },
+  "uD5A8O9shuU": {
+    "id": "uD5A8O9shuU",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A short titled how people fix their lives with no concrete detail, which is vague and likely low on actionable teaching."
+  },
+  "RcM5tix996s": {
+    "id": "RcM5tix996s",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "A short explaining the neuroscience of venting, which is a concrete scientific explanation even though it is brief."
+  },
+  "DWOkr9accic": {
+    "id": "DWOkr9accic",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A 46-second short with a vague, teaser-style title and promotional clip for a paid guide, offering little concrete learning on its own."
+  },
+  "sxhYZ6sHa4k": {
+    "id": "sxhYZ6sHa4k",
+    "educational": false,
+    "score": 20,
+    "topic": "other",
+    "reason": "A 57-second short with a vague question title and promotional description that gives no substantive explanation."
+  },
+  "cxBn8aeeliI": {
+    "id": "cxBn8aeeliI",
+    "educational": false,
+    "score": 22,
+    "topic": "other",
+    "reason": "A 53-second short that is a teaser clip pointing to a longer video, with little standalone explanatory content."
+  },
+  "gaFianJ8x4M": {
+    "id": "gaFianJ8x4M",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "A 39-minute structured talk with a timestamped outline explaining how ADHD presents differently in women, diagnosis, and evidence-based treatment."
+  },
+  "fNI2tx6ucjI": {
+    "id": "fNI2tx6ucjI",
+    "educational": false,
+    "score": 22,
+    "topic": "other",
+    "reason": "A 54-second short with a vague relationship question and promotional text, offering little concrete takeaway."
+  },
+  "PawNAVCZN00": {
+    "id": "PawNAVCZN00",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A 54-second short with a vague self-change title and a promotional clip rather than a full explanation."
+  },
+  "xnGwgxOL4AE": {
+    "id": "xnGwgxOL4AE",
+    "educational": false,
+    "score": 18,
+    "topic": "other",
+    "reason": "A 60-second short that is mostly a promotion for paid coaching services, with little teaching content."
+  },
+  "126_DoZlP9Y": {
+    "id": "126_DoZlP9Y",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A 60-second short with a provocative title and a teaser clip that gives limited standalone explanation."
+  },
+  "JREDtvZpCMo": {
+    "id": "JREDtvZpCMo",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A 59-second short with an opinion-style title and clip-based content that offers little substantive explanation."
+  },
+  "WzpGlsguHzc": {
+    "id": "WzpGlsguHzc",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "A 24-minute timestamped explainer on gaslighting, belief filtering, and concepts like manas and ahankara, offering real conceptual content."
+  },
+  "hHLyIx0lBuw": {
+    "id": "hHLyIx0lBuw",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "A very short clip that briefly explains why replaying hard conversations and the stress response happen, though it is thin on detail."
+  },
+  "BHEbVzMssm0": {
+    "id": "BHEbVzMssm0",
+    "educational": true,
+    "score": 90,
+    "topic": "science",
+    "reason": "Explains pharmacokinetics (steady state, half-lives), serotonin delay, and the cognitive model of depression in substantive detail."
+  },
+  "N1kCSaDtD6M": {
+    "id": "N1kCSaDtD6M",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Defines psychological flexibility and walks through five signs of inflexibility using the DBT framework, though each point is covered briefly."
+  },
+  "mxwUyUoXHVc": {
+    "id": "mxwUyUoXHVc",
+    "educational": true,
+    "score": 88,
+    "topic": "science",
+    "reason": "Explains body-focused repetitive behaviors, their diagnostic names, habit reversal training, decoupling, and evidence on treatments."
+  },
+  "YRa_GP0szro": {
+    "id": "YRa_GP0szro",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Clearly distinguishes antisocial personality disorder from psychopathy using the Cleckley and Hare frameworks and the Cluster system."
+  },
+  "dZm7I9PTK14": {
+    "id": "dZm7I9PTK14",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains treatment-resistant schizophrenia criteria, predictors, clozapine, and alternative treatments like ECT and rTMS."
+  },
+  "RQ46RoaoGPQ": {
+    "id": "RQ46RoaoGPQ",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains déjà vu as a familiarity-recognition glitch and describes the Delusional Misidentification Syndromes with their mechanisms."
+  },
+  "hgO_6Oni-RA": {
+    "id": "hgO_6Oni-RA",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Overviews the main psychedelics, their receptor mechanisms, and their relation to antidepressants and ketamine therapy."
+  },
+  "haGt42_ZUcw": {
+    "id": "haGt42_ZUcw",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains schizotypal personality as a schizophrenia-spectrum condition, the schizotypy construct, and DSM criteria in depth."
+  },
+  "Qt-8WxxdTPQ": {
+    "id": "Qt-8WxxdTPQ",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains the default mode network and how maladaptive daydreaming differs from ordinary mind wandering."
+  },
+  "H__G0UxLCbQ": {
+    "id": "H__G0UxLCbQ",
+    "educational": true,
+    "score": 88,
+    "topic": "science",
+    "reason": "Explains the five diagnostic criteria of metabolic syndrome with concrete thresholds and how to measure waist circumference, giving real health knowledge."
+  },
+  "e-04MhhH2wU": {
+    "id": "e-04MhhH2wU",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "Mostly a motivational framing with a list of life domains and a quiz pitch; little concrete technique beyond general self-reflection advice."
+  },
+  "GG4CvXAYCnk": {
+    "id": "GG4CvXAYCnk",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains the bidirectional mechanisms linking pain and depression, including somatization and treatment approaches, with substantive detail."
+  },
+  "5ib_AkK7-Zs": {
+    "id": "5ib_AkK7-Zs",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the age-of-onset classifications for bipolar disorder and what they imply for diagnosis and treatment."
+  },
+  "oWJuIkzjbPc": {
+    "id": "oWJuIkzjbPc",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Describes how anxiety and depression co-occur and the two main scenarios, which is a clear mental health explainer."
+  },
+  "q_vsBZbnuGM": {
+    "id": "q_vsBZbnuGM",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the serotonin and CRF pathway mechanism behind why antidepressants can initially worsen anxiety, a genuine explanation."
+  },
+  "hVD6ZU6jOPM": {
+    "id": "hVD6ZU6jOPM",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Walks through the DSM-5 criteria for kleptomania and clarifies its relationship to bipolar disorder."
+  },
+  "ue7mmO55WWo": {
+    "id": "ue7mmO55WWo",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Compares overlapping symptoms of anxiety and mania and explains how to distinguish them, useful for understanding bipolar management."
+  },
+  "sKt4epKgvjE": {
+    "id": "sKt4epKgvjE",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "Presents a two-step framework and named techniques for managing negative thoughts, though it is a bit light on detailed instruction."
+  },
+  "ab4SWSgQ0xg": {
+    "id": "ab4SWSgQ0xg",
+    "educational": true,
+    "score": 74,
+    "topic": "science",
+    "reason": "Explains the attentional control and working memory theory of uncontrollable worry and how brain training might address it."
+  },
+  "AHgjZJKfGhs": {
+    "id": "AHgjZJKfGhs",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains how playing an instrument activates motor and sensory brain pathways and affects executive function, with research referenced."
+  },
+  "UQSBVZoEFU8": {
+    "id": "UQSBVZoEFU8",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Teaches the clinical differences between classic and atypical bipolar presentations and how they relate to treatment response and terminology."
+  },
+  "eXR_EOJrXnQ": {
+    "id": "eXR_EOJrXnQ",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how depression symptoms are weighed for diagnosis, citing research on which symptoms matter most."
+  },
+  "jIYqcX-7oCI": {
+    "id": "jIYqcX-7oCI",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Explains how early experiences shape negative self-narratives and offers reframing, though the description gives limited concrete technique."
+  },
+  "AfaF_TejF3U": {
+    "id": "AfaF_TejF3U",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Offers a practical method (a question menu for deepening conversations) to address loneliness, but the description gives few details."
+  },
+  "Ux0FHPux6J0": {
+    "id": "Ux0FHPux6J0",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Answers specific questions on antidepressant tolerance, dependence, and placebo effects, clarifying a common misconception."
+  },
+  "dRpfBK14U80": {
+    "id": "dRpfBK14U80",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Gives a concise explanation of the bidirectional gut-brain link between GI disorders and anxiety, though it is brief."
+  },
+  "im4zLxvx1e0": {
+    "id": "im4zLxvx1e0",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the concept of narcissism, its origin, and the healthy-to-pathological spectrum as a psychological construct."
+  },
+  "AnHsTPKekd4": {
+    "id": "AnHsTPKekd4",
+    "educational": true,
+    "score": 88,
+    "topic": "science",
+    "reason": "Gives a concrete, practical list of which psychiatric medications to take with or without food and why, with absorption effects explained."
+  },
+  "9RtYX7p3MKw": {
+    "id": "9RtYX7p3MKw",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains the difference between depressive emotional states and major depressive disorder using a graded levels-of-functioning framework."
+  },
+  "defVs3F2oVI": {
+    "id": "defVs3F2oVI",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "A 10-minute explainer on dissociative identity disorder with cited sources teaches a real medical concept, though part of the description is promotional."
+  },
+  "lx8-wrUI1hA": {
+    "id": "lx8-wrUI1hA",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains how meditation compares to relaxation therapy for anxiety based on a meta-analysis, teaching concrete mental health concepts."
+  },
+  "ZmNymQEDPk4": {
+    "id": "ZmNymQEDPk4",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "Offers practical guidance on helping a loved one with depression accept treatment, with clear takeaways and frameworks."
+  },
+  "zRm9i_YzTvI": {
+    "id": "zRm9i_YzTvI",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the definitions and differences between normal, prolific, and pathological lying with referenced research."
+  },
+  "_uX0KGY-tQU": {
+    "id": "_uX0KGY-tQU",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "Gives a concrete three-step organization method (Place, Retrieve, Return) for ADHD that viewers can apply."
+  },
+  "SKZjDhc1Ctg": {
+    "id": "SKZjDhc1Ctg",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains serotonin syndrome mechanisms, symptom groupings, and drug interaction safety takeaways."
+  },
+  "KDMbRW_fEwM": {
+    "id": "KDMbRW_fEwM",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains why bipolar treatment uses combination medications across different phases, a substantive medical explainer."
+  },
+  "yj6_1t1PAcE": {
+    "id": "yj6_1t1PAcE",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "Presents specific procrastination strategies for ADHD such as pairing tasks and prioritizing, which are actionable."
+  },
+  "rhy2R1BLdxY": {
+    "id": "rhy2R1BLdxY",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains health anxiety and gives two practical tips backed by a referenced trial on internet CBT."
+  },
+  "fWRF6BJ1OQk": {
+    "id": "fWRF6BJ1OQk",
+    "educational": true,
+    "score": 76,
+    "topic": "learning",
+    "reason": "Teaches a concrete time-logging method for ADHD time management with step-by-step guidance."
+  },
+  "vF08wnUXCUo": {
+    "id": "vF08wnUXCUo",
+    "educational": true,
+    "score": 90,
+    "topic": "science",
+    "reason": "Clearly explains delusional disorder versus schizophrenia, defining delusions and the criteria for diagnosis."
+  },
+  "wkkSKS238ME": {
+    "id": "wkkSKS238ME",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains what triggers mood swings in borderline personality disorder and how the shifts differ from bipolar disorder."
+  },
+  "wI_E4tuA910": {
+    "id": "wI_E4tuA910",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Defines paranoid personality disorder, its diagnostic criteria, and the SUSPECT mnemonic, distinguishing it from ordinary paranoia."
+  },
+  "4bH8E3Wf-WA": {
+    "id": "4bH8E3Wf-WA",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains atypical versus melancholic depression, their symptom differences, and how treatment response differs."
+  },
+  "2d9kF_VD5D8": {
+    "id": "2d9kF_VD5D8",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains intrusive violent thoughts, what psychopathy means as a character construct, and when thoughts signal psychosis."
+  },
+  "as-7q_kNlnY": {
+    "id": "as-7q_kNlnY",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "A 79-minute multi-question Q&A with chapters covering many mental health topics, though depth varies by question."
+  },
+  "tsp0jX-6m4Q": {
+    "id": "tsp0jX-6m4Q",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains the empathy theory behind borderline personality disorder and the details of a new oxytocin study."
+  },
+  "ENmC-185w7o": {
+    "id": "ENmC-185w7o",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "A 41-minute Q&A covering delusions, GERD, meditation, and boundaries, with some substantive answers but uneven depth."
+  },
+  "G8JHjN2AaxA": {
+    "id": "G8JHjN2AaxA",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains whether bipolar and borderline personality can co-occur, how they overlap, and why treatment priorities differ."
+  },
+  "ykrWL0WnyGQ": {
+    "id": "ykrWL0WnyGQ",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "Offers practical motivation strategies and explains behavioral activation, though much of it is a list of generic activity ideas."
+  },
+  "GIOAwvmHYuY": {
+    "id": "GIOAwvmHYuY",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "Explains what executive function is, its components, brain regions, and what impairs it, which is a genuine concept explainer despite the promotional quiz link."
+  },
+  "4WXbvzELws0": {
+    "id": "4WXbvzELws0",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains the history and debate behind bipolar disorder diagnosis and spectrum concepts, giving real conceptual content."
+  },
+  "XujjmPmclbU": {
+    "id": "XujjmPmclbU",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Teaches concrete worry-management techniques like the Worry Decision Tree and scheduled worry time."
+  },
+  "Kp0iGmXz7Fs": {
+    "id": "Kp0iGmXz7Fs",
+    "educational": true,
+    "score": 77,
+    "topic": "science",
+    "reason": "Explains schizoid personality criteria and how it differs from autism, a useful conceptual comparison."
+  },
+  "U3OzGvUxjFA": {
+    "id": "U3OzGvUxjFA",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A 193-minute live Q&A covering many mental health questions, with real answers but unstructured and hard to get value from as a single video."
+  },
+  "tEzpiM3pV5k": {
+    "id": "tEzpiM3pV5k",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "Explains reasons for emotional sponge tendencies and gives five concrete strategies for boundaries and emotion management."
+  },
+  "6psjzHIi6As": {
+    "id": "6psjzHIi6As",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Explains how light change and circadian rhythm trigger mania and gives specific prevention steps."
+  },
+  "TtZaMdOy4K8": {
+    "id": "TtZaMdOy4K8",
+    "educational": true,
+    "score": 50,
+    "topic": "other",
+    "reason": "Offers five general coping tips for pandemic anxiety, which are practical but generic and tied to a dated event."
+  },
+  "QDWiwjth5Qc": {
+    "id": "QDWiwjth5Qc",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Clearly explains the sleep-stage mechanism distinguishing night terrors from nightmares."
+  },
+  "aZ2SHLsnlAY": {
+    "id": "aZ2SHLsnlAY",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Discusses managing ambition with bipolar illness, mostly a personal answer to a viewer question with limited concrete takeaways."
+  },
+  "FF8gpsffwh0": {
+    "id": "FF8gpsffwh0",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "Explains Schema Therapy concepts for ADHD-related self-beliefs with specific schema descriptions, though it leans toward a course pitch."
+  },
+  "DQWaqpr4RwA": {
+    "id": "DQWaqpr4RwA",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "Explains histrionic personality disorder, cluster B grouping, and diagnostic criteria with substantive detail."
+  },
+  "LrPQrcRx0F4": {
+    "id": "LrPQrcRx0F4",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains the evidence status of CBD for anxiety and related conditions, including THC/CBD ratio questions, with real information despite a therapy ad."
+  },
+  "24Gn84mqX1M": {
+    "id": "24Gn84mqX1M",
+    "educational": true,
+    "score": 74,
+    "topic": "learning",
+    "reason": "Explains severity levels, symptoms, and psychotic features of psychotic depression in a clear explainer format."
+  },
+  "TknaM6okZM8": {
+    "id": "TknaM6okZM8",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains how psilocybin works in the brain and the state of depression research, giving substantive scientific context."
+  },
+  "8SwEQEoyqXg": {
+    "id": "8SwEQEoyqXg",
+    "educational": true,
+    "score": 73,
+    "topic": "learning",
+    "reason": "Teaches the rescripting exposure technique for nightmares with concrete steps from a therapy framework."
+  },
+  "t8x2oMOJj-Y": {
+    "id": "t8x2oMOJj-Y",
+    "educational": true,
+    "score": 68,
+    "topic": "science",
+    "reason": "Explains the mechanism linking nicotine and vaping to depression and the strength of the evidence behind it."
+  },
+  "0mHm1seHKkE": {
+    "id": "0mHm1seHKkE",
+    "educational": true,
+    "score": 74,
+    "topic": "learning",
+    "reason": "Explains avoidant personality disorder criteria and how it differs from related conditions in a substantive explainer."
+  },
+  "7sTJIH1Maxs": {
+    "id": "7sTJIH1Maxs",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains oxidative stress and how diet relates to brain health, a clear concept explanation."
+  },
+  "Nnm_fyZHjFU": {
+    "id": "Nnm_fyZHjFU",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains sleep architecture and the homeostatic sleep drive to give practical guidance on nap length and timing."
+  },
+  "csZbVs0Hj48": {
+    "id": "csZbVs0Hj48",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains when lithium is the first-line bipolar treatment versus when it isn't, with clear conceptual detail on classic bipolar versus mixed features."
+  },
+  "_clCzEnTvAE": {
+    "id": "_clCzEnTvAE",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the DSM-5 criteria for panic attacks and the difference between panic attacks and panic disorder."
+  },
+  "hT3c4VDTLLo": {
+    "id": "hT3c4VDTLLo",
+    "educational": true,
+    "score": 88,
+    "topic": "learning",
+    "reason": "Teaches the cognitive restructuring thought-record technique step by step, a practical skill."
+  },
+  "QlDXDLA4qpc": {
+    "id": "QlDXDLA4qpc",
+    "educational": true,
+    "score": 82,
+    "topic": "learning",
+    "reason": "Defines and explains eight cognitive distortions, giving the viewer a concept they can recognize in their own thinking."
+  },
+  "ptPs3c1Q3cU": {
+    "id": "ptPs3c1Q3cU",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the research linking inflammation to depression and how NSAIDs like celecoxib act on prostaglandins."
+  },
+  "gOx0dEoaDrQ": {
+    "id": "gOx0dEoaDrQ",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Description suggests coverage of dissociation causes and grounding techniques, but the text is thin and mostly promotional and disclaimer material."
+  },
+  "NvMPxstv8hs": {
+    "id": "NvMPxstv8hs",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains how dark therapy works via melanopsin and the circadian system, and why sleep matters in mania."
+  },
+  "H4WYp9a6Yzg": {
+    "id": "H4WYp9a6Yzg",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "Walks through the anger cycle and gives concrete techniques for responding to anger."
+  },
+  "CBGGDPc1sUE": {
+    "id": "CBGGDPc1sUE",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A guided affirmation meditation with no real instructional content beyond a short script."
+  },
+  "UgAbAf6HngY": {
+    "id": "UgAbAf6HngY",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains ketosis versus ketoacidosis and the proposed brain metabolism and oxidative stress mechanisms behind the ketogenic diet in schizophrenia."
+  },
+  "qKpz91hYkvU": {
+    "id": "qKpz91hYkvU",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains benzodiazepine mechanism, tolerance versus addiction, and dependence risks, which is genuinely useful medical education despite a promotional quiz link in the description."
+  },
+  "NAT9pFN2GqU": {
+    "id": "NAT9pFN2GqU",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Explains what rumination is, how it appears in depression and anxiety, and differs from constructive reflection, and promises concrete techniques to stop it."
+  },
+  "h3Pu_m3R3eo": {
+    "id": "h3Pu_m3R3eo",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains antidepressant tolerance history, tachyphylaxis, and reasons for loss of response, offering real medical explanation."
+  },
+  "AMROSTsSDbY": {
+    "id": "AMROSTsSDbY",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Offers practical strategies for handling silent treatment and poor communication, though it is partly advice based on a single viewer question."
+  },
+  "Y1HI1aZ58RY": {
+    "id": "Y1HI1aZ58RY",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the Mediterranean-style diet for depression, the evidence base, and what foods to eat or avoid, with research context."
+  },
+  "F3Z65r0KLHU": {
+    "id": "F3Z65r0KLHU",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains what auditory hallucinations are, their causes across conditions, and differences between pathological and non-pathological voice hearing with references."
+  },
+  "Pl5WyYI8Goc": {
+    "id": "Pl5WyYI8Goc",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Walks through DSM-5 criteria for body dysmorphic disorder with a case example, teaching a clear diagnostic concept."
+  },
+  "QtTnP8d-3ao": {
+    "id": "QtTnP8d-3ao",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains the difference between cure and management and how major mental illnesses typically course over time, offering a useful conceptual framework."
+  },
+  "xQ7urd29tGE": {
+    "id": "xQ7urd29tGE",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains intermittent explosive disorder, its diagnostic criteria, and how it differs from bipolar disorder."
+  },
+  "2_ZTrpFznKY": {
+    "id": "2_ZTrpFznKY",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Explains active versus passive suicidal thoughts and walks through a six-step suicide safety plan framework, which is practical safety information."
+  },
+  "viEsfEIA0jM": {
+    "id": "viEsfEIA0jM",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A psychology explainer on what shapes anger thresholds, though the speaker admits it is personal theory rather than validated science and it is heavily promotional."
+  },
+  "o5zSEO1xAlg": {
+    "id": "o5zSEO1xAlg",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Practical guidance on how to discuss a psychiatric diagnosis with a doctor, with a concrete symptom-tracking framework."
+  },
+  "jMleT_rj0xY": {
+    "id": "jMleT_rj0xY",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the defining features of mania versus hypomania and how bipolar subtypes are distinguished, a clear medical explainer."
+  },
+  "S-NukJp_Nbs": {
+    "id": "S-NukJp_Nbs",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains the histamine and 5HT2c receptor mechanisms behind weight gain from psychiatric medications."
+  },
+  "8EhzjQ0HxI8": {
+    "id": "8EhzjQ0HxI8",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Explains the psychoanalytic concept of corrective emotional experience and why people repeat negative relationship patterns."
+  },
+  "DJU2vigqLwM": {
+    "id": "DJU2vigqLwM",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains why antidepressants are avoided or used cautiously in bipolar 1 versus bipolar 2 and the risk factors for switching."
+  },
+  "O09eRuYbqPU": {
+    "id": "O09eRuYbqPU",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Overview of neuromodulation treatments like TMS, ECT, and VNS and how they work, though a therapy ad is mixed in."
+  },
+  "bYm8kdGmpeA": {
+    "id": "bYm8kdGmpeA",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Explains what obsessions and compulsions look like and the exposure and response prevention treatment approach for OCD."
+  },
+  "puoddnGTAJk": {
+    "id": "puoddnGTAJk",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "Teaches a concrete DBT distress tolerance technique with a step-by-step template for managing emotions."
+  },
+  "UD8fxa3QEic": {
+    "id": "UD8fxa3QEic",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Examines how stimulant medications work in the brain and the research on their effects on emotions and personality."
+  },
+  "jc4R8lWTl8Y": {
+    "id": "jc4R8lWTl8Y",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains what schizoaffective disorder is and how it differs from bipolar disorder and schizophrenia, with a clear conceptual framework."
+  },
+  "6eToeyIls94": {
+    "id": "6eToeyIls94",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains PMDD versus PMS and covers evidence-based treatments, diet, and supplements for the condition."
+  },
+  "eHfgv3LZSOk": {
+    "id": "eHfgv3LZSOk",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how borderline personality disorder differs from depression and teaches two emotion regulation techniques."
+  },
+  "QJuSm4R8N4E": {
+    "id": "QJuSm4R8N4E",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Distinguishes social anxiety disorder from shyness and teaches the fear ladder exposure technique."
+  },
+  "cccz4xKRlgM": {
+    "id": "cccz4xKRlgM",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Reviews medication options for postpartum depression with reference to breastfeeding safety."
+  },
+  "1n46HPsYsHM": {
+    "id": "1n46HPsYsHM",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains what postpartum depression looks like versus baby blues and its symptoms and timing."
+  },
+  "H5OmDjY8VVk": {
+    "id": "H5OmDjY8VVk",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Summarizes a neuroscience study on anxiety-related brain cells in mice and its implications for treatment."
+  },
+  "pGUvXPL57as": {
+    "id": "pGUvXPL57as",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Compares ADHD and bipolar disorder across energy, mood, sleep, and medication response to help tell them apart."
+  },
+  "uB-LomU_Td4": {
+    "id": "uB-LomU_Td4",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how ketamine and esketamine are used for depression, along with regulatory status and safety concerns."
+  },
+  "K_26L21AmVQ": {
+    "id": "K_26L21AmVQ",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Defines autism spectrum disorder, its history, and practical strategies for managing sensory overload."
+  },
+  "6SAFvliImdU": {
+    "id": "6SAFvliImdU",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Explains the default mode network and how mindfulness relates to depression-related brain connectivity, which is substantive mental health education, though partly a promotional funnel."
+  },
+  "QIYW9JjZ-Os": {
+    "id": "QIYW9JjZ-Os",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the five symptom domains of schizophrenia and diagnostic duration criteria in a clear explainer format."
+  },
+  "aw3XVzXXT_k": {
+    "id": "aw3XVzXXT_k",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how bright light therapy is used for bipolar depression with cited trial evidence and timing considerations."
+  },
+  "nKI03ncN374": {
+    "id": "nKI03ncN374",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains how to distinguish burnout from depression using the three-component definition and cited research."
+  },
+  "4iyDPHxPH78": {
+    "id": "4iyDPHxPH78",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Discusses reasons for imposter-like feelings in bipolar disorder and offers a grounding technique, though the content is more personal Q&A than structured teaching."
+  },
+  "do09DnVi3f0": {
+    "id": "do09DnVi3f0",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains the wake therapy protocol for depression, its evidence base, and safety warnings for mania."
+  },
+  "OUUymuupjE8": {
+    "id": "OUUymuupjE8",
+    "educational": true,
+    "score": 83,
+    "topic": "science",
+    "reason": "Compares cyclothymia with bipolar II and bipolar disorder, clarifying diagnostic differences."
+  },
+  "Fid1LnGYp3s": {
+    "id": "Fid1LnGYp3s",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the neuroplasticity-based view of depression versus the chemical imbalance model and its treatment implications."
+  },
+  "1l3Yg5Bt1t8": {
+    "id": "1l3Yg5Bt1t8",
+    "educational": true,
+    "score": 84,
+    "topic": "science",
+    "reason": "Teaches the prodromal warning signs of mania and how they can be recognized early."
+  },
+  "vn00gEB0T4o": {
+    "id": "vn00gEB0T4o",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains binge eating disorder diagnostic criteria and evidence-based treatments."
+  },
+  "7Is7U6QW8mc": {
+    "id": "7Is7U6QW8mc",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the differences between CPTSD and PTSD, their causes, and treatment approaches in a clear mental health explainer."
+  },
+  "BuK9YT-NJzk": {
+    "id": "BuK9YT-NJzk",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains what personality disorders are, how they differ from mental illness, and the Cluster A, B, and C groupings."
+  },
+  "LBt8auYzCZ8": {
+    "id": "LBt8auYzCZ8",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Covers the kindling effect, interpersonal and social rhythm therapy, and tracking methods relevant to bipolar medication decisions."
+  },
+  "Kj1WQM37YR8": {
+    "id": "Kj1WQM37YR8",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains the serotonin mechanism behind antidepressant sexual side effects and discusses possible solutions."
+  },
+  "Bb2i35Y9J9k": {
+    "id": "Bb2i35Y9J9k",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Defines rapid cycling and ultradian cycling using DSM criteria and discusses possible causes and approaches."
+  },
+  "b0mVwjX1KEc": {
+    "id": "b0mVwjX1KEc",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains cannabinoids, the endocannabinoid system, and the evidence on benefits and risks of marijuana."
+  },
+  "OUPlMgLznTY": {
+    "id": "OUPlMgLznTY",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains how depression, rather than antidepressants, affects brain cell loss and memory, citing studies on the mechanisms."
+  },
+  "umAgSGTGr8M": {
+    "id": "umAgSGTGr8M",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains depersonalization-derealization disorder, its causes, and treatment options."
+  },
+  "2z5krS51pNg": {
+    "id": "2z5krS51pNg",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the definition of treatment-resistant depression, proper medication trial criteria, and treatment options like ECT and TMS."
+  },
+  "VDqsHl3lBlA": {
+    "id": "VDqsHl3lBlA",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains FDA bioequivalence standards and how excipients can affect generic medicine performance."
+  },
+  "W4-hhWqi2rg": {
+    "id": "W4-hhWqi2rg",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "Detailed explainer on hypochondria/health anxiety covering symptoms, differences from GAD, and CBT self-help techniques."
+  },
+  "Nw-1NEwarUg": {
+    "id": "Nw-1NEwarUg",
+    "educational": true,
+    "score": 82,
+    "topic": "learning",
+    "reason": "Explains what mixed mania is and reviews treatment options like ECT and TMS."
+  },
+  "ah2H1bhSFTQ": {
+    "id": "ah2H1bhSFTQ",
+    "educational": true,
+    "score": 78,
+    "topic": "learning",
+    "reason": "Clearly contrasts OCD and OCPD, explaining how they differ in distress and treatment-seeking."
+  },
+  "iYHTDn86hSo": {
+    "id": "iYHTDn86hSo",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Explains why hypersexuality occurs in bipolar mania and why it is not classed as sexual addiction."
+  },
+  "PlMqTLDsC2Y": {
+    "id": "PlMqTLDsC2Y",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Covers signs and links of testosterone deficiency as a cause of depression in men, with a medical explanation."
+  },
+  "zackfqlOwZ4": {
+    "id": "zackfqlOwZ4",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains how aromatherapy works and whether evidence supports it for anxiety, though evidence coverage may be thin."
+  },
+  "KrcUEarpx-s": {
+    "id": "KrcUEarpx-s",
+    "educational": true,
+    "score": 82,
+    "topic": "science",
+    "reason": "Explains brain zaps as antidepressant discontinuation syndrome with a useful symptom mnemonic."
+  },
+  "2xOdlA1aDPo": {
+    "id": "2xOdlA1aDPo",
+    "educational": true,
+    "score": 78,
+    "topic": "learning",
+    "reason": "Explains the difference between dysthymia and major depression with diagnostic criteria."
+  },
+  "9jsP4ev8O00": {
+    "id": "9jsP4ev8O00",
+    "educational": true,
+    "score": 80,
+    "topic": "learning",
+    "reason": "Explains agoraphobia's five feared situations and CBT treatment methods like exposure and cognitive restructuring."
+  },
+  "LEh9t2FHitM": {
+    "id": "LEh9t2FHitM",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how genetics influence bipolar disorder and depression risk using relative-degree and risk figures."
+  },
+  "ukx55fBXQOw": {
+    "id": "ukx55fBXQOw",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Presents seven concrete self-reflection steps for finding life purpose, though it is more motivational than rigorous instruction."
+  },
+  "40wbhck0JKo": {
+    "id": "40wbhck0JKo",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains why antidepressants can cause emotional blunting and what can help, a real mental health explainer despite a promotional opener."
+  },
+  "MLl4b9726wA": {
+    "id": "MLl4b9726wA",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Clarifies the diagnostic differences between bipolar disorder and borderline personality disorder across mood, impulsivity, self-image, and treatment."
+  },
+  "G97zCvE6BlU": {
+    "id": "G97zCvE6BlU",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "Teaches a specific, actionable relaxation technique (progressive muscle relaxation) step by step."
+  },
+  "9B7mzzGqIeg": {
+    "id": "9B7mzzGqIeg",
+    "educational": true,
+    "score": 40,
+    "topic": "science",
+    "reason": "Lists five herbal and supplement options for anxiety with little evidence or depth, so the viewer gains only a shallow overview."
+  },
+  "XxtSVM1c_HU": {
+    "id": "XxtSVM1c_HU",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Lists ten red flags of toxic relationships and four detox approaches, giving useful practical information with modest depth."
+  },
+  "eBmWzECJI58": {
+    "id": "eBmWzECJI58",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "This is a guided affirmation recitation rather than an explanation or skill, so the viewer learns little beyond the script itself."
+  },
+  "CtrFyKMMj3s": {
+    "id": "CtrFyKMMj3s",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains non-celiac gluten sensitivity and how it can present as depression or ADHD, backed by cited research."
+  },
+  "W54qH0KsE94": {
+    "id": "W54qH0KsE94",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Offers five tips for overcoming fear of failure, though the description is brief and the advice is likely generic."
+  },
+  "HjdUkNySoIo": {
+    "id": "HjdUkNySoIo",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Gives concrete, actionable tips on charisma, listening, and body language for speaking with influence."
+  },
+  "9nt67gj43ug": {
+    "id": "9nt67gj43ug",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Covers non-medication depression treatment options in an informational way, though the description is heavy on promotion and it gives little concrete detail."
+  },
+  "0C3quQvUJac": {
+    "id": "0C3quQvUJac",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "Explains how to recognize emotional eating and gives three coping strategies, which is practical psychology information."
+  },
+  "rqgqB4fj2Dc": {
+    "id": "rqgqB4fj2Dc",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Explains complex sleep behaviors from sleeping pills and lists four concrete risk factors to avoid."
+  },
+  "UyoysEgln78": {
+    "id": "UyoysEgln78",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Discusses the neuroscience behind sugar cravings with cited references, though the framing leans toward hype and the description is partly promotional."
+  },
+  "ZdKrGi-p0ds": {
+    "id": "ZdKrGi-p0ds",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A guided affirmation meditation for joy with no informational content to learn from."
+  },
+  "bboRPzMqKFU": {
+    "id": "bboRPzMqKFU",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Lists atypical physical signs of stress and suggests management approaches like exercise and yoga."
+  },
+  "ydLWlAqCpLA": {
+    "id": "ydLWlAqCpLA",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Defines bipolar 1 and bipolar 2 using DSM-5 criteria and corrects a common misconception."
+  },
+  "P7I3HOEHBKs": {
+    "id": "P7I3HOEHBKs",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Explains research on how gaming affects cognitive skills like spatial reasoning and aggression, though it is brief and somewhat promotional."
+  },
+  "awPP5YrVGyY": {
+    "id": "awPP5YrVGyY",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Gives a structured set of practical strategies for managing bipolar disorder with cited references."
+  },
+  "AM7vf5HJxaQ": {
+    "id": "AM7vf5HJxaQ",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Offers five signs to help distinguish bipolar depression from unipolar depression, with a clinical reference."
+  },
+  "9oGKKLEWiY0": {
+    "id": "9oGKKLEWiY0",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Offers 11 concrete tips and common ADHD relationship scenarios, though much of the description is self-promotional and the content is mostly general advice."
+  },
+  "fcRANlaqf9c": {
+    "id": "fcRANlaqf9c",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Explains what mindfulness is and gives four concrete steps to practice it, which is a practical how-to."
+  },
+  "wPhNJtFiGQI": {
+    "id": "wPhNJtFiGQI",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Explains adult ADHD symptoms across subtypes and the hyperfocus misconception, giving real informational content."
+  },
+  "T75tm4cMYNc": {
+    "id": "T75tm4cMYNc",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Lists five recognition signs and five solutions for victim mindset, but it is brief self-help with limited depth."
+  },
+  "I5UzNdjvsIQ": {
+    "id": "I5UzNdjvsIQ",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Explains conditions that can mimic ADHD and why stimulant misuse matters, which is useful medical context."
+  },
+  "pclNhFugYas": {
+    "id": "pclNhFugYas",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains how sleeping pills work via GABA, half-life, and Tmax, a clear pharmacology explainer."
+  },
+  "WoN7GFOTvu8": {
+    "id": "WoN7GFOTvu8",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "Mostly a patient story and promotional framing with vague promises of strategies, with little concrete explanation in the description."
+  },
+  "jHZaeOMjbTs": {
+    "id": "jHZaeOMjbTs",
+    "educational": false,
+    "score": 15,
+    "topic": "learning",
+    "reason": "A guided affirmation meditation for emotional support rather than teaching a concept or skill."
+  },
+  "dJnEFQlEIX0": {
+    "id": "dJnEFQlEIX0",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains restless legs syndrome and PLMD, their symptoms, and causes such as iron deficiency and neuropathy."
+  },
+  "cs4l3QVFKl8": {
+    "id": "cs4l3QVFKl8",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Covers omega-3 vs omega-6, fish vs supplements, and dosage, which is useful evidence-oriented nutrition information."
+  },
+  "3bg5TL7AwgU": {
+    "id": "3bg5TL7AwgU",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Psychiatrist explains what psychosis is, its symptoms, and the conditions it appears in, though the description is mostly promotional padding."
+  },
+  "Hs69n5flIns": {
+    "id": "Hs69n5flIns",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains physical symptoms of anxiety and how they differ from worry, with a clear list of symptoms in the description."
+  },
+  "XCAQHpXqIA8": {
+    "id": "XCAQHpXqIA8",
+    "educational": true,
+    "score": 74,
+    "topic": "science",
+    "reason": "Covers the clinical symptoms doctors use to diagnose depression and the difference between passive and active suicidality."
+  },
+  "vYR9JPztdn4": {
+    "id": "vYR9JPztdn4",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains how depression develops in the brain, the kindling effect, and recovery timelines backed by statistics."
+  },
+  "ymlRotCO4gU": {
+    "id": "ymlRotCO4gU",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "Explains how light affects circadian rhythm and melatonin and how light boxes and blocking glasses are used for sleep disorders."
+  },
+  "jQk_-jjUxzg": {
+    "id": "jQk_-jjUxzg",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the adenosine-blocking mechanism of caffeine, its effects on sleep, and caffeine content, with timestamps listed."
+  },
+  "8L_KoRZQMtE": {
+    "id": "8L_KoRZQMtE",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A channel introduction and promotional blurb with no specific concept taught."
+  },
+  "bLXdIEZETc4": {
+    "id": "bLXdIEZETc4",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains narcolepsy's mechanism, symptoms such as cataplexy and sleep paralysis, and its treatment."
+  },
+  "3OvIFN6Gr9c": {
+    "id": "3OvIFN6Gr9c",
+    "educational": true,
+    "score": 68,
+    "topic": "science",
+    "reason": "Introduces circadian rhythm sleep disorders and how a mismatch with the environment causes them, though it is brief."
+  },
+  "bCsj-5d5Qe0": {
+    "id": "bCsj-5d5Qe0",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "Explains how chronic sleep loss affects hunger hormones, weight, and health, citing studies."
+  },
+  "fOEpBHHgMtY": {
+    "id": "fOEpBHHgMtY",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the mechanisms by which sleep deprivation impairs memory (cortisol, slow-wave and REM consolidation), which is a real concept worth learning."
+  },
+  "w4waWKEbjz4": {
+    "id": "w4waWKEbjz4",
+    "educational": false,
+    "score": 5,
+    "topic": "other",
+    "reason": "A motivational Mother's Day message with product plugs and no concept or skill taught."
+  },
+  "ksf7Q9pZxig": {
+    "id": "ksf7Q9pZxig",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "A how-to video on using a light box for seasonal affective disorder and body clock shifting, which is practical, though the description is brief."
+  },
+  "LIfWyuvvp6I": {
+    "id": "LIfWyuvvp6I",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Gives specific guidance on melatonin dosage (0.3-1mg) and timing for delayed sleep onset, a concrete actionable explanation."
+  },
+  "MERzOzmG8zo": {
+    "id": "MERzOzmG8zo",
+    "educational": true,
+    "score": 75,
+    "topic": "science",
+    "reason": "Explains why antidepressants cause vivid dreams via REM suppression and REM rebound, a clear mechanism explanation."
+  },
+  "6KSiK28XNjw": {
+    "id": "6KSiK28XNjw",
+    "educational": false,
+    "score": 12,
+    "topic": "other",
+    "reason": "A short motivational piece about mom's voice and stress with only a vague reference to a study and no real explanation."
+  },
+  "yO-5ohJO0aw": {
+    "id": "yO-5ohJO0aw",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Reviews a child development study on how controlling childcare settings and parental stress raise children's cortisol, offering some substantive research content."
+  },
+  "9lSrBTwyozk": {
+    "id": "9lSrBTwyozk",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Explains how stress shortens telomeres and how exercise may counter this, with exercise guidelines mentioned, though it stays fairly high level."
+  },
+  "z7deNslQmog": {
+    "id": "z7deNslQmog",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Defines heavy drinking by sex, explains chronic health impacts, and offers measurement and moderation tips."
+  },
+  "M3w5N_oeSf0": {
+    "id": "M3w5N_oeSf0",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Reviews research on chocolate antioxidants and stress and compares milk versus dark chocolate, though the evidence depth is uncertain from the description."
+  },
+  "gign4v5jA-c": {
+    "id": "gign4v5jA-c",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Short practical tips explaining how temperature and light affect sleep, though it is brief and sponsor-heavy."
+  },
+  "MESesmnWEAk": {
+    "id": "MESesmnWEAk",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "Mostly a motivational pitch about decluttering with little concrete method or explanation beyond general encouragement."
+  },
+  "zZW5yeYzAc8": {
+    "id": "zZW5yeYzAc8",
+    "educational": false,
+    "score": 20,
+    "topic": "science",
+    "reason": "Describes visible effects of stress using anecdotes with little real explanation of mechanisms or actionable skills."
+  },
+  "aay1CzoEnB8": {
+    "id": "aay1CzoEnB8",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Promises practical tips for setting boundaries and saying no, which is a usable skill though the description is thin on specifics."
+  },
+  "cEwvTOaQucE": {
+    "id": "cEwvTOaQucE",
+    "educational": true,
+    "score": 60,
+    "topic": "finance",
+    "reason": "Big Think explainer on how the passion economy reshapes careers, offering a conceptual framework about the labour market."
+  },
+  "U4Dm3NKsQu8": {
+    "id": "U4Dm3NKsQu8",
+    "educational": true,
+    "score": 75,
+    "topic": "history",
+    "reason": "Philosophy explainer comparing Plato and Hobbes metaphors for society with a substantive alternative model."
+  },
+  "62PChXav8-E": {
+    "id": "62PChXav8-E",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "Concrete management tips such as delegating, understanding reports' jobs, and one-on-ones that teach a usable skill."
+  },
+  "kjo3p0vGz68": {
+    "id": "kjo3p0vGz68",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Explains three benefits of remote work with reasoning, though it is a short and somewhat opinion-based overview."
+  },
+  "Nb5ZJIFdhv4": {
+    "id": "Nb5ZJIFdhv4",
+    "educational": true,
+    "score": 50,
+    "topic": "politics",
+    "reason": "Evidence-based argument about drone warfare and civilian casualty data, but it is a political topic the app filters out."
+  },
+  "J_LdqDnuNUk": {
+    "id": "J_LdqDnuNUk",
+    "educational": true,
+    "score": 45,
+    "topic": "politics",
+    "reason": "Discusses digital literacy and tech inequality with some learning pointers, but is largely political advocacy."
+  },
+  "O8B4U7o9kvg": {
+    "id": "O8B4U7o9kvg",
+    "educational": false,
+    "score": 35,
+    "topic": "news",
+    "reason": "A 4-minute economics opinion clip arguing for universal basic income; it is political policy advocacy rather than a clear explanation of a concept, so it is labeled news/politics and scored low."
+  },
+  "EosCR4Z70F4": {
+    "id": "EosCR4Z70F4",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Explains workplace distraction as cultural rather than technological, offering a grounded conceptual takeaway about focus and leadership."
+  },
+  "SYg5-li3Hkw": {
+    "id": "SYg5-li3Hkw",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A philosophy lecture explaining negative freedom and classical liberalism concepts, with substantive explanation of the ideas."
+  },
+  "ThibiPSCQUM": {
+    "id": "ThibiPSCQUM",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Offers practical social advice on entering conversations and rooms, a short but usable how-to with a clear takeaway."
+  },
+  "6oMv-azHNCA": {
+    "id": "6oMv-azHNCA",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "A philosophy explainer on the distinction between law and justice and the role of conscience in a liberal society."
+  },
+  "BvFZJ8fICBk": {
+    "id": "BvFZJ8fICBk",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Interview with practical criteria for what makes a strong business pitch, giving actionable guidance for pitching."
+  },
+  "E4yVofxXpT0": {
+    "id": "E4yVofxXpT0",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains the ventral striatum seeking system and dopamine's role in learning, with concrete leadership implications grounded in neuroscience."
+  },
+  "bBDFowUx668": {
+    "id": "bBDFowUx668",
+    "educational": false,
+    "score": 40,
+    "topic": "politics",
+    "reason": "A free speech and social media censorship debate interview; it contains arguments but is political commentary, which the app filters out."
+  },
+  "uw0SY1QRnnY": {
+    "id": "uw0SY1QRnnY",
+    "educational": false,
+    "score": 10,
+    "topic": "news",
+    "reason": "A personal anecdote about working with Harvey Weinstein, which is news and drama rather than a lesson."
+  },
+  "MsoPZQR3v4I": {
+    "id": "MsoPZQR3v4I",
+    "educational": false,
+    "score": 30,
+    "topic": "other",
+    "reason": "A reflective talk about walking and inner silence that is mostly philosophical opinion with little concrete, learnable content."
+  },
+  "bzRkHebo0bg": {
+    "id": "bzRkHebo0bg",
+    "educational": true,
+    "score": 35,
+    "topic": "ai",
+    "reason": "A short interview with the Sophia robot about AI and consciousness offers some ideas but is mostly a conversational talk with little concrete learning."
+  },
+  "opDlpYkGJT0": {
+    "id": "opDlpYkGJT0",
+    "educational": true,
+    "score": 55,
+    "topic": "politics",
+    "reason": "A lecture-style explainer on foreign intervention and its considerations, but it is political and would be filtered out by the app."
+  },
+  "MYa93WlPt3I": {
+    "id": "MYa93WlPt3I",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "A short opinionated take on career versus motherhood that is more argument than teaching, and it is political and contentious."
+  },
+  "K_pmT1I1wts": {
+    "id": "K_pmT1I1wts",
+    "educational": true,
+    "score": 60,
+    "topic": "politics",
+    "reason": "An explainer on criticisms of liberalism from a political theorist, substantive but political so it would be filtered out."
+  },
+  "sjPmx-6KCOs": {
+    "id": "sjPmx-6KCOs",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "A brief opinion on responding to disagreeable speech, more a stance than a concept taught, and political in nature."
+  },
+  "ZBgttLmu0y8": {
+    "id": "ZBgttLmu0y8",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "An executive's commentary on sexual harassment in organizations that is more opinion and advocacy than a skill or concept taught."
+  },
+  "Ak4dsU7CsQ0": {
+    "id": "Ak4dsU7CsQ0",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A short explanation of perfectionism and productivity that offers a few practical ideas, though it is brief and somewhat generic."
+  },
+  "0tAnhCv6kM4": {
+    "id": "0tAnhCv6kM4",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "Explains how bias gets encoded into AI systems, a useful conceptual point, though it stays high-level and talk-based."
+  },
+  "umZmrzRv17s": {
+    "id": "umZmrzRv17s",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A short leadership talk on illusory superiority with a useful psychological idea, but it is brief and mostly generic advice."
+  },
+  "U9BpZLJ1UkE": {
+    "id": "U9BpZLJ1UkE",
+    "educational": true,
+    "score": 65,
+    "topic": "politics",
+    "reason": "A lecture-style explanation of the rule of law's history and role in classical liberalism, substantive but political so it would be filtered out."
+  },
+  "j__gupDTH5s": {
+    "id": "j__gupDTH5s",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "Nir Eyal explains concrete strategies for coping with internal distraction triggers, which is a useful explanation of a skill."
+  },
+  "qLCSUP9tiS8": {
+    "id": "qLCSUP9tiS8",
+    "educational": true,
+    "score": 55,
+    "topic": "politics",
+    "reason": "Explains the philosophical case against cultural accommodations in a substantive way, though it is political philosophy and would be filtered as politics."
+  },
+  "--z41eyiErk": {
+    "id": "--z41eyiErk",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Describes how to use data to interpret numbers and coach your own career, offering practical guidance on a skill."
+  },
+  "OdUphKaY_wM": {
+    "id": "OdUphKaY_wM",
+    "educational": false,
+    "score": 30,
+    "topic": "news",
+    "reason": "Mostly an opinion statement about workplace diversity with little concrete teaching content, and it leans toward politics and social commentary."
+  },
+  "wyoU0y8UG1k": {
+    "id": "wyoU0y8UG1k",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "Explains a decision-making framework including information gathering and the fallacy of excessive expertise, which is a transferable concept."
+  },
+  "M4S9q7LHYDs": {
+    "id": "M4S9q7LHYDs",
+    "educational": true,
+    "score": 65,
+    "topic": "history",
+    "reason": "Explains how Lincoln's suspension of habeas corpus shaped constitutional interpretation, a real historical and legal explanation."
+  },
+  "zgNbBVqLAxc": {
+    "id": "zgNbBVqLAxc",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "Presents an argument about how helicopter parenting harms children with some explanation of developmental mechanisms, though it is largely opinion-driven."
+  },
+  "xn8o3h-B4vU": {
+    "id": "xn8o3h-B4vU",
+    "educational": true,
+    "score": 62,
+    "topic": "finance",
+    "reason": "Short but explains a concrete effectiveness-based reasoning framework for choosing charitable donations."
+  },
+  "nltgkGs5G_s": {
+    "id": "nltgkGs5G_s",
+    "educational": true,
+    "score": 60,
+    "topic": "politics",
+    "reason": "Explains the legal and philosophical limits on government restriction of speech, which is substantive but falls under politics."
+  },
+  "yDLhVZ-RB3o": {
+    "id": "yDLhVZ-RB3o",
+    "educational": true,
+    "score": 62,
+    "topic": "politics",
+    "reason": "Explains the classical liberal principle of toleration as a response to pluralism, a substantive concept despite being political theory."
+  },
+  "_qoQTR7Jl34": {
+    "id": "_qoQTR7Jl34",
+    "educational": false,
+    "score": 25,
+    "topic": "news",
+    "reason": "A short interview with a former official giving opinions on US education rankings, with limited concrete instruction and a political framing."
+  },
+  "PHn9BiS37Vo": {
+    "id": "PHn9BiS37Vo",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A brief talk on why correctness can stifle creativity and how sandboxing encourages risk-taking, offering some conceptual insight but little depth in 3 minutes."
+  },
+  "kYU6vKGYGt4": {
+    "id": "kYU6vKGYGt4",
+    "educational": true,
+    "score": 50,
+    "topic": "tech",
+    "reason": "Explains how discarded devices are recycled and rebuilt in places like Ghana and Mexico, giving some useful context on tech reuse and inequality."
+  },
+  "nzqxjx5pgJI": {
+    "id": "nzqxjx5pgJI",
+    "educational": false,
+    "score": 20,
+    "topic": "politics",
+    "reason": "An opinion piece on gender equality and sex differences that is more argument than teaching and is politically charged."
+  },
+  "n0NgelfApPw": {
+    "id": "n0NgelfApPw",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Presents four leadership questions to ask about a business plan, a usable framework though kept brief and high level."
+  },
+  "307gysA18_E": {
+    "id": "307gysA18_E",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "A philosophy interview listing ethical issues and prompting self-reflection, with little structured explanation of concepts."
+  },
+  "ffiw6K3rjiU": {
+    "id": "ffiw6K3rjiU",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "A short persuasive argument for vaccines that touches on health facts but is mainly advocacy and touches a contested political topic."
+  },
+  "d9Ot-NKdWHs": {
+    "id": "d9Ot-NKdWHs",
+    "educational": true,
+    "score": 40,
+    "topic": "tech",
+    "reason": "Discusses blockchain's potential beyond cryptocurrency, offering some conceptual framing though mostly opinion and light on technical explanation."
+  },
+  "CCiUx6K05vQ": {
+    "id": "CCiUx6K05vQ",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "An opinion take on diversity of viewpoints in workplaces, more argumentative than instructive and politically charged."
+  },
+  "9CdZSakEqBU": {
+    "id": "9CdZSakEqBU",
+    "educational": true,
+    "score": 55,
+    "topic": "other",
+    "reason": "Gives concrete, practical ways to donate to effective poverty-fighting organizations, which is actionable information though brief."
+  },
+  "24459I3Gkf8": {
+    "id": "24459I3Gkf8",
+    "educational": true,
+    "score": 45,
+    "topic": "finance",
+    "reason": "A 5-minute interview on universal basic income that explains the economic argument, though it is largely opinion from one speaker rather than a deep explainer."
+  },
+  "-hB6U2HgPCI": {
+    "id": "-hB6U2HgPCI",
+    "educational": true,
+    "score": 40,
+    "topic": "tech",
+    "reason": "A short interview on how the digital economy and gig work create inequality, mostly presenting a viewpoint rather than teaching a skill or concept in depth."
+  },
+  "hVNgLEvhL5Y": {
+    "id": "hVNgLEvhL5Y",
+    "educational": true,
+    "score": 75,
+    "topic": "learning",
+    "reason": "An introductory explainer of classical liberalism's core concepts of human dignity and individual liberty, which teaches a clear concept."
+  },
+  "1-zXh26D1kE": {
+    "id": "1-zXh26D1kE",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A brief talk on pandemic preparedness and public health infrastructure, with some useful framing but mostly opinion and policy commentary."
+  },
+  "484_RYo-B6E": {
+    "id": "484_RYo-B6E",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "Ezra Klein's advice on local politics and news diets is opinion-based political commentary, which is labeled politics and filtered out."
+  },
+  "6aRnruGkE3c": {
+    "id": "6aRnruGkE3c",
+    "educational": true,
+    "score": 40,
+    "topic": "learning",
+    "reason": "A short comedian's tips on handling hecklers offer some practical communication advice, though it is brief and anecdotal."
+  },
+  "tau4tP2ar3A": {
+    "id": "tau4tP2ar3A",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Derren Brown explains how narratives shape belief and how to apply skepticism, a psychology concept with practical value."
+  },
+  "6Pg10Ty7VW0": {
+    "id": "6Pg10Ty7VW0",
+    "educational": true,
+    "score": 35,
+    "topic": "science",
+    "reason": "A very short overview of genomics and climate solutions that stays vague and mostly promotes a book."
+  },
+  "AMf3OdkWVCo": {
+    "id": "AMf3OdkWVCo",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A talk on implicit bias in AI that is mainly advocacy for governance and democratization rather than explaining how AI works."
+  },
+  "F4ak6GWD79Q": {
+    "id": "F4ak6GWD79Q",
+    "educational": true,
+    "score": 45,
+    "topic": "tech",
+    "reason": "A short argument about automation and jobs that offers some economic reasoning but is largely opinion with limited concrete explanation."
+  },
+  "KDh7KXqTtJ4": {
+    "id": "KDh7KXqTtJ4",
+    "educational": false,
+    "score": 35,
+    "topic": "learning",
+    "reason": "A short interview with a personal anecdote offering some practical advice on supporting ill people, but it is more opinion and experience than a teachable skill or explanation."
+  },
+  "vUzGV4F7He8": {
+    "id": "vUzGV4F7He8",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Neil deGrasse Tyson discusses how to counter flat Earth claims with science, giving some useful argumentation perspective though the 4-minute piece is mostly commentary."
+  },
+  "tmszO1NoxmQ": {
+    "id": "tmszO1NoxmQ",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Derren Brown explains how illusionists exploit attention and unconscious biases via bafflement, an explanatory psychology concept."
+  },
+  "l0zEFQcv6NE": {
+    "id": "l0zEFQcv6NE",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A storyteller's personal opinions on empathy and fear with little concrete explanation of a method a viewer could learn."
+  },
+  "v1SGYabxvPM": {
+    "id": "v1SGYabxvPM",
+    "educational": false,
+    "score": 40,
+    "topic": "politics",
+    "reason": "Discusses minimal group psychology in politics, but it is a political topic and mostly opinion-based commentary."
+  },
+  "5VG8Mw_7Oa8": {
+    "id": "5VG8Mw_7Oa8",
+    "educational": true,
+    "score": 65,
+    "topic": "finance",
+    "reason": "Explains how to evaluate whether a subscription model is appropriate and ethical, offering business concepts a viewer could apply."
+  },
+  "xsqzzW3Yl28": {
+    "id": "xsqzzW3Yl28",
+    "educational": true,
+    "score": 85,
+    "topic": "learning",
+    "reason": "Teaches the method of loci and name-memorization techniques, a concrete, usable memory skill."
+  },
+  "Vi-ks_xFbGY": {
+    "id": "Vi-ks_xFbGY",
+    "educational": false,
+    "score": 40,
+    "topic": "news",
+    "reason": "Commentary on problems in science journalism; it is news-media critique rather than a concept taught in depth."
+  },
+  "I0AhVNExdwc": {
+    "id": "I0AhVNExdwc",
+    "educational": false,
+    "score": 25,
+    "topic": "ai",
+    "reason": "A vague, speculative artist interview about AI storytelling with little explanation of how the technology works."
+  },
+  "YMdnUA0vIc8": {
+    "id": "YMdnUA0vIc8",
+    "educational": true,
+    "score": 65,
+    "topic": "finance",
+    "reason": "Explains the membership economy concept and its business history, giving a clear explanatory overview of a business model."
+  },
+  "FEYW2vqqNDQ": {
+    "id": "FEYW2vqqNDQ",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains the psychological mechanisms behind faith healing from a scientific illusionist perspective, offering a genuine explanation of how the tricks work."
+  },
+  "7fMDR1nMlmE": {
+    "id": "7fMDR1nMlmE",
+    "educational": true,
+    "score": 72,
+    "topic": "science",
+    "reason": "Explains science literacy as a way to evaluate information and resist disinformation, a useful concept for critical thinking."
+  },
+  "wKfUK1Gd6YM": {
+    "id": "wKfUK1Gd6YM",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Introduces the Stoic idea that reactions cause problems and that strategic pessimism can reduce anxiety, a concrete philosophical concept."
+  },
+  "93ggZebK-TU": {
+    "id": "93ggZebK-TU",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A very short promotional-style claim about age and the workplace with little described substance beyond a headline."
+  },
+  "XjmEqRoS3kQ": {
+    "id": "XjmEqRoS3kQ",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Presents a leadership framework comparing two kinds of masks leaders wear, offering an actionable mental model despite being brief."
+  },
+  "-jedL7qSxOU": {
+    "id": "-jedL7qSxOU",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains an evolutionary anthropology perspective on monogamy and pair bonding, conveying a substantive scientific idea."
+  },
+  "nBiSF_5VBmY": {
+    "id": "nBiSF_5VBmY",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "An actor's reflections on humility are mostly personal anecdote and opinion rather than a concept or skill to learn."
+  },
+  "eJIabrvozZo": {
+    "id": "eJIabrvozZo",
+    "educational": true,
+    "score": 68,
+    "topic": "learning",
+    "reason": "Discusses storytelling craft and narrative arc in journalism, a transferable writing skill explained by an experienced writer."
+  },
+  "ManRWWChmAE": {
+    "id": "ManRWWChmAE",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Offers a psychological argument about why people seek meaning through magic, though it is mostly an interview-style perspective."
+  },
+  "3N11JYc546w": {
+    "id": "3N11JYc546w",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains the neuroscience linking romantic love to brain regions also activated by cocaine addiction, a concrete scientific finding."
+  },
+  "EtA8z36S1gE": {
+    "id": "EtA8z36S1gE",
+    "educational": false,
+    "score": 25,
+    "topic": "politics",
+    "reason": "A short interview with a politician about political correctness opinions, offering commentary rather than a clear concept or skill to learn."
+  },
+  "QGANJ081yY4": {
+    "id": "QGANJ081yY4",
+    "educational": true,
+    "score": 45,
+    "topic": "history",
+    "reason": "A brief discussion on how historical good and bad are contested, giving a modest historical perspective though it is short and interview-based."
+  },
+  "FVahnK4jErM": {
+    "id": "FVahnK4jErM",
+    "educational": false,
+    "score": 30,
+    "topic": "news",
+    "reason": "A short opinion-style clip about generational pressure and climate policy, more commentary than a substantive explanation."
+  },
+  "q5KmAVGIomA": {
+    "id": "q5KmAVGIomA",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains how age-dating ancient stars reveals galactic history, teaching real astronomy concepts like chemical composition analysis."
+  },
+  "qldMlFDphNs": {
+    "id": "qldMlFDphNs",
+    "educational": false,
+    "score": 35,
+    "topic": "other",
+    "reason": "A very short clip making a claim about violence online with limited explanatory depth."
+  },
+  "6PIgW7kkGik": {
+    "id": "6PIgW7kkGik",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "Promises practical advice on constructive criticism from a critic, though the description is mostly promotional and the content is brief."
+  },
+  "0j0KhiV9sA8": {
+    "id": "0j0KhiV9sA8",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short celebrity opinion that empathy is learned, with little concrete teaching content."
+  },
+  "fTOOsaBeIhE": {
+    "id": "fTOOsaBeIhE",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Explains the hive mind concept from psychology, covering both antisocial and prosocial effects of collective thinking."
+  },
+  "-IbJtZWA39Y": {
+    "id": "-IbJtZWA39Y",
+    "educational": false,
+    "score": 30,
+    "topic": "other",
+    "reason": "A comedian's anecdotal take on joke theft that offers opinion more than a clear explanation."
+  },
+  "vQgfx2iYlso": {
+    "id": "vQgfx2iYlso",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Introduces the neuroscience of attachment in relationships, describing brain circuitry changes over time in a short explainer."
+  },
+  "dO6X_NwrpSA": {
+    "id": "dO6X_NwrpSA",
+    "educational": false,
+    "score": 35,
+    "topic": "learning",
+    "reason": "A short Big Think interview clip giving general leadership opinion on hiring, with some advice but little concrete method to actually learn."
+  },
+  "9jUuNos1ZU0": {
+    "id": "9jUuNos1ZU0",
+    "educational": false,
+    "score": 25,
+    "topic": "politics",
+    "reason": "A short interview about globalization's effects on empowerment, which is opinion-based political commentary rather than a clear teaching explainer."
+  },
+  "DWryFt9Pa30": {
+    "id": "DWryFt9Pa30",
+    "educational": true,
+    "score": 80,
+    "topic": "science",
+    "reason": "An explanation from a NASA astronomer of why nothing with mass can reach light speed and how mass and time change, which teaches a real physics concept."
+  },
+  "k9ikJ-cuKZ0": {
+    "id": "k9ikJ-cuKZ0",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "An interview-driven argument about billionaires and private warfare that is speculative opinion rather than structured explanation, and it is political."
+  },
+  "HDjFlP7uFJc": {
+    "id": "HDjFlP7uFJc",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Explains climate warming scenarios and their projected impacts with data, though framed as a predictive discussion more than a rigorous lesson."
+  },
+  "STfi9yUjf9E": {
+    "id": "STfi9yUjf9E",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Covers research on the fraternal birth order effect and sexual orientation biology with substantive evidence, though it touches on social topics."
+  },
+  "i1HtaMZBxAA": {
+    "id": "i1HtaMZBxAA",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains black hole information paradox and holographic principle concepts from a physicist, teaching real physics ideas though with speculative parts."
+  },
+  "xGFxwnt-Wvk": {
+    "id": "xGFxwnt-Wvk",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "Explains the default mode network and how psychedelics affect brain activity, a genuine neuroscience explanation."
+  },
+  "EXwZVadCTIk": {
+    "id": "EXwZVadCTIk",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "An argument-driven interview against universal basic income that is political opinion rather than a neutral explainer."
+  },
+  "hHbYhfWkU7I": {
+    "id": "hHbYhfWkU7I",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "An opinion-heavy interview on warfare and US military spending that is political commentary rather than a clear lesson."
+  },
+  "7VOeltAkgCg": {
+    "id": "7VOeltAkgCg",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A personal account of depression and a comedian's coping method, more reflective story than a teachable explanation, though it offers a mindset technique."
+  },
+  "9732bKTXQNk": {
+    "id": "9732bKTXQNk",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Explains three design principles for great conversation (humility, critical thinking, sympathetic listening), a practical skill-focused explainer."
+  },
+  "O-JMoXX8lLQ": {
+    "id": "O-JMoXX8lLQ",
+    "educational": true,
+    "score": 60,
+    "topic": "fitness",
+    "reason": "Explains the keto diet's mechanics and a critical evidence-based perspective on its risks, offering useful nutrition information."
+  },
+  "z71foZ3Xr8A": {
+    "id": "z71foZ3Xr8A",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "Explains pareidolia and the evolutionary basis for superstition and conspiracy beliefs, though it is fairly brief and high-level."
+  },
+  "amJyIF7OQQw": {
+    "id": "amJyIF7OQQw",
+    "educational": true,
+    "score": 45,
+    "topic": "other",
+    "reason": "A short discussion of how critics challenge hierarchies of taste, offering a useful perspective on art criticism but with limited depth in 3 minutes."
+  },
+  "Sg-GxCLb2wE": {
+    "id": "Sg-GxCLb2wE",
+    "educational": false,
+    "score": 12,
+    "topic": "other",
+    "reason": "A light anecdote about a comedian couple's parenting differences with little concrete instruction, mostly entertainment."
+  },
+  "OmVJrCN_agM": {
+    "id": "OmVJrCN_agM",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "Gives a psychology-based explanation of why conspiratorial thinking spreads, though it touches on politics and is brief."
+  },
+  "9bL7m_czt1A": {
+    "id": "9bL7m_czt1A",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A short interview clip with a general remark on subjective humor and testing jokes, offering little substantive learning."
+  },
+  "HpjYqvIxqxo": {
+    "id": "HpjYqvIxqxo",
+    "educational": false,
+    "score": 30,
+    "topic": "other",
+    "reason": "An author's reflection on empathetic imagination in writing, thoughtful but mostly opinion with limited concrete instruction."
+  },
+  "3firN3cBbps": {
+    "id": "3firN3cBbps",
+    "educational": false,
+    "score": 35,
+    "topic": "other",
+    "reason": "A writer's reflections on critics and anonymity online, interesting commentary but largely anecdotal rather than instructive."
+  },
+  "y_aK_njciZc": {
+    "id": "y_aK_njciZc",
+    "educational": true,
+    "score": 55,
+    "topic": "ai",
+    "reason": "A short philosopher explainer on whether AI could deserve moral rights offers some conceptual substance, though it is brief and speculative."
+  },
+  "9PhyEWyV6dI": {
+    "id": "9PhyEWyV6dI",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "A short Simon Sinek interview on workplace trust and leadership gives some practical ideas, though the description is thin on concrete methods."
+  },
+  "9tGHj-gVN9o": {
+    "id": "9tGHj-gVN9o",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A short Nicholas Christakis talk gives a concrete idea about testing and refining your beliefs through debate."
+  },
+  "LgW89R9ZGxs": {
+    "id": "LgW89R9ZGxs",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "A psychologist explains how social media fuels conspiracy thinking, with a framework from a book on paranoia and advice on evaluating sources."
+  },
+  "WyODZnNVTU4": {
+    "id": "WyODZnNVTU4",
+    "educational": false,
+    "score": 20,
+    "topic": "politics",
+    "reason": "Climate policy discussion framed around politicians uniting is mostly political opinion, and it is labeled politics so the app filters it out."
+  },
+  "S0_NUyPt2Q4": {
+    "id": "S0_NUyPt2Q4",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "A comedian describes his process for translating humor for an audience, which offers some writing craft insight but is brief and anecdotal."
+  },
+  "s2vozzMrTCw": {
+    "id": "s2vozzMrTCw",
+    "educational": true,
+    "score": 50,
+    "topic": "history",
+    "reason": "A critic explains how criticism and popularity shape cultural legacy, with the Moby Dick example giving a concrete takeaway."
+  },
+  "RuJNTRPb0w8": {
+    "id": "RuJNTRPb0w8",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A personal story about a brain tumor and comedy is an anecdote rather than a lesson the viewer would learn from."
+  },
+  "gkVQIwvCnqE": {
+    "id": "gkVQIwvCnqE",
+    "educational": true,
+    "score": 60,
+    "topic": "finance",
+    "reason": "Peter Singer explains the comparative cost of saving lives and practical philanthropy ideas, giving a clear useful argument about giving."
+  },
+  "p0Uin6Wnvak": {
+    "id": "p0Uin6Wnvak",
+    "educational": true,
+    "score": 55,
+    "topic": "tech",
+    "reason": "A sociologist explains research showing hierarchical groups use the internet more for participation, a concrete and counterintuitive finding."
+  },
+  "1yB0Y4k2ElM": {
+    "id": "1yB0Y4k2ElM",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A short expert interview on which skills (soft skills, original thinking) will matter as automation grows, giving some useful career framing though it is brief and conceptual."
+  },
+  "V3LoGSqRWGE": {
+    "id": "V3LoGSqRWGE",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Explains the growing role of private companies in the International Space Station and space privatization, offering some factual context on the space industry."
+  },
+  "Myjz7PzgybY": {
+    "id": "Myjz7PzgybY",
+    "educational": true,
+    "score": 55,
+    "topic": "science",
+    "reason": "A short talk on the scientific mindset of trying to disprove rather than prove, which teaches a genuine idea about how research works."
+  },
+  "8mDxLti3PL8": {
+    "id": "8mDxLti3PL8",
+    "educational": true,
+    "score": 45,
+    "topic": "politics",
+    "reason": "Discusses research on gun policy and the homicide rate, but it is framed as a political argument and is labeled politics so it will be filtered out."
+  },
+  "HdzrGJ_lxko": {
+    "id": "HdzrGJ_lxko",
+    "educational": true,
+    "score": 60,
+    "topic": "finance",
+    "reason": "Explains how digital disruption forces business model pivots using Nike and Adobe, a concrete business concept worth understanding."
+  },
+  "BnFY3IvbcS0": {
+    "id": "BnFY3IvbcS0",
+    "educational": true,
+    "score": 35,
+    "topic": "politics",
+    "reason": "Offers advice on discussing politics at Thanksgiving, which is practical but is political content and will be filtered out."
+  },
+  "-gdYVQ2nz3A": {
+    "id": "-gdYVQ2nz3A",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Explains how a scientific observational perspective differs from other worldviews, offering a modest conceptual takeaway about how scientists think."
+  },
+  "OkGzsxOk3_s": {
+    "id": "OkGzsxOk3_s",
+    "educational": true,
+    "score": 50,
+    "topic": "learning",
+    "reason": "Describes factors that shape an innovation culture in organizations, giving some actionable concepts though the description is general."
+  },
+  "Jj8YkMTBoTM": {
+    "id": "Jj8YkMTBoTM",
+    "educational": false,
+    "score": 15,
+    "topic": "other",
+    "reason": "A personal coming-out story from an executive with little instructional content."
+  },
+  "mzcRJPdxt20": {
+    "id": "mzcRJPdxt20",
+    "educational": true,
+    "score": 45,
+    "topic": "tech",
+    "reason": "Discusses digital literacy and staying current with emerging technology like blockchain, though the description stays general and high-level."
+  },
+  "48ggZfi6Yj8": {
+    "id": "48ggZfi6Yj8",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "A short explainer on the concept of intellectual dark matter from a credible institutional-design thinker, though it is brief and the description is mostly promotional."
+  },
+  "v0KB130rVko": {
+    "id": "v0KB130rVko",
+    "educational": true,
+    "score": 70,
+    "topic": "learning",
+    "reason": "Explains criteria for writing a valid open letter in academic settings, giving practical guidance on ethical standards."
+  },
+  "LhllR-XyQZc": {
+    "id": "LhllR-XyQZc",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "Mostly a sponsored-style overview of smart city challenges with a vague promise of a playbook, offering limited concrete learning."
+  },
+  "ldceJ058o2Y": {
+    "id": "ldceJ058o2Y",
+    "educational": false,
+    "score": 30,
+    "topic": "news",
+    "reason": "Commentary on NASA and SpaceX business and risk dynamics, closer to current-events opinion than a teaching explainer."
+  },
+  "VmabZVXvp68": {
+    "id": "VmabZVXvp68",
+    "educational": false,
+    "score": 35,
+    "topic": "science",
+    "reason": "Short opinion-style take on evidence standards for alien claims, with some reasoning principles but mostly an entertaining soundbite."
+  },
+  "VypuNfR2GE0": {
+    "id": "VypuNfR2GE0",
+    "educational": true,
+    "score": 65,
+    "topic": "ai",
+    "reason": "A 12-minute philosophical lecture on machine consciousness and the hard problem, covering real concepts about how AI minds might be assessed."
+  },
+  "HyW2F0uh7WU": {
+    "id": "HyW2F0uh7WU",
+    "educational": true,
+    "score": 65,
+    "topic": "learning",
+    "reason": "Explains the psychology behind distraction and the idea that time management is pain management, a useful practical framework."
+  },
+  "399-y2cOyyg": {
+    "id": "399-y2cOyyg",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "Brief promotional-style discussion of password replacement technologies with little technical depth."
+  },
+  "gxvkUcHAf4w": {
+    "id": "gxvkUcHAf4w",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "Interview about academic freedom and censorship, a political-adjacent discussion with limited concrete learning content."
+  },
+  "wDP4glDCWSs": {
+    "id": "wDP4glDCWSs",
+    "educational": false,
+    "score": 40,
+    "topic": "politics",
+    "reason": "Short social commentary on dehumanization trends with a few framing ideas but mostly opinion on societal politics."
+  },
+  "JtQQmWXO_Xw": {
+    "id": "JtQQmWXO_Xw",
+    "educational": true,
+    "score": 62,
+    "topic": "learning",
+    "reason": "Explains a practical exercise for making corporate values stick in an organization, a concrete workplace how-to."
+  },
+  "ZNcyc_sEtpU": {
+    "id": "ZNcyc_sEtpU",
+    "educational": true,
+    "score": 60,
+    "topic": "learning",
+    "reason": "Explains the concept of transperspectival thinking with an example, though it touches on political debate framing."
+  },
+  "8vjkIMJUrnM": {
+    "id": "8vjkIMJUrnM",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "Short opinion-style claim that optimists make good leaders with little actual explanation or technique."
+  },
+  "BUaDWF22_uY": {
+    "id": "BUaDWF22_uY",
+    "educational": false,
+    "score": 30,
+    "topic": "fitness",
+    "reason": "Mostly a claim that health improves career pay, with little concrete information on how to act on it."
+  },
+  "ipI_oGH2NNc": {
+    "id": "ipI_oGH2NNc",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "Discusses viewpoint diversity and an advocacy organization in higher education, more opinion and advocacy than teaching a skill or concept."
+  },
+  "vAUQSNN9FrA": {
+    "id": "vAUQSNN9FrA",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "Offers a reasoned argument for changing research fields to gain fresh perspective, giving some useful reasoning."
+  },
+  "dYTvmxd8ZYg": {
+    "id": "dYTvmxd8ZYg",
+    "educational": true,
+    "score": 72,
+    "topic": "tech",
+    "reason": "Explains what Moore's law is, why it is ending, and what might replace silicon chips."
+  },
+  "U1QJtDCCMLA": {
+    "id": "U1QJtDCCMLA",
+    "educational": true,
+    "score": 50,
+    "topic": "news",
+    "reason": "Gives a conceptual argument about information incentives and disinformation, though it is partly commentary on current events."
+  },
+  "Oh5YO91sMbo": {
+    "id": "Oh5YO91sMbo",
+    "educational": false,
+    "score": 30,
+    "topic": "news",
+    "reason": "A short commentary on a current Facebook scandal with limited explanatory depth."
+  },
+  "Zc_XHt895Ps": {
+    "id": "Zc_XHt895Ps",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "Description provides no substantive content about the delayed gratification research, so the payoff is unclear."
+  },
+  "m2VXyBOmK3Q": {
+    "id": "m2VXyBOmK3Q",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "A short Michael Pollan talk on structuring nonfiction storytelling offers some transferable writing craft advice, though it is brief and fairly general."
+  },
+  "uTS2M1dJqAo": {
+    "id": "uTS2M1dJqAo",
+    "educational": true,
+    "score": 62,
+    "topic": "learning",
+    "reason": "Donald Hoffman explains why defining terms precisely makes discussions more productive and helps identify errors, a concrete reasoning skill."
+  },
+  "bC9V2g59Szc": {
+    "id": "bC9V2g59Szc",
+    "educational": false,
+    "score": 35,
+    "topic": "tech",
+    "reason": "A brief comparison of Musk and Bezos space strategies that is mostly opinion and framing with limited concrete explanation."
+  },
+  "H1yhGClUJ0U": {
+    "id": "H1yhGClUJ0U",
+    "educational": false,
+    "score": 30,
+    "topic": "science",
+    "reason": "Presents the marshmallow test and brain evolution as a speculative claim about predicting success, with little rigorous explanation."
+  },
+  "Spt479VpXZ0": {
+    "id": "Spt479VpXZ0",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "A short discussion of gender bias in STEM encouragement that is mainly advocacy and social commentary rather than teaching a skill or concept."
+  },
+  "8h7Fn-MAQks": {
+    "id": "8h7Fn-MAQks",
+    "educational": false,
+    "score": 30,
+    "topic": "politics",
+    "reason": "Steven Pinker's argument about academic freedom is opinion-driven commentary on free speech and culture debates."
+  },
+  "TyrZHBkcJvQ": {
+    "id": "TyrZHBkcJvQ",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "Covers political campaign social media strategy at a high level, mostly interview commentary with few concrete how-to details."
+  },
+  "gDDAfM9M0DA": {
+    "id": "gDDAfM9M0DA",
+    "educational": true,
+    "score": 60,
+    "topic": "ai",
+    "reason": "Susan Schneider explains the ACT test and architectural criteria for machine consciousness, giving a substantive conceptual explanation of AI questions."
+  },
+  "bHV0My7KibM": {
+    "id": "bHV0My7KibM",
+    "educational": false,
+    "score": 25,
+    "topic": "other",
+    "reason": "A reflective talk on how society views death, offering perspective rather than concrete knowledge or skills."
+  },
+  "CsFGxY2Ygvw": {
+    "id": "CsFGxY2Ygvw",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Donald Hoffman explains how assumptions shape scientific theories and why questioning them matters, a clear conceptual explanation."
+  },
+  "Y1BwWYVYS2E": {
+    "id": "Y1BwWYVYS2E",
+    "educational": true,
+    "score": 55,
+    "topic": "finance",
+    "reason": "A short explainer on how the Equifax breach happened and why stolen data can be misused later, giving some practical security insight, though it is brief and largely a commentary."
+  },
+  "YFpU3LY-RE4": {
+    "id": "YFpU3LY-RE4",
+    "educational": true,
+    "score": 40,
+    "topic": "politics",
+    "reason": "Discusses how resources and algorithms shape online political activism, but this is political content that the app filters out and is only a short summary."
+  },
+  "59w3GKqYjGw": {
+    "id": "59w3GKqYjGw",
+    "educational": true,
+    "score": 45,
+    "topic": "ai",
+    "reason": "Gives concrete examples of AI and robotics in medicine, courts, and manufacturing, but as a short executive overview with little depth."
+  },
+  "iHG5sO_JYNI": {
+    "id": "iHG5sO_JYNI",
+    "educational": true,
+    "score": 35,
+    "topic": "science",
+    "reason": "Title promises a legal explanation of asteroid mining, but the description is only boilerplate and the content is likely a light overview."
+  },
+  "c1ZW3nVfe5A": {
+    "id": "c1ZW3nVfe5A",
+    "educational": true,
+    "score": 85,
+    "topic": "science",
+    "reason": "Explains the difference between astronomers and astrophysicists and the concrete educational path and skills needed to become one."
+  },
+  "dOraPdDtNZ0": {
+    "id": "dOraPdDtNZ0",
+    "educational": true,
+    "score": 75,
+    "topic": "ai",
+    "reason": "Explains the correlation versus causation limitation of deep learning with a clear example, though it is a very short clip."
+  },
+  "SYSJefKc7L4": {
+    "id": "SYSJefKc7L4",
+    "educational": true,
+    "score": 70,
+    "topic": "history",
+    "reason": "A history of the integrated circuit from a Big Think documentary-style video, likely to teach the development of a key technology."
+  },
+  "qioB1KB1Rbk": {
+    "id": "qioB1KB1Rbk",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains how free will fits with physics and neuroscience through a clear argument from Steven Pinker."
+  },
+  "fDUKyjIR2Hg": {
+    "id": "fDUKyjIR2Hg",
+    "educational": false,
+    "score": 30,
+    "topic": "news",
+    "reason": "Largely an opinion and advocacy talk on education policy with a sponsor tie-in, offering little concrete learning."
+  },
+  "8maYAfL-pyg": {
+    "id": "8maYAfL-pyg",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Describes how a Nobel laureate approached research and hypothesis testing, offering some insight into scientific method, though it is partly biographical."
+  },
+  "vrPW6HKv71Q": {
+    "id": "vrPW6HKv71Q",
+    "educational": true,
+    "score": 60,
+    "topic": "history",
+    "reason": "A short explainer on how the Y2K problem was technically and organizationally handled, though brief and somewhat high-level."
+  },
+  "jPTnprTK3k8": {
+    "id": "jPTnprTK3k8",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A sponsored short opinion piece on education with general ideas and little concrete, teachable content."
+  },
+  "g9rI9tuRJM0": {
+    "id": "g9rI9tuRJM0",
+    "educational": true,
+    "score": 65,
+    "topic": "finance",
+    "reason": "Explains the concept of strategic inflection points with business examples, giving a usable mental model."
+  },
+  "9Q-ugfb5z7E": {
+    "id": "9Q-ugfb5z7E",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "A sponsored interview teaser with vague claims about education reform and no concrete method taught."
+  },
+  "MpdgP4DsnHw": {
+    "id": "MpdgP4DsnHw",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A philosophical talk about knowledge and society with thin substance and no clear actionable learning."
+  },
+  "19BHaW0Cpjg": {
+    "id": "19BHaW0Cpjg",
+    "educational": true,
+    "score": 45,
+    "topic": "learning",
+    "reason": "Offers some practical advice on choosing volunteer work, though it is brief and fairly general."
+  },
+  "Y6z1H1xEV68": {
+    "id": "Y6z1H1xEV68",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A sponsored pitch comparing education to the music industry with little concrete instruction."
+  },
+  "T-SQufsNq60": {
+    "id": "T-SQufsNq60",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Discusses hormone science and testosterone/estrogen effects, but is promotional and includes contested biohacking claims."
+  },
+  "noR2WB35W3A": {
+    "id": "noR2WB35W3A",
+    "educational": true,
+    "score": 70,
+    "topic": "finance",
+    "reason": "A short explainer of how blockchain works as a distributed ledger and why it resists tampering."
+  },
+  "mWh5jzusVNM": {
+    "id": "mWh5jzusVNM",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "Explains how stress affects brain development and learning, grounded in neuroscience research."
+  },
+  "oHtug8l1rtQ": {
+    "id": "oHtug8l1rtQ",
+    "educational": true,
+    "score": 72,
+    "topic": "ai",
+    "reason": "A short expert talk on how to critically evaluate AI hype, asking whether demos exist and how narrow tasks were, which teaches a useful evaluation framework."
+  },
+  "7G1nk-iCHEA": {
+    "id": "7G1nk-iCHEA",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "A short talk on academic freedom and free speech that is opinion-driven and politically charged rather than a clear concept lesson."
+  },
+  "rbhQ_euH7Ac": {
+    "id": "rbhQ_euH7Ac",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "Title promises cognitive science applied to education, but the description has no substantive content, so the actual teaching value is uncertain."
+  },
+  "vJc7BhjwF8k": {
+    "id": "vJc7BhjwF8k",
+    "educational": true,
+    "score": 55,
+    "topic": "finance",
+    "reason": "A brief interview on cybercrime and hackable technology that touches on security concepts but offers little depth in 3 minutes."
+  },
+  "1SL-j1XoDms": {
+    "id": "1SL-j1XoDms",
+    "educational": true,
+    "score": 78,
+    "topic": "science",
+    "reason": "A 27-minute cognitive science lecture on how evolution shapes perception, explaining a concrete scientific argument about fitness payoffs versus truth."
+  },
+  "I_xzSoJrScE": {
+    "id": "I_xzSoJrScE",
+    "educational": false,
+    "score": 30,
+    "topic": "tech",
+    "reason": "A short optimistic conference clip about AI ethics that offers general opinions rather than explaining how AI works or how to use it."
+  },
+  "fWP_6RV6nmA": {
+    "id": "fWP_6RV6nmA",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "An interview about unschooling that is mostly opinion and advocacy with little actionable learning content."
+  },
+  "MIr4602DrB8": {
+    "id": "MIr4602DrB8",
+    "educational": true,
+    "score": 50,
+    "topic": "ai",
+    "reason": "A short argument about why AI may not pursue takeover, which offers some reasoning about AI motivation but is brief and opinion-led."
+  },
+  "NGGqS2aVAzg": {
+    "id": "NGGqS2aVAzg",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "A talk defining academic freedom that is largely a position statement on free expression and falls under politics."
+  },
+  "3btnmg30eks": {
+    "id": "3btnmg30eks",
+    "educational": false,
+    "score": 20,
+    "topic": "politics",
+    "reason": "A sponsored policy interview about education reform advocacy, which is opinion-based and political rather than instructional."
+  },
+  "UEGx96PMiOo": {
+    "id": "UEGx96PMiOo",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A short Big Think explainer on Michio Kaku's theory of consciousness and feedback loops, which conveys a concept though it is speculative and brief."
+  },
+  "LCc_nhyTc-A": {
+    "id": "LCc_nhyTc-A",
+    "educational": false,
+    "score": 25,
+    "topic": "learning",
+    "reason": "A short interview-style opinion piece on workplace professionalism with little concrete, actionable teaching."
+  },
+  "IHE63fxpHCg": {
+    "id": "IHE63fxpHCg",
+    "educational": true,
+    "score": 65,
+    "topic": "ai",
+    "reason": "Explains a real conceptual limitation of AI (lack of common sense and correlation versus causation) with substantive detail in the description."
+  },
+  "RFALWCyFmVI": {
+    "id": "RFALWCyFmVI",
+    "educational": false,
+    "score": 20,
+    "topic": "learning",
+    "reason": "Mostly a promotional piece about an alternative school and a sponsor, with little concrete teaching content."
+  },
+  "ICf6TpNr2LI": {
+    "id": "ICf6TpNr2LI",
+    "educational": true,
+    "score": 70,
+    "topic": "finance",
+    "reason": "Gives specific, practical red flags for spotting scam calls (urgency and requests for personal info) that viewers can apply."
+  },
+  "xr3TtUiCPRU": {
+    "id": "xr3TtUiCPRU",
+    "educational": true,
+    "score": 50,
+    "topic": "history",
+    "reason": "A historical explanation of why Silicon Valley is not a meritocracy, offering real context though framed as a talk."
+  },
+  "0xDtWYQDLBE": {
+    "id": "0xDtWYQDLBE",
+    "educational": false,
+    "score": 30,
+    "topic": "learning",
+    "reason": "A talk about education reform and a NASA analogy, mostly opinion and sponsorship with little teachable method."
+  },
+  "Jiuo3ogo64Y": {
+    "id": "Jiuo3ogo64Y",
+    "educational": false,
+    "score": 35,
+    "topic": "learning",
+    "reason": "Generic career advice about taking risks with little concrete how-to beyond motivational messaging."
+  },
+  "FWiPeySFTqI": {
+    "id": "FWiPeySFTqI",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "Explains Donald Hoffman's philosophical theory of simulated reality and its critique, giving a clear concept to learn."
+  },
+  "gV7D6D6LTuk": {
+    "id": "gV7D6D6LTuk",
+    "educational": false,
+    "score": 35,
+    "topic": "politics",
+    "reason": "A short sociological opinion on masculinity and mass shootings, which is more commentary than a teachable explanation and is political."
+  },
+  "6k-VnJ9UbPY": {
+    "id": "6k-VnJ9UbPY",
+    "educational": true,
+    "score": 72,
+    "topic": "learning",
+    "reason": "A short Big Think explainer by a palliative medicine doctor on practical steps for preparing one's digital life and accounts after death."
+  },
+  "JVjPJ_YQr3k": {
+    "id": "JVjPJ_YQr3k",
+    "educational": true,
+    "score": 60,
+    "topic": "politics",
+    "reason": "A sociologist's research explanation of how conservative and liberal groups use the internet for activism, though it is political and gets filtered out by the app."
+  },
+  "ZzC4CWwR0UM": {
+    "id": "ZzC4CWwR0UM",
+    "educational": true,
+    "score": 55,
+    "topic": "learning",
+    "reason": "An explainer on employee fulfillment versus engagement as a management concept drawn from research, giving some useful framing about work."
+  },
+  "TgmfFisADi0": {
+    "id": "TgmfFisADi0",
+    "educational": true,
+    "score": 45,
+    "topic": "news",
+    "reason": "A talk-style overview of global crises from a historian, more opinion and big-picture commentary than concrete learning, and it is news-adjacent."
+  },
+  "OpNh5IhkXco": {
+    "id": "OpNh5IhkXco",
+    "educational": true,
+    "score": 95,
+    "topic": "ai",
+    "reason": "A full step-by-step beginner explanation of how LLMs work covering tokens, embeddings, attention, and hallucinations with no math required."
+  },
+  "p722BA38P_8": {
+    "id": "p722BA38P_8",
+    "educational": true,
+    "score": 92,
+    "topic": "ai",
+    "reason": "A clear plain-English explainer of how ChatGPT and LLMs work with sourced technical details and practical tips."
+  },
+  "0WKem16yRYE": {
+    "id": "0WKem16yRYE",
+    "educational": false,
+    "score": 5,
+    "topic": "ai",
+    "reason": "A comment-bait short with a vague title and no description, offering a 'breakdown' only in exchange for engagement."
+  },
+  "ftq-XSuAvUg": {
+    "id": "ftq-XSuAvUg",
+    "educational": true,
+    "score": 88,
+    "topic": "ai",
+    "reason": "A beginner-friendly introduction to what machine learning is and how models learn patterns from examples."
+  },
+  "eu6vS7QM52E": {
+    "id": "eu6vS7QM52E",
+    "educational": true,
+    "score": 50,
+    "topic": "fitness",
+    "reason": "A very short clip asking what hypertrophy is and how it is induced, which may teach a basic concept but offers little depth."
+  },
+  "73A3LqIpHUE": {
+    "id": "73A3LqIpHUE",
+    "educational": false,
+    "score": 12,
+    "topic": "fitness",
+    "reason": "A 7-second ab workout short with generic motivation and no real instruction on technique or programming."
+  },
+  "U-xs5xXm_hA": {
+    "id": "U-xs5xXm_hA",
+    "educational": true,
+    "score": 45,
+    "topic": "fitness",
+    "reason": "Short calisthenics clip titled as a technique tutorial, but with no description and only a vague title, so the concrete payoff is unclear."
+  },
+  "iv1tDaXClWM": {
+    "id": "iv1tDaXClWM",
+    "educational": true,
+    "score": 80,
+    "topic": "fitness",
+    "reason": "Demonstrates how to perform machine flys with the muscles worked and form cues, a practical exercise tutorial."
+  },
+  "lDZxyeEs-eE": {
+    "id": "lDZxyeEs-eE",
+    "educational": true,
+    "score": 55,
+    "topic": "fitness",
+    "reason": "Kettlebell workout with guidance on weight selection and focusing on technique, though mostly a follow-along routine with limited explanation."
+  },
+  "YfAdLh8Qz38": {
+    "id": "YfAdLh8Qz38",
+    "educational": true,
+    "score": 50,
+    "topic": "fitness",
+    "reason": "Titled as a technique for weak glutes, which could teach something, but no description is provided to confirm substance."
+  },
+  "iKXMH4pWA5Y": {
+    "id": "iKXMH4pWA5Y",
+    "educational": true,
+    "score": 70,
+    "topic": "fitness",
+    "reason": "Step-by-step handstand tutorial aimed at beginners, teaching a concrete calisthenics skill."
+  },
+  "HZyNS7ZhYRw": {
+    "id": "HZyNS7ZhYRw",
+    "educational": true,
+    "score": 60,
+    "topic": "music",
+    "reason": "Guitar exercise routine covering picking speed, accuracy and technique, but the description is largely a Patreon sales pitch with the actual exercises withheld."
+  },
+  "0TuWEP2ht9Y": {
+    "id": "0TuWEP2ht9Y",
+    "educational": true,
+    "score": 55,
+    "topic": "fitness",
+    "reason": "Promises a guide with pacing (4:45/km), long runs and consistency tips, but the description is generic motivational filler with little concrete detail."
+  },
+  "vPRMYlY9ZXQ": {
+    "id": "vPRMYlY9ZXQ",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "Explains why certain foods can worsen health conditions and the mechanisms involved, though it is a short, somewhat generic list with a non-expert channel."
+  },
+  "Ny5Y7u3KpIY": {
+    "id": "Ny5Y7u3KpIY",
+    "educational": false,
+    "score": 12,
+    "topic": "gaming",
+    "reason": "Tagged as a tutorial but the description and content are a gameplay showcase of Rek'Sai with no explained strategy."
+  },
+  "Tsus2wqDaUw": {
+    "id": "Tsus2wqDaUw",
+    "educational": true,
+    "score": 35,
+    "topic": "gaming",
+    "reason": "Description promises strategies, builds and runes from pros, which is a guide, but it is framed mainly as gameplay footage with limited explanation."
+  },
+  "H-OIIBtl4EQ": {
+    "id": "H-OIIBtl4EQ",
+    "educational": true,
+    "score": 45,
+    "topic": "gaming",
+    "reason": "A short League jungle tip about tracking the enemy jungler and map pressure gives a small but real strategy takeaway, though it is very brief."
+  },
+  "_gZ9XbWZOyM": {
+    "id": "_gZ9XbWZOyM",
+    "educational": true,
+    "score": 55,
+    "topic": "gaming",
+    "reason": "An 11-minute Wild Rift support guide explaining build order, runes, and vision strategy teaches concrete gameplay concepts despite heavy keyword stuffing in the description."
+  },
+  "Fh_P9D3z1As": {
+    "id": "Fh_P9D3z1As",
+    "educational": true,
+    "score": 50,
+    "topic": "gaming",
+    "reason": "A 27-minute Kayn jungle guide covering pathing and how to get fed teaches strategy, though the description is mostly links and promotion."
+  },
+  "B4L4JYuyc10": {
+    "id": "B4L4JYuyc10",
+    "educational": true,
+    "score": 70,
+    "topic": "science",
+    "reason": "A short explainer on how medical sutures work and how wounds heal teaches a clear science concept."
+  },
+  "uucB9rOvBJ4": {
+    "id": "uucB9rOvBJ4",
+    "educational": true,
+    "score": 45,
+    "topic": "science",
+    "reason": "A short on how fusion power works gives a brief overview of the concept, though the description is mostly hype and questions."
+  },
+  "QNFOm-SKI7k": {
+    "id": "QNFOm-SKI7k",
+    "educational": false,
+    "score": 20,
+    "topic": "science",
+    "reason": "A short about an asteroid flyby is mostly a hype-style date announcement with little explanation of how or why."
+  },
+  "amOnh6rVA58": {
+    "id": "amOnh6rVA58",
+    "educational": true,
+    "score": 60,
+    "topic": "science",
+    "reason": "A short explaining how a nuclear power station works teaches a clear engineering concept, though the description is empty and the depth is limited."
+  },
+  "C9ijUZPbirE": {
+    "id": "C9ijUZPbirE",
+    "educational": true,
+    "score": 50,
+    "topic": "science",
+    "reason": "A short on why empty pools can float out of the ground teaches a real engineering concept (buoyancy and groundwater), though it is brief and undescribed."
+  },
+  "tEWe1BnWx7Y": {
+    "id": "tEWe1BnWx7Y",
+    "educational": true,
+    "score": 40,
+    "topic": "science",
+    "reason": "A short demo of a motor acting as a generator shows a physics principle, but it is a simple experiment with little explanation."
+  },
+  "y1JRMYsABwk": {
+    "id": "y1JRMYsABwk",
+    "educational": true,
+    "score": 65,
+    "topic": "science",
+    "reason": "A short explaining how engineers build bridge piers using a cofferdam teaches a concrete construction concept."
+  },
+  "E-bzrN9A-VI": {
+    "id": "E-bzrN9A-VI",
+    "educational": true,
+    "score": 92,
+    "topic": "learning",
+    "reason": "Covers ten research-backed study techniques with explanations of how and why each works, directly teaching a learnable skill."
+  },
+  "BJc1y4YIZwY": {
+    "id": "BJc1y4YIZwY",
+    "educational": false,
+    "score": 15,
+    "topic": "music",
+    "reason": "Title says guitar tutorial, but the description is only social handles with no lesson content, so it is too vague to confirm any teaching."
+  },
+  "QAiag4gCn8Q": {
+    "id": "QAiag4gCn8Q",
+    "educational": true,
+    "score": 80,
+    "topic": "music",
+    "reason": "A beginner acoustic lesson that explicitly breaks down chords and strumming techniques for a specific song."
+  },
+  "pjckVrv4VGI": {
+    "id": "pjckVrv4VGI",
+    "educational": true,
+    "score": 95,
+    "topic": "music",
+    "reason": "Step-by-step beginner lesson with chord shapes, progression, strumming pattern, and practice tips for a specific song."
+  },
+  "aIHVVNLpcQI": {
+    "id": "aIHVVNLpcQI",
+    "educational": false,
+    "score": 35,
+    "topic": "music",
+    "reason": "Advertised as a full chord lesson, but the description is mostly affiliate links, channel promotion, and donation requests with little actual teaching content shown."
   }
 }
